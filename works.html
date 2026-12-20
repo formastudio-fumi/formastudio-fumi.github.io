@@ -105,7 +105,10 @@ header nav a{text-decoration:none}
 .core .sub{margin:16px 0 0;color:var(--sub);font-size:15px}
 .core .num{display:flex;justify-content:center;gap:30px;margin-top:20px;font-family:'Archivo';font-weight:500}
 .core .num b{display:block;font-size:36px;line-height:1}
-.core .num small{font-family:'Zen Kaku Gothic New';font-size:12px;color:var(--sub)}
+.core .num small{display:block;margin-top:6px;font-family:'Zen Kaku Gothic New';font-size:13px;color:var(--sub);line-height:1.45}
+.core .num small.pl{font-size:14px;font-weight:700;color:var(--ink)}
+.core .what{margin:14px 0 0;font-size:18px;font-weight:700;color:var(--ink);letter-spacing:.03em}
+.core .what b{color:var(--hot)}
 .go2{display:inline-block;margin-top:22px;padding:12px 24px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:700;font-size:14px}
 .go2:hover{background:var(--hot);color:var(--ink)}
 @media (max-width:900px){
@@ -114,6 +117,7 @@ header nav a{text-decoration:none}
  .hero2::after{background:radial-gradient(ellipse at 50% 50%,rgba(241,238,232,.97) 0,rgba(241,238,232,.9) 34%,rgba(241,238,232,.25) 65%,transparent 80%)}
  .core h1{font-size:32px}
  .core .sub{font-size:14px}
+ .core .what{font-size:16px}
  .core .num{gap:18px}.core .num b{font-size:26px}
 }
 @media (prefers-reduced-motion:reduce){.tl{opacity:1;animation:none}}
