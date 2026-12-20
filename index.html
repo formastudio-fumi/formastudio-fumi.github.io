@@ -132,6 +132,27 @@ header nav a{text-decoration:none}
 .pk .n{margin:14px 0 0;font-family:'Archivo';font-weight:500;color:var(--hot);font-size:14px}
 .pk .k{margin:2px 0 0;font-size:13px;color:var(--sub);font-weight:700}
 .pk h3{margin:4px 0 0;font-size:16px;line-height:1.6}
+.about{padding:clamp(72px,9vw,120px) 0;border-top:1px solid var(--ink)}
+.ab{display:grid;grid-template-columns:52fr 48fr;gap:clamp(28px,5vw,72px);align-items:start}
+.about h2{margin:0;font-family:'Archivo';font-weight:500;font-size:clamp(36px,5vw,64px);letter-spacing:-.03em;line-height:1}
+.about h2 small{display:block;margin-top:10px;font-family:'Zen Kaku Gothic New';font-size:15px;letter-spacing:.04em;color:var(--sub);font-weight:700}
+.abc{margin:34px 0 18px!important;font-size:clamp(22px,2.4vw,30px);font-weight:700;line-height:1.5;color:var(--ink)!important}
+.abc em{font-style:normal;color:var(--hot)}
+.abt p{margin:0 0 16px;color:var(--sub)}
+.abt p b{color:var(--ink)}
+.abtb{width:100%;margin:8px 0 24px;border-collapse:collapse;font-size:15px;background:#fff;border:1px solid var(--ink)}
+.abtb th{padding:10px 14px;text-align:left;font-size:13px;background:var(--ink);color:var(--paper)}
+.abtb th:last-child{color:var(--hot)}
+.abtb td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
+.abtb td:last-child{font-weight:700;border-left:1px solid var(--line)}
+.abt h3{margin:36px 0 12px;font-size:17px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.abdl{display:grid;grid-template-columns:6.5em 1fr;gap:8px 12px;margin:0;font-size:15px}
+.abdl dt{color:var(--sub);font-weight:700}.abdl dd{margin:0}
+.abli{margin:0;padding-left:1.2em;font-size:15px;color:var(--sub)}.abli li{margin:4px 0}
+.abp{margin:0;position:sticky;top:96px}
+.abp img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.abp figcaption{margin-top:10px;font-size:13px;color:var(--sub);text-align:right}
+@media (max-width:860px){.ab{display:flex;flex-direction:column;gap:0}.abp{position:static;order:-1;width:min(300px,78%);margin:0 0 8px}.abp figcaption{text-align:left}.abtb{font-size:14px}.abtb th,.abtb td{padding:10px}}
 .price{padding:clamp(72px,9vw,120px) 0;border-top:1px solid var(--ink)}
 .pl{display:grid;grid-template-columns:.55fr 1.45fr;gap:clamp(24px,4vw,56px);align-items:start}
 .pc{background:#fff;border:1px solid var(--ink);border-radius:6px;padding:clamp(26px,3vw,40px) clamp(22px,3vw,44px)}
@@ -174,7 +195,7 @@ header nav a{text-decoration:none}
 <body>
 <header><div class="w">
 <a class="logo" href="#top">FORMA STUDIO<b>.</b></a>
-<nav><a class="hide" href="#pick">Pick up</a><a class="hide" href="works.html">作品一覧</a><a class="hide" href="#price">料金</a><a class="btn" href="#contact">相談する</a></nav>
+<nav><a class="hide" href="#pick">Pick up</a><a class="hide" href="works.html">作品一覧</a><a class="hide" href="#about">私について</a><a class="hide" href="#price">料金</a><a class="btn" href="#contact">相談する</a></nav>
 </div></header>
 
 <section class="hero2" id="top">
@@ -202,6 +223,35 @@ header nav a{text-decoration:none}
 </div></section>
 
 
+
+<section class="about" id="about"><div class="w">
+<div class="ab">
+<div class="abt">
+<h2 class="fx">About<small>少しだけ、私について</small></h2>
+<p class="abc fx">売り場をつくってきた人が<br><em>ページ</em>をつくります</p>
+<p class="fx">精肉店で8年。店長を3年、主任を2年務めました。<br>毎日やっていたのは、売り場づくりです。</p>
+<p class="fx">どの順に並べれば、目に留まるか。<br>どう見せれば「おいしそう」が伝わるか。<br>お客さんと話しながら、並べ替えては試してきました。</p>
+<p class="fx"><b>ホームページは、お店のもうひとつの売り場</b>だと思っています。</p>
+<table class="abtb fx"><thead><tr><th scope="col">売り場で<wbr>やってきたこと</th><th scope="col">ページでやること</th></tr></thead><tbody>
+<tr><td>並べる順番を考える</td><td>読む順番（構成）を考える</td></tr>
+<tr><td>見栄えを整える</td><td>写真と色で「良さそう」を伝える</td></tr>
+<tr><td>お客さんと話して反応を見る</td><td>お店の人の言葉で書く</td></tr>
+</tbody></table>
+<p class="fx">店長のころは、休みの日も店に電話して在庫を確認していました。<br>「忙しくて手が回らない」お店の毎日を知っているから、<br>お店の手間がふえない進め方をします。</p>
+<h3 class="fx">プロフィール</h3>
+<dl class="abdl fx"><dt>屋号</dt><dd>Forma Studio（フォルマスタジオ）</dd><dt>活動名義</dt><dd>ふみ</dd><dt>経歴</dt><dd>精肉店で8年（店長3年・主任2年）</dd><dt>対応</dt><dd>LP・ホームページ制作／動画編集</dd></dl>
+<h3 class="fx">好きなこと</h3>
+<ul class="abli fx">
+<li>植物を育てること（アガベやパキポディウムなど、ちょっと変わった形の植物が好きです）</li>
+<li>猫と過ごす時間</li>
+<li>ソロキャンプ（焚き火をぼーっと眺めるのが至福です）</li>
+<li>サウナ（ととのう時間で頭をリセットしています）</li>
+<li>散歩（歩きながら考えごとをする時間が好きです）</li>
+</ul>
+</div>
+<figure class="abp fx"><img src="img/fumi.jpg" width="720" height="936" alt="ふみ（Forma Studio）の写真。紺のジャケットを着て、あごに手を当てて笑っている" loading="lazy"><figcaption>ふみ｜Forma Studio</figcaption></figure>
+</div>
+</div></section>
 
 <section class="price" id="price"><div class="w">
 <div class="pl">
