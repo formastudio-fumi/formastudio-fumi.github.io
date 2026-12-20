@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>キャンプ場｜灯りの道（架空・提案用サンプル）｜Forma Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&family=Klee+One:wght@600&family=Shippori+Mincho:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Josefin+Sans:wght@300;600;700&family=Dela+Gothic+One&family=Archivo:ital,wght@0,400;0,500;0,600;1,600&family=Zilla+Slab:wght@400;500&family=Shippori+Mincho+B1:wght@800&family=Yusei+Magic&family=Yuji+Syuku&family=EB+Garamond:wght@400;500&family=BIZ+UDPGothic:wght@400;700&family=Lora:ital,wght@1,500&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#111;font:16px/1.8 'Zen Kaku Gothic New',sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.note{margin:0;padding:6px 12px;font-size:12px;text-align:center}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.row{display:flex;flex-wrap:wrap;gap:32px}
+.row>*{flex:1 1 280px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#pf-ui{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:8px;font:500 14px/1 'Zen Kaku Gothic New',sans-serif}
+#pf-ui a,#pf-ui button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:#141310;color:#f1eee8;text-decoration:none;font:inherit;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#pf-ui button{background:#ff5a2c;color:#141310;border-color:#ff5a2c;font-weight:700}
+#pf-ui a:focus-visible,#pf-ui button:focus-visible,#pf-panel button:focus-visible{outline:2px solid #ff5a2c;outline-offset:3px}
+#pf-panel{position:fixed;right:16px;bottom:72px;z-index:9999;width:min(420px,calc(100vw - 32px));max-height:calc(100vh - 100px);overflow:auto;background:#f1eee8;color:#141310;border-radius:16px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.35);font:15px/1.8 'Zen Kaku Gothic New',sans-serif}
+#pf-panel[hidden]{display:none}
+#pf-panel h2{margin:0;font-size:20px;line-height:1.5;word-break:auto-phrase}
+#pf-panel .k{margin:0 0 4px;font:500 12px/1.4 'Archivo',sans-serif;letter-spacing:.08em;color:#5d5a53}
+#pf-panel ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:n}
+#pf-panel li{padding:14px 0;border-top:1px solid #d7d2c8}
+#pf-panel li b{display:block}
+#pf-panel li span{display:block;font-size:14px;color:#5d5a53}
+#pf-panel .sw{display:flex;gap:6px;margin-top:14px}
+#pf-panel .sw i{width:28px;height:28px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+#pf-panel .x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:transparent;font-size:20px;cursor:pointer;color:#141310}
+#pf-panel small{display:block;margin-top:16px;font-size:12px;color:#5d5a53;line-height:1.7}
+#pf-panel .pf-line{display:flex;justify-content:center;align-items:center;min-height:46px;margin-top:16px;border-radius:999px;background:#06c755;color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+#pf-panel .pf-line:hover{background:#05a648}
+#pf-panel .pf-line:focus-visible{outline:3px solid #1a1a1a;outline-offset:3px}
+
+
+
+</style></head><body>
+<section class="lp v2" id="an">
+<style>
+#an{--navy:#0f1a26;--navy2:#16243a;--cream:#f4eedf;--gold:#e2b36a;--sub:#b9b3a3;--line:rgba(226,179,106,.28);
+ background:var(--navy);color:var(--cream);font-family:'Shippori Mincho',serif;font-weight:500;font-size:16px;line-height:2.1;letter-spacing:.08em;word-break:auto-phrase;line-break:strict;overflow:clip}
+#an a{color:inherit}
+#an :is(a,button,summary):focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+#an .note{margin:0;padding:6px 12px;background:#070d14;color:#b9b3a3;font-size:12px;text-align:center;line-height:1.6;font-family:'Zen Kaku Gothic New',sans-serif}
+#an .en{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;letter-spacing:.12em;color:var(--gold)}
+#an header{position:absolute;left:0;right:0;z-index:20}
+#an .hd{max-width:1200px;margin:0 auto;padding:22px 30px;display:flex;align-items:center}
+#an .logo{text-decoration:none;font-size:17px;letter-spacing:.26em}
+#an .logo small{display:block;font-family:'Cormorant Garamond',serif;font-size:12px;letter-spacing:.3em;color:var(--gold)}
+#an .hd a.cta{margin-left:auto;padding:10px 20px;border-radius:999px;background:var(--cream);color:var(--navy);text-decoration:none;font-size:13px;letter-spacing:.12em}
+#an .wrap{max-width:1100px;margin:0 auto;padding:0 30px}
+#an h2{margin:0;font-size:clamp(25px,2.8vw,36px);font-weight:500;letter-spacing:.14em;line-height:1.75}
+#an .fx{opacity:0;transform:translateY(16px);transition:opacity 1.2s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+#an .fx.in{opacity:1;transform:none}
+/* ランタン */
+#an .lan{display:block;width:34px;height:52px;overflow:visible}
+#an .on .lan,#an .qa details[open] .lan{--lf:#ffd28a;--lg:1}
+
+/* ヒーロー */
+#an .hero{position:relative;min-height:100vh;display:grid;align-items:end}
+#an .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#an .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,38,.35) 0%,rgba(15,26,38,.1) 40%,rgba(15,26,38,.9) 100%)}
+#an .hero .wrap{position:relative;z-index:2;padding-bottom:90px;width:100%}
+#an .hero h1{margin:0;font-size:clamp(32px,4.4vw,60px);font-weight:500;letter-spacing:.16em;line-height:1.6;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+#an .hero h1 span{display:block}
+#an .hero p{margin:18px 0 0;color:#e6dfcd;font-size:15px}
+#an .ff{position:absolute;inset:0;z-index:1;pointer-events:none}
+#an .ff i{position:absolute;width:4px;height:4px;border-radius:50%;background:#ffe2a3;box-shadow:0 0 10px 3px rgba(255,210,130,.7);animation:anff 7s ease-in-out infinite;opacity:0}
+@keyframes anff{0%{opacity:0;transform:translate(0,0)}25%{opacity:1}50%{transform:translate(30px,-40px)}75%{opacity:.8}100%{opacity:0;transform:translate(-10px,-80px)}}
+
+/* はじめに */
+#an .intro{padding:130px 0 100px;text-align:center}
+#an .intro p.lead{margin:28px auto 0;max-width:30em;color:var(--sub);font-size:15px}
+
+/* 灯りの道：章ごとにランタンがともり、道がのびていく */
+#an .path{position:relative;padding:40px 0 80px}
+#an .trail{position:absolute;left:calc(50% - 1px);top:0;bottom:0;width:2px;background:repeating-linear-gradient(var(--line) 0 8px,transparent 8px 16px)}
+#an .trail i{position:absolute;left:0;top:0;width:2px;height:100%;background:repeating-linear-gradient(var(--gold) 0 8px,transparent 8px 16px);transform-origin:top;transform:scaleY(var(--tp,0))}
+#an .st{position:relative;display:grid;grid-template-columns:1fr 80px 1fr;gap:0;align-items:center;padding:70px 0}
+#an .st .mid{display:grid;place-items:center;z-index:2}
+#an .st figure{margin:0;aspect-ratio:4/3;overflow:hidden;border-radius:4px;filter:brightness(.55) saturate(.6);transition:filter 1.2s}
+#an .st.on figure{filter:none}
+#an .st figure img{width:100%;height:100%;object-fit:cover;display:block}
+#an .st .txt{padding:0 44px}
+#an .st:nth-child(even) figure{order:3}
+#an .st:nth-child(even) .txt{order:1;text-align:right}
+#an .st:nth-child(even) .mid{order:2}
+#an .st .no{font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--gold);letter-spacing:.2em}
+#an .st h3{margin:6px 0 0;font-size:24px;font-weight:500;letter-spacing:.14em;line-height:1.7}
+#an .st p{margin:14px 0 0;font-size:15px;color:var(--sub);line-height:2.1}
+
+/* 料金 */
+#an .price{padding:120px 0;background:var(--cream);color:var(--navy)}
+#an .price .en{color:#9a7436}
+#an .sites{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:50px 0 0;padding:0;list-style:none}
+#an .sites li{padding:30px 24px;background:#fff;border-radius:200px 200px 10px 10px;text-align:center;border:1px solid #e3d9c2}
+#an .sites svg{width:56px;height:40px;display:block;margin:0 auto 12px}
+#an .sites b{display:block;font-weight:500;font-size:18px;letter-spacing:.12em}
+#an .sites small{display:block;margin-top:6px;font-size:13px;color:#6c6657;line-height:1.8}
+#an .sites .yen{display:block;margin-top:14px;padding-top:12px;border-top:1px dashed #d8ccb0;font-size:15px}
+#an .pnote{margin:20px 0 0;text-align:center;font-size:13px;color:#6c6657}
+
+/* Q&A */
+#an .qa{padding:120px 0}
+#an .qa .head{text-align:center}
+#an .qa details{max-width:760px;margin:0 auto 14px;border-bottom:1px solid var(--line)}
+#an .qa details:first-of-type{margin-top:46px}
+#an .qa summary{display:flex;align-items:center;gap:16px;padding:18px 4px;cursor:pointer;list-style:none;font-size:17px}
+#an .qa summary::-webkit-details-marker{display:none}
+#an .qa summary .lan{width:20px;height:30px;flex:none}
+#an .qa .a{margin:0;padding:0 4px 22px 40px;color:var(--sub);font-size:15px}
+
+/* 最後：灯りの道の先に、テント */
+#an .end{position:relative;padding:110px 0 150px;text-align:center;background:linear-gradient(180deg,var(--navy),#070d14)}
+#an .tent{display:block;width:220px;height:150px;margin:0 auto 30px;overflow:visible}
+#an .tent .in{fill:#2b2418;transition:fill 1.4s}
+#an .end.on .tent .in{fill:#ffc477}
+#an .tent .halo{opacity:0;transition:opacity 1.6s}
+#an .end.on .tent .halo{opacity:1}
+#an .end p.lead{margin:22px auto 0;color:var(--sub);font-size:15px}
+#an .end .go{display:inline-flex;align-items:center;gap:12px;margin-top:36px;padding:18px 40px;border-radius:999px;background:var(--gold);color:#1a1209;text-decoration:none;font-size:15px;letter-spacing:.14em}
+#an .end .go:hover{background:#f0c780}
+#an .end .info{margin:20px 0 0;font-size:13px;color:#8f8a7c}
+#an footer{padding:24px 20px 110px;text-align:center;font-size:12px;color:#7d7a70;background:#070d14;font-family:'Zen Kaku Gothic New',sans-serif}
+@media (max-width:900px){
+ #an{font-size:15px}
+ #an .hd{padding:16px 18px}
+ #an .hero .wrap{padding-bottom:60px}
+ #an .hero h1{font-size:23px;letter-spacing:.12em}
+ #an .hero h1 span{white-space:nowrap}
+ #an .intro{padding:90px 0 60px}
+ #an .trail{left:34px}
+ #an .st{grid-template-columns:70px 1fr;gap:18px 0;padding:40px 0}
+ #an .st .mid{grid-row:1/3;align-self:start;padding-top:6px}
+ #an .st figure,#an .st:nth-child(even) figure{order:0;grid-column:2}
+ #an .st:nth-child(even) .mid{order:0}
+ #an .st .txt,#an .st:nth-child(even) .txt{order:0;grid-column:2;padding:0;text-align:left}
+ #an .wrap.pw{padding:0 14px 0 0}
+ #an .price,#an .qa{padding:90px 0}
+ #an .sites{grid-template-columns:1fr 1fr;gap:14px}
+ #an .sites li{padding:24px 12px}
+}
+@media (prefers-reduced-motion:reduce){#an .fx{opacity:1;transform:none}#an .ff i{animation:none}#an .trail i{transform:none}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="anlan" viewBox="0 0 34 52"><circle cx="17" cy="30" r="17" fill="rgba(255,200,110,.28)" style="opacity:var(--lg,0);transition:opacity 1s"/><path d="M12 4h10M17 0v4" stroke="#c9a86a" stroke-width="1.6" fill="none"/><path d="M9 10h16l-2 5H11z" fill="#c9a86a"/><rect x="11" y="15" width="12" height="24" rx="3" style="fill:var(--lf,#5b4c35);transition:fill .8s"/><path d="M11 15h12v24H11z" fill="none" stroke="#c9a86a" stroke-width="1.4"/><path d="M9 39h16l-2 4H11z" fill="#c9a86a"/></symbol>
+</defs></svg>
+<p class="note">提案用サンプル｜架空のキャンプ場です。実在の施設とは関係ありません。</p>
+<header><div class="hd"><a class="logo" href="#">灯の森<small>AKARI NO MORI CAMP</small></a><a class="cta" href="#an-end">空きを確かめる</a></div></header>
+
+<section class="hero">
+<img src="img/hero.jpg" alt="夜の森で灯りのともったテント">
+<div class="ff" aria-hidden="true"><i style="left:22%;top:40%"></i><i style="left:30%;top:58%;animation-delay:-2s"></i><i style="left:64%;top:46%;animation-delay:-4s"></i><i style="left:78%;top:30%;animation-delay:-1s"></i><i style="left:12%;top:70%;animation-delay:-5s"></i><i style="left:52%;top:66%;animation-delay:-3s"></i></div>
+<div class="wrap">
+<p class="en fx">Akari no Mori Camp</p>
+<h1 class="fx"><span>一晩しかない夜だから</span><span>とびきり静かな時間を</span></h1>
+<p class="fx">灯りをひとつずつたどって、<br>森の奥のテントまで。</p>
+</div>
+</section>
+
+<section class="intro"><div class="wrap">
+<svg class="lan fx" style="margin:0 auto 18px;width:40px;height:62px" aria-hidden="true"><use href="#anlan"/></svg>
+<h2 class="fx">何もしない、をしに来る</h2>
+<p class="lead fx">この森には、Wi-Fiも、<br>夜おそくまで続く音楽もありません。<br>あるのは、焚き火と、星と、川の音。<br>灯りを、ひとつずつ見つけてください。</p>
+</div></section>
+
+<section class="path" aria-label="灯の森の夜"><span class="trail" aria-hidden="true"><i></i></span><div class="wrap pw">
+<div class="st"><figure class="fx"><img src="img/t-fire2.jpg" alt="薪がはぜる焚き火" loading="lazy"></figure><div class="mid"><svg class="lan" aria-hidden="true"><use href="#anlan"/></svg></div>
+<div class="txt fx"><span class="no">01 — 焚き火</span><h3>火を囲めば<br>話は小さくなる</h3><p>各サイトに、<br>焚き火台を置いています。<br>薪は受付で販売（1束800円）。持ちこみもOK。</p></div></div>
+<div class="st"><figure class="fx"><img src="img/bar.jpg" alt="星空の下で灯りのともるテント" loading="lazy"></figure><div class="mid"><svg class="lan" aria-hidden="true"><use href="#anlan"/></svg></div>
+<div class="txt fx"><span class="no">02 — 星</span><h3>灯りを消すと<br>空がふえる</h3><p>22時からは、<br>場内の灯りを小さくします。<br>晴れた夜は、天の川が見えることも。</p></div></div>
+<div class="st"><figure class="fx"><img src="img/river.jpg" alt="森の中を流れる川" loading="lazy"></figure><div class="mid"><svg class="lan" aria-hidden="true"><use href="#anlan"/></svg></div>
+<div class="txt fx"><span class="no">03 — 川の音</span><h3>眠るまでの音は<br>川がつくる</h3><p>サイトのすぐ下を、<br>小さな川が流れています。<br>夏は、足をひたして涼めます。</p></div></div>
+<div class="st"><figure class="fx"><img src="img/coffee.jpg" alt="落ち葉の上に置いたマグカップのコーヒー" loading="lazy"></figure><div class="mid"><svg class="lan" aria-hidden="true"><use href="#anlan"/></svg></div>
+<div class="txt fx"><span class="no">04 — 朝</span><h3>最後の灯りは<br>朝のコーヒー</h3><p>チェックアウトは11:00。<br>朝もやの中で、<br>ゆっくり一杯を。</p></div></div>
+</div></section>
+
+<section class="price" id="an-price"><div class="wrap" style="text-align:center">
+<p class="en fx">Sites &amp; Price</p>
+<h2 class="fx">サイトと料金</h2>
+<ul class="sites">
+<li class="fx"><svg viewBox="0 0 56 40" aria-hidden="true"><path d="M4 38L28 4l24 34z" fill="none" stroke="#0f1a26" stroke-width="2"/><path d="M28 4v34" stroke="#0f1a26"/></svg><b>テントサイト</b><small>お好きな道具で、<br>森の中に。</small><span class="yen">1区画 4,400円〜</span></li>
+<li class="fx"><svg viewBox="0 0 56 40" aria-hidden="true"><path d="M4 38C4 20 16 6 28 6s24 14 24 32z" fill="none" stroke="#0f1a26" stroke-width="2"/><path d="M22 38V26h12v12" fill="none" stroke="#0f1a26" stroke-width="2"/></svg><b>グランピング</b><small>寝具つき。<br>手ぶらで来られます。</small><span class="yen">1棟2名 22,000円〜</span></li>
+<li class="fx"><svg viewBox="0 0 56 40" aria-hidden="true"><path d="M6 38V18L28 4l22 14v20z" fill="none" stroke="#0f1a26" stroke-width="2"/><rect x="22" y="24" width="12" height="14" fill="none" stroke="#0f1a26" stroke-width="2"/></svg><b>バンガロー</b><small>屋根の下で、<br>雨の日も安心。</small><span class="yen">1棟 9,900円〜</span></li>
+<li class="fx"><svg viewBox="0 0 56 40" aria-hidden="true"><circle cx="28" cy="20" r="10" fill="none" stroke="#0f1a26" stroke-width="2"/><g stroke="#0f1a26" stroke-width="2"><path d="M28 2v5M28 33v5M10 20h5M41 20h5"/></g></svg><b>デイキャンプ</b><small>日帰りで、<br>焚き火とごはんだけ。</small><span class="yen">1名 1,100円</span></li>
+</ul>
+<p class="pnote fx">※料金は税込。人数と季節で変わります。<br>※架空のキャンプ場のため、料金と時間はサンプル用の仮のものです。</p>
+</div></section>
+
+<section class="qa" id="an-qa"><div class="wrap">
+<div class="head"><p class="en fx">Q &amp; A</p><h2 class="fx">よくある質問</h2></div>
+<details class="fx"><summary><svg class="lan" aria-hidden="true"><use href="#anlan"/></svg>雨の日は、どうなりますか？</summary><p class="a">雨でも営業しています。<br>前日の17時までなら、無料で日にちを変えられます。</p></details>
+<details class="fx"><summary><svg class="lan" aria-hidden="true"><use href="#anlan"/></svg>ペットと一緒に泊まれますか？</summary><p class="a">森のサイトだけ、犬と一緒に泊まれます（1区画2頭まで）。</p></details>
+<details class="fx"><summary><svg class="lan" aria-hidden="true"><use href="#anlan"/></svg>冬でも泊まれますか？</summary><p class="a">12月〜2月はお休みです。<br>3月と11月は夜が冷えるので、冬用の寝袋をおすすめします。</p></details>
+</div></section>
+
+<section class="end" id="an-end"><div class="wrap">
+<svg class="tent" viewBox="0 0 220 150" aria-hidden="true"><circle class="halo" cx="110" cy="100" r="90" fill="rgba(255,190,110,.18)"/><path class="in" d="M110 20L40 140h140z"/><path d="M110 20L40 140h140z" fill="none" stroke="#e2b36a" stroke-width="2"/><path d="M110 20v120M96 140l14-40 14 40" fill="none" stroke="#e2b36a" stroke-width="2"/><path d="M0 140h220" stroke="rgba(226,179,106,.5)"/></svg>
+<p class="en fx">Tonight</p>
+<h2 class="fx">今夜　灯りの下で</h2>
+<p class="lead fx">空きの確認と、ご予約はこちらから。</p>
+<a class="go fx" href="#">空きを確かめる →</a>
+<p class="info fx">受付 9:00〜18:00　チェックイン 13:00／アウト 11:00</p>
+</div></section>
+<footer>※架空のキャンプ場のサンプルです　写真：Unsplash（イメージ）　Design by Forma Studio</footer>
+
+<script>
+{
+const an=document.getElementById('an'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+an.querySelectorAll('.fx').forEach(el=>io.observe(el));
+// 灯りの道：章が画面のまん中に来ると、ランタンがともる。点線の道も、読んだぶんだけ金色に
+const sts=[...an.querySelectorAll('.st')],path=an.querySelector('.path'),tr=an.querySelector('.trail i'),end=an.querySelector('.end'),intro=an.querySelector('.intro');
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{rootMargin:'-40% 0px -40% 0px'});
+sts.forEach(s=>io2.observe(s));io2.observe(end);io2.observe(intro);
+let tk=false;
+function upd(){tk=false;const r=path.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.5-r.top)/r.height));tr.style.setProperty('--tp',calm?1:p.toFixed(3))}
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();
+}
+</script>
+</section>
+
+
+<div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
+<div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
+<button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
+<p class="k">LP｜キャンプ場｜灯りの道</p>
+<h2>灯りをひとつずつたどって、<br>森の奥のテントまで行く夜のキャンプ場LP</h2>
+<ol><li><b>物語</b><span>→ ページのまん中に点線の道。読み進めると道が金色になり、章ごとにランタンがひとつずつともる。最後は道の先のテントに灯りが入る</span><span>なぜ：「灯りをたどって、森の奥のテントまで」という一晩の流れを、スクロールで歩いてもらうため</span></li><li><b>写真も目をさます</b><span>→ 章の写真は、ランタンがともるまで少し暗く、ともると色が戻る</span><span>なぜ：夜の森で、灯りの届いたところだけが見える感じを出すため</span></li><li><b>読みやすさ</b><span>→ 前の案で読みにくかった紺地の文字を、クリーム色に。見出しと本文の明るさの差をつけた</span><span>なぜ：夜の雰囲気を保ったまま、内容がきちんと読めるように</span></li><li><b>サイトの形</b><span>→ 料金はアーチ型のカード。テント・ドーム・小屋・太陽の線画で種類を区別</span><span>なぜ：文字を読まなくても、どんな泊まり方かがわかるように</span></li><li><b>盛らない</b><span>→ 料金・時刻・ルールは空欄。お客さまの声は入れない</span><span>なぜ：架空のキャンプ場なので、作り話の情報を書かないため</span></li></ol>
+<div class="sw"><i style="background:#0f1a26" title="#0f1a26"></i><i style="background:#f4eedf" title="#f4eedf"></i><i style="background:#e2b36a" title="#e2b36a"></i></div>
+<a class="pf-line" href="https://lin.ee/Vj0iTpP" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
+<small>フォント：Shippori Mincho / Cormorant Garamond<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+</div>
+<script>
+{const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
+const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
+o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+</script>
+</body></html>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>介護｜ひなたさんと日なた（架空・提案用サンプル）｜Forma Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&family=Klee+One:wght@600&family=Shippori+Mincho:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Josefin+Sans:wght@300;600;700&family=Dela+Gothic+One&family=Archivo:ital,wght@0,400;0,500;0,600;1,600&family=Zilla+Slab:wght@400;500&family=Shippori+Mincho+B1:wght@800&family=Yusei+Magic&family=Yuji+Syuku&family=EB+Garamond:wght@400;500&family=BIZ+UDPGothic:wght@400;700&family=Lora:ital,wght@1,500&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#111;font:16px/1.8 'Zen Kaku Gothic New',sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.note{margin:0;padding:6px 12px;font-size:12px;text-align:center}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.row{display:flex;flex-wrap:wrap;gap:32px}
+.row>*{flex:1 1 280px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#pf-ui{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:8px;font:500 14px/1 'Zen Kaku Gothic New',sans-serif}
+#pf-ui a,#pf-ui button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:#141310;color:#f1eee8;text-decoration:none;font:inherit;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#pf-ui button{background:#ff5a2c;color:#141310;border-color:#ff5a2c;font-weight:700}
+#pf-ui a:focus-visible,#pf-ui button:focus-visible,#pf-panel button:focus-visible{outline:2px solid #ff5a2c;outline-offset:3px}
+#pf-panel{position:fixed;right:16px;bottom:72px;z-index:9999;width:min(420px,calc(100vw - 32px));max-height:calc(100vh - 100px);overflow:auto;background:#f1eee8;color:#141310;border-radius:16px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.35);font:15px/1.8 'Zen Kaku Gothic New',sans-serif}
+#pf-panel[hidden]{display:none}
+#pf-panel h2{margin:0;font-size:20px;line-height:1.5;word-break:auto-phrase}
+#pf-panel .k{margin:0 0 4px;font:500 12px/1.4 'Archivo',sans-serif;letter-spacing:.08em;color:#5d5a53}
+#pf-panel ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:n}
+#pf-panel li{padding:14px 0;border-top:1px solid #d7d2c8}
+#pf-panel li b{display:block}
+#pf-panel li span{display:block;font-size:14px;color:#5d5a53}
+#pf-panel .sw{display:flex;gap:6px;margin-top:14px}
+#pf-panel .sw i{width:28px;height:28px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+#pf-panel .x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:transparent;font-size:20px;cursor:pointer;color:#141310}
+#pf-panel small{display:block;margin-top:16px;font-size:12px;color:#5d5a53;line-height:1.7}
+#pf-panel .pf-line{display:flex;justify-content:center;align-items:center;min-height:46px;margin-top:16px;border-radius:999px;background:#06c755;color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+#pf-panel .pf-line:hover{background:#05a648}
+#pf-panel .pf-line:focus-visible{outline:3px solid #1a1a1a;outline-offset:3px}
+
+
+
+</style></head><body>
+<div class="lp" id="dz">
+
+<style>
+#dz{--bg:#f4f1ec;--card:#fffdf9;--ink:#2b2622;--sub:#5f574e;--dim:#cbc3b7;--sun:#ef9a3a;--sun2:#d97f1d;--pale:#fbe1bd;--wood:#c98a4f;
+ position:relative;background:var(--bg);color:var(--ink);font-family:'BIZ UDPGothic','Zen Kaku Gothic New',sans-serif;font-size:18px;line-height:2;letter-spacing:.04em;word-break:auto-phrase;line-break:strict;overflow:clip}
+#dz .maru{font-family:'Zen Maru Gothic',sans-serif;font-weight:700}
+#dz .lat{font-family:'Lora',serif;font-style:italic;font-weight:500}
+#dz a{color:inherit}
+#dz .note{position:relative;z-index:30;margin:0;padding:6px 12px;background:var(--ink);color:#f3ecdd;font-size:12px;text-align:center;line-height:1.6}
+#dz :is(a,button,summary):focus-visible{outline:3px solid var(--sun2);outline-offset:3px;border-radius:8px}
+/* ヘッダー */
+#dz header.top{position:sticky;top:0;z-index:20;padding:14px 0;pointer-events:none}
+#dz .hd{max-width:1260px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:22px}
+#dz .hd > *{pointer-events:auto}
+#dz .logo{display:flex;align-items:center;gap:10px;padding:8px 18px 8px 12px;border-radius:999px;background:rgba(255,253,249,.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);text-decoration:none;line-height:1.25}
+#dz .logo svg{width:40px;height:36px;flex:none}
+#dz .logo b{display:block;font-size:21px;letter-spacing:.14em}
+#dz .logo small{display:block;font-size:10px;letter-spacing:.14em;color:var(--sub)}
+#dz nav{margin-left:auto;padding:6px;border-radius:999px;background:rgba(255,253,249,.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#dz nav ul{display:flex;gap:2px;margin:0;padding:0;list-style:none}
+#dz nav a{display:block;padding:7px 14px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:700;line-height:1.6}
+#dz nav a:hover{background:var(--pale)}
+#dz nav a[aria-current=page]{background:var(--ink);color:#fff}
+#dz .hcta{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:16px;background:var(--sun);color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;line-height:1.5}
+#dz .hcta:hover{background:var(--sun2);color:#fff}
+/* 共通 */
+#dz .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+#dz section{position:relative;padding:110px 0}
+#dz h2{margin:0;font-size:clamp(28px,3.2vw,40px);line-height:1.55;letter-spacing:.08em}
+#dz .kick{margin:0 0 14px;font-size:14px;font-weight:700;letter-spacing:.12em;color:var(--sun2)}
+#dz .lead{margin:22px 0 0;max-width:34em;color:var(--sub)}
+#dz .btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:60px;padding:0 30px;border-radius:18px;background:var(--sun);color:var(--ink);text-decoration:none;font-size:17px;font-weight:700;letter-spacing:.08em;border:0;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+#dz .btn::after{content:"";width:22px;height:22px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M8 6l5 5-5 5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+#dz .btn:hover{background:var(--sun2);color:#fff;transform:translateY(-2px)}
+#dz .btn.ghost{background:var(--card);box-shadow:inset 0 0 0 2px var(--ink)}
+#dz .btn.ghost:hover{background:var(--ink);color:#fff}
+#dz .card{background:var(--card);border-radius:28px}
+#dz figure{margin:0}
+#dz .ph{overflow:hidden}
+#dz .ph img{display:block;width:100%;height:100%;object-fit:cover}
+#dz .b1{border-radius:58% 42% 47% 53% / 52% 46% 54% 48%}
+#dz .b2{border-radius:44% 56% 61% 39% / 47% 58% 42% 53%}
+#dz .b3{border-radius:52% 48% 38% 62% / 60% 41% 59% 40%}
+#dz .b4{border-radius:39% 61% 55% 45% / 44% 52% 48% 56%}
+#dz .ill{display:block;overflow:visible;width:100%;height:auto}
+#dz .float{animation:dzbob 4.5s ease-in-out infinite}
+#dz .float.d2{animation-delay:-1.5s}#dz .float.d3{animation-delay:-3s}
+@keyframes dzbob{50%{transform:translateY(-8px)}}
+#dz .fx{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+#dz .fx.in{opacity:1;transform:none}
+/* 読むほど、言葉に日が差す */
+#dz .rv{margin:0;font-size:clamp(20px,2.1vw,26px);line-height:2.2;letter-spacing:.1em;color:var(--dim)}
+#dz .rv span{transition:color .35s}
+#dz .rv span.on{color:var(--ink)}
+#dz .rv span.hl.on{color:var(--sun2)}
+/* ヒーロー */
+#dz .hero{min-height:calc(100vh - 30px);padding:0;margin-top:-80px}
+#dz .stage{position:relative;max-width:1260px;height:max(700px,calc(100vh - 30px));margin:0 auto}
+#dz .stage > *{position:absolute}
+#dz .h-a{left:2%;top:26%;width:30%;aspect-ratio:1/1.05}
+#dz .h-b{left:33%;top:12%;width:26%;aspect-ratio:1/1.1}
+#dz .h-c{left:38%;bottom:5%;width:18%;aspect-ratio:1/.95}
+#dz .h-d{left:61%;top:60%;width:14%;aspect-ratio:1/1.2}
+#dz .h-i1{left:8%;top:8%;width:170px}
+#dz .h-i2{left:18%;bottom:0;width:230px}
+#dz .h-i3{left:58%;top:18%;width:96px}
+#dz .copy{right:8%;top:15%;display:flex;flex-direction:row-reverse;gap:26px;height:72%}
+#dz .copy h1{margin:0;writing-mode:vertical-rl;font-size:clamp(38px,4.4vw,62px);line-height:1.5;letter-spacing:.18em}
+#dz .copy h1 em{font-style:normal;color:var(--sun2)}
+#dz .copy p{margin:90px 0 0;writing-mode:vertical-rl;font-size:16px;line-height:2.2;letter-spacing:.2em;color:var(--sub)}
+#dz .scroll{left:24px;bottom:24px;padding:6px 16px;border-radius:999px;border:1.5px solid var(--ink);font-size:12px;line-height:1.6}
+/* 物語 */
+#dz .story .row{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-top:140px}
+#dz .story .row:first-child{margin-top:0}
+#dz .story .row.rev > :first-child{order:2}
+#dz .story .ph{aspect-ratio:1/1;max-width:400px;margin:0 auto}
+#dz .story .center{text-align:center;margin-top:160px}
+#dz .story .center .rv{font-size:clamp(24px,2.8vw,36px)}
+/* 大切にしていること（重なるカード） */
+#dz .values{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+#dz .values .side{position:sticky;top:120px;align-self:start;padding-top:60px}
+#dz .pager{display:flex;gap:6px;margin-top:26px}
+#dz .pager span{padding:6px 14px;border-radius:999px;font-family:'Lora',serif;font-size:14px;line-height:1.6;transition:background .3s}
+#dz .pager span.on{background:var(--card)}
+#dz .stack{margin:0;padding:0 0 30vh}
+#dz .stack > li{list-style:none;position:sticky;top:110px;margin-bottom:40vh;padding:36px 44px 40px;transform-origin:30% 100%;box-shadow:0 -6px 30px -20px rgba(43,38,34,.4)}
+#dz .stack > li:last-child{margin-bottom:0}
+#dz .stack .tag{display:flex;justify-content:space-between;font-family:'Lora',serif;font-size:15px;color:var(--sun2)}
+#dz .stack .ill{width:200px;height:170px;margin:10px auto 6px}
+#dz .stack .body{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center}
+#dz .stack h3{margin:0;font-size:34px;line-height:1.3;letter-spacing:.12em;text-align:center}
+#dz .stack h3::after{content:"";display:block;width:40px;height:10px;margin:12px auto 0;border-radius:0 0 20px 20px;background:var(--sun)}
+#dz .stack ul{margin:0;padding:0 0 0 30px;border-left:2px dotted var(--dim)}
+#dz .stack ul li{all:unset;display:block;position:relative;padding-left:16px;font-size:16px;line-height:2}
+#dz .stack ul li::before{content:"";position:absolute;left:0;top:.9em;width:6px;height:6px;border-radius:50%;background:var(--dim)}
+/* 波と、ひなた色の帯 */
+#dz .wave{display:block;width:100%;height:120px;margin-bottom:-1px}
+#dz .band{background:var(--sun);padding:20px 0 110px}
+#dz .band .big{aspect-ratio:21/9;border-radius:36px;margin-bottom:80px}
+#dz .times{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:40px 0 0;padding:0}
+#dz .times li{list-style:none;padding:22px 20px;text-align:center}
+#dz .times .ill{width:100%;height:96px;margin:0 auto 8px}
+#dz .times time{display:block;font-family:'Lora',serif;font-size:22px;color:var(--sun2);line-height:1.4}
+#dz .times b{display:block;font-size:17px}
+/* 見学で見てほしいこと */
+#dz .check{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:40px 0 0;padding:0}
+#dz .check li{list-style:none;padding:26px 30px}
+#dz .check b{display:flex;align-items:center;gap:12px;font-size:19px}
+#dz .check b::before{content:"";flex:none;width:26px;height:26px;border-radius:50%;background:var(--pale) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='m8 13 4 4 7-8' fill='none' stroke='%23d97f1d' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+#dz .check span{display:block;margin-top:6px;font-size:15px;color:var(--sub);line-height:1.9}
+/* よくある質問 */
+#dz details{margin-top:14px;padding:6px 30px}
+#dz summary{cursor:pointer;list-style:none;display:flex;gap:16px;align-items:center;padding:16px 0;font-weight:700;font-size:18px;line-height:1.6}
+#dz summary::-webkit-details-marker{display:none}
+#dz summary::before{content:"Q";flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--sun);font-family:'Lora',serif}
+#dz summary::after{content:"";flex:none;margin-left:auto;width:14px;height:14px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg) translateY(-4px);transition:transform .3s}
+#dz details[open] summary::after{transform:rotate(-135deg)}
+#dz details p{margin:0 0 22px 54px;font-size:16px;color:var(--sub)}
+/* CTA */
+#dz .cta .card{position:relative;padding:70px 40px;text-align:center;overflow:hidden}
+#dz .cta .card::before{content:"";position:absolute;left:50%;top:-160px;width:420px;height:420px;margin-left:-210px;border-radius:50%;background:var(--pale);opacity:.6}
+#dz .cta .card > *{position:relative}
+#dz .cta .ill.sm{width:84px;margin:0 auto 10px}
+#dz .cta .acts{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:30px}
+#dz footer.ft{padding:50px 0 120px;background:var(--ink);color:#d8cdb9;font-size:14px;line-height:1.9}
+#dz footer.ft .wrap{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between}
+/* 下層の見出し */
+#dz .pagehead{padding:40px 0 30px}
+#dz .pagehead .grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+#dz .pagehead h1{margin:0;font-size:clamp(34px,4.4vw,54px);line-height:1.45;letter-spacing:.1em}
+#dz .pagehead .ph{aspect-ratio:1/.9;max-width:470px;margin-left:auto}
+#dz .pagehead .ill{position:absolute;width:110px;left:-10px;bottom:-20px}
+#dz .bc{margin:0 0 16px;font-size:14px;color:var(--sub)}
+#dz .bc a{color:var(--sun2)}
+/* 一日のすごし方：ひなたさんが一日を歩く */
+#dz .day{position:relative;margin:20px 0 0;padding:0 0 0 70px}
+#dz .day::before{content:"";position:absolute;left:25px;top:10px;bottom:10px;border-left:2.5px dotted var(--dim)}
+#dz .day .mark{position:absolute;left:0;top:0;width:52px;height:52px;z-index:2}
+#dz .day ol{margin:0;padding:0}
+#dz .day li{list-style:none;position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;margin:0 0 22px;padding:30px 34px}
+#dz .day li::before{content:"";position:absolute;left:-52px;top:46px;width:14px;height:14px;border-radius:50%;background:var(--sun);border:3px solid var(--bg)}
+#dz .day time{font-family:'Lora',serif;font-size:26px;color:var(--sun2);line-height:1.4}
+#dz .day h3{margin:2px 0 6px;font-size:24px;line-height:1.5}
+#dz .day p{margin:0;font-size:16px;color:var(--sub)}
+#dz .day .ph{aspect-ratio:4/3}
+#dz .day .ill{width:100%;max-width:200px;height:130px;margin:0 auto}
+#dz .small{font-size:14px;color:var(--sub)}
+/* ご利用までの流れ */
+#dz .steps{counter-reset:s;margin:30px 0 0;padding:0;display:grid;gap:20px}
+#dz .steps li{list-style:none;counter-increment:s;display:grid;grid-template-columns:90px 1fr;gap:24px;align-items:start;padding:32px 36px}
+#dz .steps li::before{content:counter(s,decimal-leading-zero);display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--sun);font-family:'Lora',serif;font-size:26px}
+#dz .steps h3{margin:6px 0 4px;font-size:23px}
+#dz .steps p{margin:0;font-size:16px;color:var(--sub)}
+#dz table{width:100%;border-collapse:collapse;font-size:16px}
+#dz th,#dz td{padding:18px 14px;border-bottom:2px dotted var(--dim);text-align:left;vertical-align:top}
+#dz tr:last-child th,#dz tr:last-child td{border-bottom:0}
+#dz th{width:9em;color:var(--sun2);white-space:nowrap}
+/* 見学フォーム */
+#dz form{display:grid;gap:20px;padding:40px}
+#dz label{display:grid;gap:6px;font-weight:700;font-size:16px}
+#dz label small{font-weight:400;color:var(--sub)}
+#dz input,#dz select,#dz textarea{font:inherit;font-size:18px;padding:13px 16px;border:2px solid #e4dccf;border-radius:14px;background:var(--bg);color:var(--ink)}
+#dz input:focus,#dz select:focus,#dz textarea:focus{outline:none;border-color:var(--sun)}
+#dz .map{aspect-ratio:4/3;overflow:hidden}
+@media (max-width:900px){
+ #dz{font-size:17px}
+ #dz header.top{padding:10px 0}
+ #dz .hd{flex-wrap:wrap;gap:8px;padding:0 12px}
+ #dz .logo{padding:6px 14px 6px 10px}
+ #dz .logo b{font-size:18px}
+ #dz .hcta{margin-left:auto;padding:10px 14px;font-size:13px}
+ #dz nav{order:3;width:100%;margin:0;overflow-x:auto;border-radius:16px}
+ #dz nav ul{width:max-content}
+ #dz nav a{font-size:13px;padding:6px 12px}
+ #dz section{padding:80px 0}
+ #dz .hero{margin-top:-120px;min-height:0}
+ #dz .stage{height:auto;min-height:0;padding:150px 0 40px;display:grid;grid-template-columns:1fr 1fr;gap:14px 10px}
+ #dz .stage > *{position:relative;inset:auto!important;width:auto!important}
+ #dz .copy{grid-column:1/-1;order:-1;height:auto;flex-direction:column;gap:0;padding:0 22px 10px}
+ #dz .copy h1{writing-mode:horizontal-tb;font-size:34px;letter-spacing:.1em}
+ #dz .copy p{writing-mode:horizontal-tb;margin:16px 0 0;font-size:15px;letter-spacing:.08em}
+ #dz .h-a{margin-left:12px}#dz .h-b{margin-right:12px;margin-top:40px}
+ #dz .h-c{margin-left:40px}#dz .h-d{margin-right:30px;margin-top:-30px}
+ #dz .h-i1,#dz .h-i3,#dz .scroll{display:none}
+ #dz .h-i2{grid-column:1/-1;width:130px!important;margin:0 auto}
+ #dz .story .row{grid-template-columns:1fr;gap:30px;margin-top:90px}
+ #dz .story .row.rev > :first-child{order:0}
+ #dz .story .ph{max-width:300px}
+ #dz .values{grid-template-columns:1fr;gap:20px}
+ #dz .values .side{position:relative;top:0;padding-top:0}
+ #dz .pager{display:none}
+ #dz .stack > li{top:90px;padding:26px 22px 30px;margin-bottom:24vh}
+ #dz .stack .body{grid-template-columns:1fr;gap:16px}
+ #dz .stack ul{border-left:0;border-top:2px dotted var(--dim);padding:16px 0 0}
+ #dz .stack .ill{width:160px;height:136px}
+ #dz .wave{height:60px}
+ #dz .band .big{aspect-ratio:4/3;border-radius:24px;margin-bottom:50px}
+ #dz .times{grid-template-columns:1fr 1fr;gap:12px}
+ #dz .times li{padding:16px 12px}
+ #dz .times .ill{height:76px}
+ #dz .check{grid-template-columns:1fr}
+ #dz details{padding:4px 20px}
+ #dz details p{margin-left:0}
+ #dz .cta .card{padding:50px 22px}
+ #dz .pagehead .grid{grid-template-columns:1fr;gap:20px}
+ #dz .pagehead .ph{margin:0 auto;max-width:330px}
+ #dz .day{padding-left:46px}
+ #dz .day::before{left:16px}
+ #dz .day .mark{width:36px;height:36px}
+ #dz .day li{grid-template-columns:1fr;gap:14px;padding:24px 22px}
+ #dz .day li::before{left:-37px;top:36px}
+ #dz .steps li{grid-template-columns:1fr;gap:10px;padding:26px 22px}
+ #dz .steps li::before{width:56px;height:56px;font-size:22px}
+ #dz th{width:5em;white-space:normal;padding-right:8px}
+ #dz form{padding:26px 20px}
+}
+@media (prefers-reduced-motion:reduce){#dz .fx{opacity:1;transform:none}#dz .float{animation:none}#dz .rv span{color:var(--ink)}}
+</style>
+<p class="note">提案用サンプル｜架空の事業所です。実在の施設とは関係ありません。</p>
+<header class="top"><div class="hd">
+<a class="logo maru" href="care-engawa.html"><svg viewBox="0 0 46 40" aria-hidden="true"><path d="M7 26a16 16 0 0 1 32 0Z" fill="#f5a34a"/><rect x="2" y="28" width="42" height="6" rx="3" fill="#2b2622"/></svg><span><small>デイサービス</small><b>えんがわ</b></span></a>
+<nav aria-label="メインメニュー"><ul><li><a href="care-engawa.html" aria-current=page>ホーム</a></li><li><a href="care-engawa-day.html">一日のすごし方</a></li><li><a href="care-engawa-flow.html">ご利用までの流れ</a></li><li><a href="care-engawa-visit.html">見学・アクセス</a></li></ul></nav>
+<a class="hcta" href="care-engawa-visit.html#form">見学・<br>お問い合わせ</a>
+</div></header>
+<main>
+<section class="hero"><div class="stage">
+<figure class="ph b1 h-a fx"><img src="img/dz/hero.jpg" alt="縁側にすわって庭をながめる二人の後ろ姿" style="object-position:30% 50%"></figure>
+<figure class="ph b2 h-b fx"><img src="img/dz/tea.jpg" alt="急須でお茶をそそぐ手元"></figure>
+<figure class="ph b3 h-c fx"><img src="img/dz/lunch.jpg" alt="ごはんとみそ汁の定食"></figure>
+<figure class="ph b4 h-d fx"><img src="img/dz/engawa.jpg" alt="庭に面した木の縁側"></figure>
+<div class="h-i1 float"><svg class="ill" viewBox="0 0 150 150" aria-hidden="true"><ellipse cx="54" cy="123" rx="7.5" ry="4.5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="70" cy="123" rx="7.5" ry="4.5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 114Q43 92 62 91Q81 92 79 114Q78 123 62 123Q46 123 45 114Z" fill="#ffb48a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 102h18v12q0 6-6 6h-6q-6 0-6-6Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="62" cy="109" r="2" fill="#ff9fb2"/><circle cx="43" cy="109" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M76 98Q82 90 82 85" fill="none" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round"/><circle cx="82" cy="80" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="62" cy="76" rx="22" ry="20.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M39 82Q38 53 62 53Q86 53 85 82Q81 70 67 67Q59 73 54 66Q46 70 39 82Z" fill="#8a5e48" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M77 56Q77.9 60.1 82 61Q77.9 61.9 77 66Q76.1 61.9 72 61Q76.1 60.1 77 56Z" fill="#ffd76e" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/><ellipse cx="54" cy="78" rx="3.3" ry="4" fill="#5a3d33"/><circle cx="55.2" cy="76.4" r="1.4" fill="#fff"/><circle cx="53" cy="79.8" r=".7" fill="#fff"/><ellipse cx="70" cy="78" rx="3.3" ry="4" fill="#5a3d33"/><circle cx="71.2" cy="76.4" r="1.4" fill="#fff"/><circle cx="69" cy="79.8" r=".7" fill="#fff"/><path d="M58 86q2 2.5 4 0q2 2.5 4 0" fill="none" stroke="#5a3d33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="49" cy="85" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><ellipse cx="75" cy="85" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><circle cx="135.0" cy="112.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="131.8" cy="122.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="123.3" cy="128.2" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="112.7" cy="128.2" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="104.2" cy="122.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="101.0" cy="112.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="104.2" cy="102.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="112.7" cy="95.8" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="123.3" cy="95.8" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="131.8" cy="102.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><ellipse cx="112.4" cy="125.7" rx="3.5" ry="2.1" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="123.6" cy="125.7" rx="3.5" ry="2.1" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="118" cy="112" rx="14" ry="13.2" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="131.3" cy="107.1" r="2.8" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="105.4" cy="117.6" r="2.5" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="112.7" cy="105.0" rx="3.1" ry="1.7" fill="#fff" opacity=".6" transform="rotate(-30 112.7 105.0)"/><ellipse cx="113.4" cy="112.0" rx="1.7" ry="2.1" fill="#5a3d33"/><circle cx="113.9" cy="111.2" r="0.7" fill="#fff"/><ellipse cx="122.6" cy="112.0" rx="1.7" ry="2.1" fill="#5a3d33"/><circle cx="123.2" cy="111.2" r="0.7" fill="#fff"/><path d="M116.0 115.4q1.0 1.4 2.0 0q1.0 1.4 2.0 0" fill="none" stroke="#5a3d33" stroke-width="2" stroke-linecap="round"/><ellipse cx="109.6" cy="114.8" rx="2.8" ry="1.7" fill="#ff9fae"/><ellipse cx="126.4" cy="114.8" rx="2.8" ry="1.7" fill="#ff9fae"/><path d="M110 34Q111.08 38.92 116 40Q111.08 41.08 110 46Q108.92 41.08 104 40Q108.92 38.92 110 34Z" fill="#ffd76e" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/><path d="M24 44Q24.72 47.28 28 48Q24.72 48.72 24 52Q23.28 48.72 20 48Q23.28 47.28 24 44Z" fill="#ffc6d0" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+<div class="h-i2 float d2"><svg class="ill" viewBox="0 0 180 170" aria-hidden="true"><path d="M26 134v14M154 134v14" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="120" width="164" height="14" rx="7" fill="#ecb987" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="72" cy="123" rx="7" ry="5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="85" cy="122" rx="7" ry="5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M47 112Q45 90 64 89Q83 90 81 112Q80 121 64 121Q48 121 47 112Z" fill="#ffc6d0" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M61 92v26M67 92v26" stroke="#7a5646" stroke-width="1.6" stroke-dasharray="1 4" stroke-linecap="round"/><circle cx="57" cy="105" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="71" cy="105" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="64" cy="74" rx="22" ry="20.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 74a8 8 0 0 1 5-13a9 9 0 0 1 17-8a9 9 0 0 1 17 8a8 8 0 0 1 5 13Q76 64 64 65Q52 64 42 74Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="64" cy="48" r="7" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="77.0" cy="56.4" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="80.4" cy="58.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="79.1" cy="62.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="74.9" cy="62.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="73.6" cy="58.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="77" cy="60" r="2.0" fill="#ffd76e" stroke="#7a5646" stroke-width="1.6"/><path d="M52 77q4-5 8 0M68 77q4-5 8 0" fill="none" stroke="#5a3d33" stroke-width="2.6" stroke-linecap="round"/><path d="M60 84q2 2.5 4 0q2 2.5 4 0" fill="none" stroke="#5a3d33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="51" cy="83" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><ellipse cx="77" cy="83" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><path d="M67 95q-3-5 1-9M74 95q-3-5 1-9" fill="none" stroke="#7a5646" stroke-width="2" stroke-linecap="round"/><path d="M63 99h16l-1.5 11q-1 4-5 4h-3q-4 0-5-4Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M71 107c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-2a4.5 4.5 0 0 1 9 2c0 3-3 6-9 10Z" fill="#ffb3c4" stroke="#7a5646" stroke-width="2" stroke-linejoin="round" transform="scale(1)"/><circle cx="163.0" cy="100.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="159.8" cy="110.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="151.3" cy="116.2" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="140.7" cy="116.2" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="132.2" cy="110.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="129.0" cy="100.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="132.2" cy="90.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="140.7" cy="83.8" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="151.3" cy="83.8" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="159.8" cy="90.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><ellipse cx="140.4" cy="113.7" rx="3.5" ry="2.1" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="151.6" cy="113.7" rx="3.5" ry="2.1" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="146" cy="100" rx="14" ry="13.2" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="158.6" cy="106.3" r="2.5" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="133.4" cy="105.6" r="2.5" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="140.7" cy="93.0" rx="3.1" ry="1.7" fill="#fff" opacity=".6" transform="rotate(-30 140.7 93.0)"/><ellipse cx="141.4" cy="100.0" rx="1.7" ry="2.1" fill="#5a3d33"/><circle cx="141.9" cy="99.2" r="0.7" fill="#fff"/><ellipse cx="150.6" cy="100.0" rx="1.7" ry="2.1" fill="#5a3d33"/><circle cx="151.2" cy="99.2" r="0.7" fill="#fff"/><path d="M144.0 103.4q1.0 1.4 2.0 0q1.0 1.4 2.0 0" fill="none" stroke="#5a3d33" stroke-width="2" stroke-linecap="round"/><ellipse cx="137.6" cy="102.8" rx="2.8" ry="1.7" fill="#ff9fae"/><ellipse cx="154.4" cy="102.8" rx="2.8" ry="1.7" fill="#ff9fae"/><path d="M112 34Q113.08 38.92 118 40Q113.08 41.08 112 46Q110.92 41.08 106 40Q110.92 38.92 112 34Z" fill="#ffd76e" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/><path d="M28 48Q28.72 51.28 32 52Q28.72 52.72 28 56Q27.28 52.72 24 52Q27.28 51.28 28 48Z" fill="#ffc6d0" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+<div class="h-i3 float d3"><svg class="ill sm" viewBox="0 0 90 90" aria-hidden="true"><circle cx="70.0" cy="44.0" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="65.2" cy="58.7" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="52.7" cy="67.8" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="37.3" cy="67.8" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="24.8" cy="58.7" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="20.0" cy="44.0" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="24.8" cy="29.3" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="37.3" cy="20.2" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="52.7" cy="20.2" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="65.2" cy="29.3" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><ellipse cx="36.2" cy="65.6" rx="5.5" ry="3.3" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="53.8" cy="65.6" rx="5.5" ry="3.3" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="45" cy="44" rx="22" ry="20.7" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="65.9" cy="36.3" r="4.4" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25.2" cy="52.8" r="4.0" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="36.6" cy="33.0" rx="4.8" ry="2.6" fill="#fff" opacity=".6" transform="rotate(-30 36.6 33.0)"/><ellipse cx="37.7" cy="44.0" rx="2.6" ry="3.3" fill="#5a3d33"/><circle cx="38.6" cy="42.7" r="1.1" fill="#fff"/><ellipse cx="52.3" cy="44.0" rx="2.6" ry="3.3" fill="#5a3d33"/><circle cx="53.1" cy="42.7" r="1.1" fill="#fff"/><path d="M41.9 49.3q1.5 2.2 3.1 0q1.5 2.2 3.1 0" fill="none" stroke="#5a3d33" stroke-width="2" stroke-linecap="round"/><ellipse cx="31.8" cy="48.4" rx="4.4" ry="2.6" fill="#ff9fae"/><ellipse cx="58.2" cy="48.4" rx="4.4" ry="2.6" fill="#ff9fae"/></svg></div>
+<div class="copy fx"><h1 class="maru">ひなたに<br><em>いつもの</em>場所</h1><p>家とまちのあいだの縁側のように。<br>デイサービス えんがわ</p></div>
+<span class="scroll lat">Scroll</span>
+</div></section>
+
+<section class="story"><div class="wrap">
+<div class="row"><p class="rv maru">年をかさねると、<br>できないことが、<br>少しずつふえていく。<br>家で過ごす一日が、<br>ながく感じる日もある。</p><div style="width:170px;margin:0 auto" class="float"><svg class="ill" viewBox="0 0 190 150" aria-hidden="true"><ellipse cx="52" cy="121" rx="7.5" ry="4.5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="68" cy="121" rx="7.5" ry="4.5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M43 112Q41 90 60 89Q79 90 77 112Q76 121 60 121Q44 121 43 112Z" fill="#ffc6d0" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M57 92v26M63 92v26" stroke="#7a5646" stroke-width="1.6" stroke-dasharray="1 4" stroke-linecap="round"/><circle cx="41" cy="107" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="87" cy="99" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="60" cy="74" rx="22" ry="20.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 74a8 8 0 0 1 5-13a9 9 0 0 1 17-8a9 9 0 0 1 17 8a8 8 0 0 1 5 13Q72 64 60 65Q48 64 38 74Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="48" r="7" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="73.0" cy="56.4" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="76.4" cy="58.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="75.1" cy="62.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="70.9" cy="62.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="69.6" cy="58.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="73" cy="60" r="2.0" fill="#ffd76e" stroke="#7a5646" stroke-width="1.6"/><path d="M48 77q4-5 8 0M64 77q4-5 8 0" fill="none" stroke="#5a3d33" stroke-width="2.6" stroke-linecap="round"/><path d="M56 84q2 2.5 4 0q2 2.5 4 0" fill="none" stroke="#5a3d33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="47" cy="83" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><ellipse cx="73" cy="83" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><ellipse cx="122" cy="117" rx="7.5" ry="4.5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="138" cy="117" rx="7.5" ry="4.5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M113 108Q111 86 130 85Q149 86 147 108Q146 117 130 117Q114 117 113 108Z" fill="#d3efd7" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M121 96h18v12q0 6-6 6h-6q-6 0-6-6Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="130" cy="103" r="2" fill="#ff9fb2"/><circle cx="103" cy="95" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="149" cy="103" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="130" cy="70" rx="22" ry="20.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M107 76Q106 47 130 47Q154 47 153 76Q149 64 135 61Q127 67 122 60Q114 64 107 76Z" fill="#8a5e48" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M145 50Q145.9 54.1 150 55Q145.9 55.9 145 60Q144.1 55.9 140 55Q144.1 54.1 145 50Z" fill="#ffd76e" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/><ellipse cx="122" cy="72" rx="3.3" ry="4" fill="#5a3d33"/><circle cx="123.2" cy="70.4" r="1.4" fill="#fff"/><circle cx="121" cy="73.8" r=".7" fill="#fff"/><ellipse cx="138" cy="72" rx="3.3" ry="4" fill="#5a3d33"/><circle cx="139.2" cy="70.4" r="1.4" fill="#fff"/><circle cx="137" cy="73.8" r=".7" fill="#fff"/><path d="M126 80q2 2.5 4 0q2 2.5 4 0" fill="none" stroke="#5a3d33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="117" cy="79" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><ellipse cx="143" cy="79" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><path d="M95 33c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-2a4.5 4.5 0 0 1 9 2c0 3-3 6-9 10Z" fill="#ff9fb2" stroke="#7a5646" stroke-width="2" stroke-linejoin="round" transform="scale(1)"/><path d="M160 25Q160.9 29.1 165 30Q160.9 30.9 160 35Q159.1 30.9 155 30Q159.1 29.1 160 25Z" fill="#ffd76e" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/></svg></div></div>
+<div class="row rev"><p class="rv maru">えんがわは、そんな毎日に、<br>縁側のような居場所をつくります。<br>家でもなく、外でもない。<br><b>日なたで、だれかとお茶をのむ場所。</b></p><figure class="ph b2 fx"><img src="img/dz/album.jpg" alt="テーブルでお茶を飲みながらアルバムを見る様子"></figure></div>
+<div class="center"><p class="rv maru">朝はお迎えに行き、<br>夕方には、ご自宅へ。<br>ご本人の「いつもの毎日」と、<br><b>ご家族がひと息つける時間</b>を、<br>いっしょに守ります。</p></div>
+</div></section>
+
+<section><div class="wrap values">
+<div class="side"><p class="kick">いつもの場所であるために</p><h2 class="maru">えんがわが<br>大切にしていること</h2><div class="pager lat" aria-hidden="true"><span class="on">01</span><span>02</span><span>03</span></div></div>
+<ol class="stack">
+<li class="card"><div class="tag"><span>01</span><span class="lat">Hinata</span></div><svg class="ill" viewBox="0 0 180 170" aria-hidden="true"><path d="M26 134v14M154 134v14" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="120" width="164" height="14" rx="7" fill="#ecb987" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="72" cy="123" rx="7" ry="5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="85" cy="122" rx="7" ry="5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M47 112Q45 90 64 89Q83 90 81 112Q80 121 64 121Q48 121 47 112Z" fill="#ffc6d0" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M61 92v26M67 92v26" stroke="#7a5646" stroke-width="1.6" stroke-dasharray="1 4" stroke-linecap="round"/><circle cx="57" cy="105" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="71" cy="105" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="64" cy="74" rx="22" ry="20.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 74a8 8 0 0 1 5-13a9 9 0 0 1 17-8a9 9 0 0 1 17 8a8 8 0 0 1 5 13Q76 64 64 65Q52 64 42 74Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="64" cy="48" r="7" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="77.0" cy="56.4" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="80.4" cy="58.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="79.1" cy="62.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="74.9" cy="62.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="73.6" cy="58.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="77" cy="60" r="2.0" fill="#ffd76e" stroke="#7a5646" stroke-width="1.6"/><path d="M52 77q4-5 8 0M68 77q4-5 8 0" fill="none" stroke="#5a3d33" stroke-width="2.6" stroke-linecap="round"/><path d="M60 84q2 2.5 4 0q2 2.5 4 0" fill="none" stroke="#5a3d33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="51" cy="83" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><ellipse cx="77" cy="83" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><path d="M67 95q-3-5 1-9M74 95q-3-5 1-9" fill="none" stroke="#7a5646" stroke-width="2" stroke-linecap="round"/><path d="M63 99h16l-1.5 11q-1 4-5 4h-3q-4 0-5-4Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M71 107c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-2a4.5 4.5 0 0 1 9 2c0 3-3 6-9 10Z" fill="#ffb3c4" stroke="#7a5646" stroke-width="2" stroke-linejoin="round" transform="scale(1)"/><circle cx="163.0" cy="100.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="159.8" cy="110.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="151.3" cy="116.2" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="140.7" cy="116.2" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="132.2" cy="110.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="129.0" cy="100.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="132.2" cy="90.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="140.7" cy="83.8" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="151.3" cy="83.8" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="159.8" cy="90.0" r="3.1" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><ellipse cx="140.4" cy="113.7" rx="3.5" ry="2.1" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="151.6" cy="113.7" rx="3.5" ry="2.1" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="146" cy="100" rx="14" ry="13.2" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="158.6" cy="106.3" r="2.5" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="133.4" cy="105.6" r="2.5" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="140.7" cy="93.0" rx="3.1" ry="1.7" fill="#fff" opacity=".6" transform="rotate(-30 140.7 93.0)"/><ellipse cx="141.4" cy="100.0" rx="1.7" ry="2.1" fill="#5a3d33"/><circle cx="141.9" cy="99.2" r="0.7" fill="#fff"/><ellipse cx="150.6" cy="100.0" rx="1.7" ry="2.1" fill="#5a3d33"/><circle cx="151.2" cy="99.2" r="0.7" fill="#fff"/><path d="M144.0 103.4q1.0 1.4 2.0 0q1.0 1.4 2.0 0" fill="none" stroke="#5a3d33" stroke-width="2" stroke-linecap="round"/><ellipse cx="137.6" cy="102.8" rx="2.8" ry="1.7" fill="#ff9fae"/><ellipse cx="154.4" cy="102.8" rx="2.8" ry="1.7" fill="#ff9fae"/><path d="M112 34Q113.08 38.92 118 40Q113.08 41.08 112 46Q110.92 41.08 106 40Q110.92 38.92 112 34Z" fill="#ffd76e" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/><path d="M28 48Q28.72 51.28 32 52Q28.72 52.72 28 56Q27.28 52.72 24 52Q27.28 51.28 28 48Z" fill="#ffc6d0" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/></svg><div class="body"><h3 class="maru">日なた</h3><ul><li>あたたかく、明るい場所をととのえる</li><li>季節の移りかわりを、毎日に取り入れる</li><li>ひとりで過ごしたい時間も、大切にする</li></ul></div></li>
+<li class="card"><div class="tag"><span>02</span><span class="lat">Kotoba</span></div><svg class="ill" viewBox="0 0 200 170" aria-hidden="true"><path d="M26 134v14M174 134v14" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="120" width="184" height="14" rx="7" fill="#ecb987" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="64" cy="123" rx="7" ry="5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="77" cy="122" rx="7" ry="5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M39 112Q37 90 56 89Q75 90 73 112Q72 121 56 121Q40 121 39 112Z" fill="#d3efd7" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="49" cy="105" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="75" cy="107" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="56" cy="74" rx="22" ry="20.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 76a7 7 0 0 1 3-12a6 6 0 0 1 9-3M78 76a7 7 0 0 0-3-12a6 6 0 0 0-9-3" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 57q3-5 6-1" fill="none" stroke="#7a5646" stroke-width="2" stroke-linecap="round"/><ellipse cx="48" cy="76" rx="3.3" ry="4" fill="#5a3d33"/><circle cx="49.2" cy="74.4" r="1.4" fill="#fff"/><circle cx="47" cy="77.8" r=".7" fill="#fff"/><ellipse cx="64" cy="76" rx="3.3" ry="4" fill="#5a3d33"/><circle cx="65.2" cy="74.4" r="1.4" fill="#fff"/><circle cx="63" cy="77.8" r=".7" fill="#fff"/><circle cx="48" cy="76" r="7" fill="none" stroke="#7a5646" stroke-width="2.2"/><circle cx="64" cy="76" r="7" fill="none" stroke="#7a5646" stroke-width="2.2"/><path d="M55 75h2" stroke="#7a5646" stroke-width="2.2"/><path d="M52 84q2 2.5 4 0q2 2.5 4 0" fill="none" stroke="#5a3d33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="43" cy="83" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><ellipse cx="69" cy="83" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><ellipse cx="138" cy="139" rx="7.5" ry="4.5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="154" cy="139" rx="7.5" ry="4.5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M129 130Q127 108 146 107Q165 108 163 130Q162 139 146 139Q130 139 129 130Z" fill="#ffb48a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M137 118h18v12q0 6-6 6h-6q-6 0-6-6Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="146" cy="125" r="2" fill="#ff9fb2"/><circle cx="127" cy="125" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="173" cy="117" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="146" cy="92" rx="22" ry="20.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M123 98Q122 69 146 69Q170 69 169 98Q165 86 151 83Q143 89 138 82Q130 86 123 98Z" fill="#8a5e48" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M161 72Q161.9 76.1 166 77Q161.9 77.9 161 82Q160.1 77.9 156 77Q160.1 76.1 161 72Z" fill="#ffd76e" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/><ellipse cx="138" cy="94" rx="3.3" ry="4" fill="#5a3d33"/><circle cx="139.2" cy="92.4" r="1.4" fill="#fff"/><circle cx="137" cy="95.8" r=".7" fill="#fff"/><ellipse cx="154" cy="94" rx="3.3" ry="4" fill="#5a3d33"/><circle cx="155.2" cy="92.4" r="1.4" fill="#fff"/><circle cx="153" cy="95.8" r=".7" fill="#fff"/><path d="M142 102q2 2.5 4 0q2 2.5 4 0" fill="none" stroke="#5a3d33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="133" cy="101" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><ellipse cx="159" cy="101" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><path d="M100 35c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-2a4.5 4.5 0 0 1 9 2c0 3-3 6-9 10Z" fill="#ff9fb2" stroke="#7a5646" stroke-width="2" stroke-linejoin="round" transform="scale(1)"/><path d="M122 43Q122.9 47.1 127 48Q122.9 48.9 122 53Q121.1 48.9 117 48Q121.1 47.1 122 43Z" fill="#ffd76e" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/><path d="M80 46Q80.72 49.28 84 50Q80.72 50.72 80 54Q79.28 50.72 76 50Q79.28 49.28 80 46Z" fill="#ffc6d0" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/></svg><div class="body"><h3 class="maru">ことば</h3><ul><li>目線を合わせて、ゆっくり話す</li><li>「できたこと」を、言葉にして伝える</li><li>その日の様子を、ご家族に届ける</li></ul></div></li>
+<li class="card"><div class="tag"><span>03</span><span class="lat">Itsumo</span></div><svg class="ill" viewBox="0 0 150 140" aria-hidden="true"><ellipse cx="67" cy="117" rx="7.5" ry="4.5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="83" cy="117" rx="7.5" ry="4.5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M58 108Q56 86 75 85Q94 86 92 108Q91 117 75 117Q59 117 58 108Z" fill="#d3efd7" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M61 92Q55 84 55 79" fill="none" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round"/><circle cx="55" cy="74" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M89 92Q95 84 95 79" fill="none" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round"/><circle cx="95" cy="74" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="75" cy="70" rx="22" ry="20.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 72a7 7 0 0 1 3-12a6 6 0 0 1 9-3M97 72a7 7 0 0 0-3-12a6 6 0 0 0-9-3" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M69 53q3-5 6-1" fill="none" stroke="#7a5646" stroke-width="2" stroke-linecap="round"/><ellipse cx="67" cy="72" rx="3.3" ry="4" fill="#5a3d33"/><circle cx="68.2" cy="70.4" r="1.4" fill="#fff"/><circle cx="66" cy="73.8" r=".7" fill="#fff"/><ellipse cx="83" cy="72" rx="3.3" ry="4" fill="#5a3d33"/><circle cx="84.2" cy="70.4" r="1.4" fill="#fff"/><circle cx="82" cy="73.8" r=".7" fill="#fff"/><circle cx="67" cy="72" r="7" fill="none" stroke="#7a5646" stroke-width="2.2"/><circle cx="83" cy="72" r="7" fill="none" stroke="#7a5646" stroke-width="2.2"/><path d="M74 71h2" stroke="#7a5646" stroke-width="2.2"/><path d="M71 80q2 2.5 4 0q2 2.5 4 0" fill="none" stroke="#5a3d33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="62" cy="79" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><ellipse cx="88" cy="79" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><path d="M30 30Q31.08 34.92 36 36Q31.08 37.08 30 42Q28.92 37.08 24 36Q28.92 34.92 30 30Z" fill="#ffd76e" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/><path d="M122 29Q122.9 33.1 127 34Q122.9 34.9 122 39Q121.1 34.9 117 34Q121.1 33.1 122 29Z" fill="#ffc6d0" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/><path d="M125 75c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-2a4.5 4.5 0 0 1 9 2c0 3-3 6-9 10Z" fill="#ff9fb2" stroke="#7a5646" stroke-width="2" stroke-linejoin="round" transform="scale(1)"/></svg><div class="body"><h3 class="maru">いつも<br>どおり</h3><ul><li>家での暮らし方を、まず聞かせてもらう</li><li>できることは、なるべくご自分で</li><li>体の変化に気づいたら、すぐに共有する</li></ul></div></li>
+</ol>
+</div></section>
+
+<svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C240 10 420 10 720 60S1200 120 1440 40V120H0Z" fill="#ef9a3a"/></svg>
+<section class="band"><div class="wrap">
+<figure class="ph big fx"><img src="img/dz/hero.jpg" alt="縁側から庭をながめる二人" style="object-position:50% 60%"></figure>
+<p class="kick" style="color:var(--ink)">一日のすごし方</p>
+<h2 class="maru fx">朝の日なたから<br>夕方の日なたまで</h2>
+<ul class="times">
+<li class="card fx"><svg class="ill" viewBox="0 0 210 130" aria-hidden="true"><path d="M14 92q0-30 28-34l26-28q6-6 14-6h52q16 0 26 18l14 16q14 4 16 16v18q0 6-6 6H20q-6 0-6-6Z" fill="#ffb48a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 36q4-4 10-4h44q10 0 16 14H64Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M104 32v14" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="182" cy="84" r="5" fill="#fff1b3" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="56" cy="104" r="14" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="156" cy="104" r="14" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="56" cy="104" r="5" fill="#7a5646"/><circle cx="156" cy="104" r="5" fill="#7a5646"/><path d="M30 78q6 5 12 0" fill="none" stroke="#7a5646" stroke-width="2.2" stroke-linecap="round"/><path d="M84 42l10-8M96 42l6-5" stroke="#bfe4ef" stroke-width="3" stroke-linecap="round"/><circle cx="192.0" cy="22.0" r="2.9" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="188.9" cy="31.4" r="2.9" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="180.9" cy="37.2" r="2.9" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="171.1" cy="37.2" r="2.9" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="163.1" cy="31.4" r="2.9" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="160.0" cy="22.0" r="2.9" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="163.1" cy="12.6" r="2.9" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="171.1" cy="6.8" r="2.9" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="180.9" cy="6.8" r="2.9" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="188.9" cy="12.6" r="2.9" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><ellipse cx="170.8" cy="34.7" rx="3.2" ry="1.9" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="181.2" cy="34.7" rx="3.2" ry="1.9" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="176" cy="22" rx="13" ry="12.2" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="187.7" cy="27.9" r="2.3" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="164.3" cy="27.2" r="2.3" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="171.1" cy="15.5" rx="2.9" ry="1.6" fill="#fff" opacity=".6" transform="rotate(-30 171.1 15.5)"/><ellipse cx="171.7" cy="22.0" rx="1.6" ry="1.9" fill="#5a3d33"/><circle cx="172.2" cy="21.2" r="0.7" fill="#fff"/><ellipse cx="180.3" cy="22.0" rx="1.6" ry="1.9" fill="#5a3d33"/><circle cx="180.8" cy="21.2" r="0.7" fill="#fff"/><path d="M174.2 25.1q0.9 1.3 1.8 0q0.9 1.3 1.8 0" fill="none" stroke="#5a3d33" stroke-width="2" stroke-linecap="round"/><ellipse cx="168.2" cy="24.6" rx="2.6" ry="1.6" fill="#ff9fae"/><ellipse cx="183.8" cy="24.6" rx="2.6" ry="1.6" fill="#ff9fae"/><path d="M126 7Q126.9 11.1 131 12Q126.9 12.9 126 17Q125.1 12.9 121 12Q125.1 11.1 126 7Z" fill="#ffd76e" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/><path d="M30 25c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-2a4.5 4.5 0 0 1 9 2c0 3-3 6-9 10Z" fill="#ff9fb2" stroke="#7a5646" stroke-width="2" stroke-linejoin="round" transform="scale(1)"/></svg><time>9:00</time><b>お迎え</b></li>
+<li class="card fx"><svg class="ill" viewBox="0 0 150 130" aria-hidden="true"><path d="M14 62h122v20q0 30-30 30H44q-30 0-30-30Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 70h106" stroke="#bfe4ef" stroke-width="9" stroke-linecap="round"/><circle cx="40" cy="58" r="7" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="52" cy="53" r="5" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M98 54q0-12 12-12t12 12Z" fill="#fff1b3" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="116" cy="47" r="1.8" fill="#5a3d33"/><path d="M121 49l5 1-5 2" fill="#ffb48a" stroke="#7a5646" stroke-width="1.6" stroke-linejoin="round"/><path d="M62 36q-5-7 0-14q5-7 0-14" fill="none" stroke="#7a5646" stroke-width="2.3" stroke-linecap="round"/><path d="M80 36q-5-7 0-14q5-7 0-14" fill="none" stroke="#7a5646" stroke-width="2.3" stroke-linecap="round"/><path d="M130 27c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-2a4.5 4.5 0 0 1 9 2c0 3-3 6-9 10Z" fill="#ff9fb2" stroke="#7a5646" stroke-width="2" stroke-linejoin="round" transform="scale(1)"/></svg><time>10:00</time><b>お風呂</b></li>
+<li class="card fx"><svg class="ill" viewBox="0 0 150 120" aria-hidden="true"><ellipse cx="75" cy="94" rx="62" ry="14" fill="#ffe1cf" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 60h46q0 30-23 30t-23-30Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 60q19-18 38 0" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M90 66h32q0 22-16 22t-16-22Z" fill="#ffb48a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M118 30l-24 42M128 34l-28 38" stroke="#7a5646" stroke-width="2.6" stroke-linecap="round"/><path d="M54 77q2.5 3 5 0q2.5 3 5 0" fill="none" stroke="#5a3d33" stroke-width="2" stroke-linecap="round"/><ellipse cx="52" cy="72" rx="1.8" ry="2.2" fill="#5a3d33"/><ellipse cx="66" cy="72" rx="1.8" ry="2.2" fill="#5a3d33"/><ellipse cx="46" cy="77" rx="3" ry="2" fill="#ff9fae"/><ellipse cx="72" cy="77" rx="3" ry="2" fill="#ff9fae"/><path d="M30 34Q31.08 38.92 36 40Q31.08 41.08 30 46Q28.92 41.08 24 40Q28.92 38.92 30 34Z" fill="#ffd76e" stroke="#7a5646" stroke-width="1.8" stroke-linejoin="round"/></svg><time>12:00</time><b>お昼ごはん</b></li>
+<li class="card fx"><svg class="ill" viewBox="0 0 180 170" aria-hidden="true"><path d="M26 134v14M154 134v14" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="120" width="164" height="14" rx="7" fill="#ecb987" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="72" cy="123" rx="7" ry="5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="85" cy="122" rx="7" ry="5" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M47 112Q45 90 64 89Q83 90 81 112Q80 121 64 121Q48 121 47 112Z" fill="#ffc6d0" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M61 92v26M67 92v26" stroke="#7a5646" stroke-width="1.6" stroke-dasharray="1 4" stroke-linecap="round"/><circle cx="57" cy="105" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="71" cy="105" r="5.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="64" cy="74" rx="22" ry="20.5" fill="#fff0e6" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 74a8 8 0 0 1 5-13a9 9 0 0 1 17-8a9 9 0 0 1 17 8a8 8 0 0 1 5 13Q76 64 64 65Q52 64 42 74Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="64" cy="48" r="7" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="77.0" cy="56.4" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="80.4" cy="58.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="79.1" cy="62.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="74.9" cy="62.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="73.6" cy="58.9" r="2.7" fill="#ffb3c4" stroke="#7a5646" stroke-width="1.6"/><circle cx="77" cy="60" r="2.0" fill="#ffd76e" stroke="#7a5646" stroke-width="1.6"/><path d="M52 77q4-5 8 0M68 77q4-5 8 0" fill="none" stroke="#5a3d33" stroke-width="2.6" stroke-linecap="round"/><path d="M60 84q2 2.5 4 0q2 2.5 4 0" fill="none" stroke="#5a3d33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="51" cy="83" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><ellipse cx="77" cy="83" rx="5" ry="3.2" fill="#ff9fae" opacity=".85"/><path d="M67 95q-3-5 1-9M74 95q-3-5 1-9" fill="none" stroke="#7a5646" stroke-width="2" stroke-linecap="round"/><path d="M63 99h16l-1.5 11q-1 4-5 4h-3q-4 0-5-4Z" fill="#fff" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M71 107c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-2a4.5 4.5 0 0 1 9 2c0 3-3 6-9 10Z" fill="#ffb3c4" stroke="#7a5646" stroke-width="2" stroke-linejoin="round" transform="scale(1)"/></svg><time>15:00</time><b>お茶の時間</b></li>
+</ul>
+<p class="fx" style="margin:40px 0 0;text-align:center"><a class="btn ghost" href="care-engawa-day.html">一日のすごし方を見る</a></p>
+</div></section>
+
+<section><div class="wrap">
+<p class="kick fx">ご家族のみなさまへ</p>
+<h2 class="maru fx">見学では<br>ここを見てください</h2>
+<p class="lead fx">パンフレットでは分からないことが、<br>見学ではたくさん見えます。</p>
+<ul class="check">
+<li class="card fx"><b>職員の声かけ</b><span>どんな言葉で、<br>どのくらいの速さで話しているか。</span></li>
+<li class="card fx"><b>お風呂場とトイレ</b><span>手すりの位置や、<br>広さ、あたたかさ。</span></li>
+<li class="card fx"><b>お昼ごはん</b><span>量や、やわらかさ。<br>食べている時の様子。</span></li>
+<li class="card fx"><b>送迎の時間</b><span>何時ごろに迎えに来て、<br>何時ごろ帰ってくるか。</span></li>
+</ul>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<p class="kick fx">よくあるご質問</p>
+<h2 class="maru fx">はじめての方へ</h2>
+<div style="margin-top:34px">
+<details class="card fx"><summary>どんな方が利用できますか？</summary><p>要介護1〜5の認定を受けた方です。<br>要支援1・2の方は、お住まいの市区町村の「通所型サービス」についてご相談ください。</p></details>
+<details class="card fx"><summary>費用はどのくらいですか？</summary><p>介護保険が使えます。<br>要介護度や利用時間、負担の割合によって変わります。<br>送迎の費用は含まれていて、お昼ごはん代などは別にかかります。<br>くわしくは[料金表]をご覧ください。</p></details>
+<details class="card fx"><summary>何から始めればいいですか？</summary><p>まずは担当のケアマネジャーにご相談ください。<br>ケアマネジャーがまだいない方は、<br>お住まいの地域包括支援センターが窓口です。</p></details>
+<details class="card fx"><summary>見学だけでもいいですか？</summary><p>はい、見学だけでも大歓迎です。<br>[見学できる曜日・時間]にご案内しています。</p></details>
+</div>
+</div></section>
+</main>
+<section class="cta"><div class="wrap"><div class="card fx">
+<svg class="ill sm" viewBox="0 0 90 90" aria-hidden="true"><circle cx="70.0" cy="44.0" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="65.2" cy="58.7" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="52.7" cy="67.8" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="37.3" cy="67.8" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="24.8" cy="58.7" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="20.0" cy="44.0" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="24.8" cy="29.3" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="37.3" cy="20.2" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="52.7" cy="20.2" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><circle cx="65.2" cy="29.3" r="4.8" fill="#ffd76e" stroke="#7a5646" stroke-width="2"/><ellipse cx="36.2" cy="65.6" rx="5.5" ry="3.3" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="53.8" cy="65.6" rx="5.5" ry="3.3" fill="#c08a6a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="45" cy="44" rx="22" ry="20.7" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="65.9" cy="36.3" r="4.4" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25.2" cy="52.8" r="4.0" fill="#f5a34a" stroke="#7a5646" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="36.6" cy="33.0" rx="4.8" ry="2.6" fill="#fff" opacity=".6" transform="rotate(-30 36.6 33.0)"/><ellipse cx="37.7" cy="44.0" rx="2.6" ry="3.3" fill="#5a3d33"/><circle cx="38.6" cy="42.7" r="1.1" fill="#fff"/><ellipse cx="52.3" cy="44.0" rx="2.6" ry="3.3" fill="#5a3d33"/><circle cx="53.1" cy="42.7" r="1.1" fill="#fff"/><path d="M41.9 49.3q1.5 2.2 3.1 0q1.5 2.2 3.1 0" fill="none" stroke="#5a3d33" stroke-width="2" stroke-linecap="round"/><ellipse cx="31.8" cy="48.4" rx="4.4" ry="2.6" fill="#ff9fae"/><ellipse cx="58.2" cy="48.4" rx="4.4" ry="2.6" fill="#ff9fae"/></svg>
+<p class="kick">見学・ご相談</p>
+<h2 class="maru">まずは一度<br>縁側にすわりに来てください</h2>
+<p class="lead" style="margin:16px auto 0">ご本人と一緒でも、<br>ご家族だけの見学でも大丈夫です。</p>
+<div class="acts"><a class="btn" href="care-engawa-visit.html#form">見学を申しこむ</a><a class="btn ghost" href="#">☎ [電話番号]</a></div>
+</div></div></section>
+<footer class="ft"><div class="wrap">
+<div><p class="maru" style="margin:0;font-size:20px;color:#f3ecdd">デイサービス えんがわ</p><p style="margin:6px 0 0">[住所]<br>介護保険事業所番号 [番号]</p></div>
+<div><p style="margin:0">※架空の事業所のサンプルです。<br>写真はUnsplashのフリー素材（イメージ）です。<br>Design by Forma Studio</p></div>
+</div></footer>
+<script>
+{
+const dz=document.getElementById('dz');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+dz.querySelectorAll('.fx').forEach(el=>io.observe(el));
+// 言葉を一文字ずつに分ける（<br>と、強調の<b>はそのまま）
+const rvs=[...dz.querySelectorAll('.rv')].map(el=>{const out=[];el.childNodes.forEach(n=>{if(n.nodeName==='BR'){out.push('<br>');return}const hl=n.nodeName==='B';[...n.textContent].forEach(c=>out.push(`<span${hl?' class="hl"':''}>${c}</span>`))});el.innerHTML=out.join('');return{el,sp:[...el.querySelectorAll('span')]}});
+const stack=[...dz.querySelectorAll('.stack > li')],pager=[...dz.querySelectorAll('.pager span')];
+const mark=dz.querySelector('.day .mark'),day=dz.querySelector('.day');
+let tk=false;
+function upd(){tk=false;const H=innerHeight;
+ rvs.forEach(({el,sp})=>{const r=el.getBoundingClientRect();if(r.bottom<-50||r.top>H+50)return;const p=calm?1:Math.min(1,Math.max(0,(H*.82-r.top)/(r.height+H*.3)));const n=Math.round(p*sp.length);sp.forEach((s,i)=>s.classList.toggle('on',i<n))});
+ let cur=0;stack.forEach((li,i)=>{const r=li.getBoundingClientRect();const st=parseFloat(getComputedStyle(li).top);const d=Math.max(0,r.top-st);li.style.transform=calm?'':`rotate(${Math.min(7,d/H*14).toFixed(2)}deg)`;if(r.top<=st+40)cur=i});
+ pager.forEach((p,i)=>p.classList.toggle('on',i===cur));
+ if(mark&&day){const r=day.getBoundingClientRect();const p=Math.min(1,Math.max(0,(H*.45-r.top)/r.height));mark.style.transform=`translateY(${(p*(r.height-60)).toFixed(1)}px)`}}
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();
+}
+</script>
+</div>
+
+<div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
+<div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
+<button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
+<p class="k">ホームページ｜介護｜ひなたさんと日なた</p>
+<h2>読むほど言葉に日が差す、<br>デイサービスのサイト（4ページ）</h2>
+<ol><li><b>親しみ・やさしさ</b><span>→ ちびキャラの線画と、縁側の日なたの精「ひなたさん」。線はやわらかい茶色、服はパステル</span><span>なぜ：施設らしい固さを消して、ご家族が身構えずに読めるように。写真だけでは伝わらない、やさしい空気をイラストで足した</span></li><li><b>物語</b><span>→ 読み進めるほど、灰色の文字に一文字ずつ日が差していく。大事な一言だけ、ひなた色に光る</span><span>なぜ：「縁側の日なた」を、文章を読む体験そのものにするため。読むほど、えんがわのあたたかさが分かる</span></li><li><b>写真の形</b><span>→ 写真は四角ではなく、ぽよんとした丸で切り抜いて、散らして重ねる</span><span>なぜ：角をなくすと、やわらかく、家のような印象になるから</span></li><li><b>大切にしていること</b><span>→ 「日なた・ことば・いつもどおり」の3枚のカードが、傾きながら重なっていく</span><span>なぜ：一つずつ、手に取って読むように伝えたいから</span></li><li><b>読みやすさ</b><span>→ 本文は18px、UDフォント（BIZ UDPゴシック）、ボタンは押しやすい大きさ</span><span>なぜ：ご本人やご高齢のご家族も読む前提で、文字と押す場所を大きくした</span></li><li><b>サイト一式</b><span>→ トップ＋一日のすごし方・ご利用までの流れ・見学とアクセスの4ページ。一日のすごし方では、ひなたさんが朝から夕方まで時間の線を歩く</span><span>なぜ：知りたいことごとにページを分けて、必要なところだけ読めるように</span></li></ol>
+<div class="sw"><i style="background:#f4f1ec" title="#f4f1ec"></i><i style="background:#ef9a3a" title="#ef9a3a"></i><i style="background:#7a5646" title="#7a5646"></i></div>
+<a class="pf-line" href="https://lin.ee/Vj0iTpP" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
+<small>フォント：Zen Maru Gothic / BIZ UDPGothic / Lora<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+</div>
+<script>
+{const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
+const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
+o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+</script>
+</body></html>

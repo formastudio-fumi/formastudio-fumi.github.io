@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>キャンプ場｜風とわたげ（架空・提案用サンプル）｜Forma Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&family=Klee+One:wght@600&family=Shippori+Mincho:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Josefin+Sans:wght@300;600;700&family=Dela+Gothic+One&family=Archivo:ital,wght@0,400;0,500;0,600;1,600&family=Zilla+Slab:wght@400;500&family=Shippori+Mincho+B1:wght@800&family=Yusei+Magic&family=Yuji+Syuku&family=EB+Garamond:wght@400;500&family=BIZ+UDPGothic:wght@400;700&family=Lora:ital,wght@1,500&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#111;font:16px/1.8 'Zen Kaku Gothic New',sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.note{margin:0;padding:6px 12px;font-size:12px;text-align:center}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.row{display:flex;flex-wrap:wrap;gap:32px}
+.row>*{flex:1 1 280px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#pf-ui{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:8px;font:500 14px/1 'Zen Kaku Gothic New',sans-serif}
+#pf-ui a,#pf-ui button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:#141310;color:#f1eee8;text-decoration:none;font:inherit;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#pf-ui button{background:#ff5a2c;color:#141310;border-color:#ff5a2c;font-weight:700}
+#pf-ui a:focus-visible,#pf-ui button:focus-visible,#pf-panel button:focus-visible{outline:2px solid #ff5a2c;outline-offset:3px}
+#pf-panel{position:fixed;right:16px;bottom:72px;z-index:9999;width:min(420px,calc(100vw - 32px));max-height:calc(100vh - 100px);overflow:auto;background:#f1eee8;color:#141310;border-radius:16px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.35);font:15px/1.8 'Zen Kaku Gothic New',sans-serif}
+#pf-panel[hidden]{display:none}
+#pf-panel h2{margin:0;font-size:20px;line-height:1.5;word-break:auto-phrase}
+#pf-panel .k{margin:0 0 4px;font:500 12px/1.4 'Archivo',sans-serif;letter-spacing:.08em;color:#5d5a53}
+#pf-panel ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:n}
+#pf-panel li{padding:14px 0;border-top:1px solid #d7d2c8}
+#pf-panel li b{display:block}
+#pf-panel li span{display:block;font-size:14px;color:#5d5a53}
+#pf-panel .sw{display:flex;gap:6px;margin-top:14px}
+#pf-panel .sw i{width:28px;height:28px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+#pf-panel .x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:transparent;font-size:20px;cursor:pointer;color:#141310}
+#pf-panel small{display:block;margin-top:16px;font-size:12px;color:#5d5a53;line-height:1.7}
+#pf-panel .pf-line{display:flex;justify-content:center;align-items:center;min-height:46px;margin-top:16px;border-radius:999px;background:#06c755;color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+#pf-panel .pf-line:hover{background:#05a648}
+#pf-panel .pf-line:focus-visible{outline:3px solid #1a1a1a;outline-offset:3px}
+
+
+
+</style></head><body>
+<section class="lp v2" id="sy">
+<style>
+#sy{--sky:#f6f5ef;--ink:#25261f;--sub:#5d5f52;--grass:#7e8c5a;--deep:#3d4a2b;--line:#d9d6c8;--dusk:#d9894a;
+ position:relative;background:var(--sky);color:var(--ink);font-family:'Zen Kaku Gothic New',sans-serif;font-weight:500;font-size:16px;line-height:2.1;letter-spacing:.06em;word-break:auto-phrase;line-break:strict;overflow:clip}
+#sy .serif{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;letter-spacing:.04em}
+#sy a{color:inherit}
+#sy :is(a,button):focus-visible{outline:2px solid var(--dusk);outline-offset:4px}
+#sy .note{position:relative;z-index:30;margin:0;padding:6px 12px;background:var(--deep);color:#eef0e4;font-size:12px;text-align:center;line-height:1.6}
+/* わたげ：風にのって、ページを下っていく。最後は予約ボタンのそばに降りる */
+#sy .seed{position:fixed;left:0;top:0;z-index:25;width:46px;height:60px;pointer-events:none;will-change:transform}
+#sy .seed svg{display:block;width:100%;height:100%;overflow:visible}
+/* ヘッダー */
+#sy header{position:absolute;top:30px;left:0;right:0;z-index:20;display:flex;align-items:center;gap:30px;padding:16px 40px;color:#fff}
+#sy .logo{display:flex;align-items:baseline;gap:12px;text-decoration:none}
+#sy .logo b{font-size:22px;letter-spacing:.3em;font-weight:500}
+#sy .logo small{font-size:13px;letter-spacing:.2em}
+#sy header nav{margin-left:auto;display:flex;gap:26px;font-size:14px}
+#sy header nav a{text-decoration:none}
+#sy .rsv{display:inline-flex;align-items:center;gap:10px;padding:11px 22px;border:1px solid currentColor;border-radius:999px;text-decoration:none;font-size:14px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);background:rgba(255,255,255,.12)}
+/* ヒーロー */
+#sy .hero{position:relative;height:100vh;min-height:640px;overflow:hidden;color:#fff}
+#sy .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%;animation:sykb 30s ease-out forwards}
+@keyframes sykb{from{transform:scale(1.12)}to{transform:scale(1)}}
+#sy .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,25,15,.35),rgba(20,25,15,0) 35%,rgba(20,25,15,0) 60%,rgba(20,25,15,.45))}
+#sy .hero h1{position:absolute;z-index:2;right:9%;top:22%;margin:0;writing-mode:vertical-rl;font-size:clamp(34px,4vw,56px);font-weight:500;line-height:1.75;letter-spacing:.32em;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+#sy .hero .meta{position:absolute;z-index:2;left:40px;bottom:120px;margin:0;font-size:14px;line-height:2;letter-spacing:.16em}
+#sy .hero .meta .serif{display:block;font-size:22px}
+#sy .wind{position:absolute;z-index:2;left:0;right:0;top:40%;height:120px;pointer-events:none}
+#sy .wind path{fill:none;stroke:rgba(255,255,255,.75);stroke-width:1.4;stroke-linecap:round;stroke-dasharray:160 900;animation:sywind 6s linear infinite}
+#sy .wind path:nth-child(2){animation-delay:-2s;animation-duration:7.5s}
+#sy .wind path:nth-child(3){animation-delay:-4.2s;animation-duration:6.6s}
+@keyframes sywind{from{stroke-dashoffset:1060}to{stroke-dashoffset:0}}
+#sy .grass{position:absolute;z-index:3;left:0;right:0;bottom:-2px;height:90px;width:100%}
+#sy .grass g{transform-origin:50% 100%;transform-box:fill-box;animation:sysway 4s ease-in-out infinite}
+#sy .grass g:nth-child(2n){animation-delay:-1.3s}#sy .grass g:nth-child(3n){animation-delay:-2.4s}
+@keyframes sysway{50%{transform:skewX(-7deg)}}
+/* 共通 */
+#sy .wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+#sy section.s{padding:140px 0}
+#sy .kick{display:flex;align-items:center;gap:14px;margin:0 0 20px;font-size:13px;letter-spacing:.24em;color:var(--grass)}
+#sy .kick .serif{font-size:20px;letter-spacing:.06em}
+#sy h2{margin:0;font-size:clamp(26px,3vw,38px);font-weight:500;line-height:1.7;letter-spacing:.14em}
+#sy p.lead{margin:28px 0 0;max-width:30em;color:var(--sub)}
+#sy .fx{opacity:0;transform:translateY(26px);transition:opacity 1.2s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+#sy .fx.in{opacity:1;transform:none}
+/* はじめに */
+#sy .intro{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+#sy .intro h2{font-size:clamp(30px,3.6vw,46px)}
+#sy .three-things{display:flex;gap:28px;margin:44px 0 0;padding:0;list-style:none}
+#sy .three-things li{text-align:center;font-size:14px;color:var(--sub)}
+#sy .three-things svg{display:block;width:70px;height:56px;margin:0 auto 8px}
+#sy .intro figure{margin:0;position:relative}
+#sy .intro img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:200px 200px 4px 4px}
+#sy .intro figcaption{position:absolute;right:-14px;bottom:30px;writing-mode:vertical-rl;font-size:12px;letter-spacing:.3em;color:var(--sub)}
+/* 一日 */
+#sy .day{margin-top:70px;display:grid;gap:120px}
+#sy .day article{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:center}
+#sy .day article:nth-child(2n){grid-template-columns:.8fr 1.2fr}
+#sy .day article:nth-child(2n) figure{order:2}
+#sy .day figure{margin:0;position:relative}
+#sy .day figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+#sy .day figure img.sub{position:absolute;width:42%;aspect-ratio:1/1;right:-8%;bottom:-14%;border:8px solid var(--sky);border-radius:50%}
+#sy .day article:nth-child(2n) figure img.sub{right:auto;left:-8%}
+#sy .num{display:block;font-size:110px;line-height:.8;color:transparent;-webkit-text-stroke:1.2px var(--grass)}
+#sy .when{display:inline-block;margin:18px 0 10px;padding:2px 14px;border-radius:999px;background:#e8ead9;font-size:13px;letter-spacing:.2em;color:var(--deep)}
+#sy .day h3{margin:0;font-size:26px;font-weight:500;line-height:1.7;letter-spacing:.12em}
+#sy .day p{margin:16px 0 0;color:var(--sub)}
+/* 区画の地図 */
+#sy .mapsec{background:#eef0e4}
+#sy .mapwrap{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:start;margin-top:60px}
+#sy .map{position:sticky;top:40px;border-radius:24px;overflow:hidden;background:#dfe5c9;aspect-ratio:1/1}
+#sy .map svg{display:block;width:100%;height:100%}
+#sy .map .area{transition:opacity .4s,transform .4s;transform-box:fill-box;transform-origin:center}
+#sy .map[data-on] .area{opacity:.35}
+#sy .map[data-on="grass"] .a-grass,#sy .map[data-on="forest"] .a-forest,#sy .map[data-on="cabin"] .a-cabin{opacity:1}
+#sy .plans{display:grid;gap:16px;margin:0;padding:0;list-style:none}
+#sy .plans li{padding:26px 28px;border-radius:20px;background:var(--sky);border:1.5px solid transparent;cursor:default;transition:border-color .3s,transform .3s}
+#sy .plans li.on{border-color:var(--grass);transform:translateX(-6px)}
+#sy .plans h3{display:flex;justify-content:space-between;align-items:baseline;margin:0;font-size:21px;font-weight:500;letter-spacing:.14em}
+#sy .plans h3 span{font-size:13px;color:var(--grass);letter-spacing:.1em}
+#sy .plans p{margin:8px 0 0;font-size:15px;color:var(--sub);line-height:1.9}
+#sy .plans .fee{display:block;margin-top:10px;font-size:15px;color:var(--ink)}
+#sy .small{font-size:13px;color:var(--sub)}
+/* 四季 */
+#sy .seasons{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:60px 0 0;padding:0;list-style:none}
+#sy .seasons li{padding:30px 24px 34px;border-radius:22px;background:#fff}
+#sy .seasons svg{display:block;width:100%;height:70px;margin-bottom:16px}
+#sy .seasons h3{margin:0;font-size:24px;font-weight:500;letter-spacing:.2em}
+#sy .seasons h3 small{margin-left:10px;font-size:12px;letter-spacing:.1em;color:var(--sub)}
+#sy .seasons p{margin:10px 0 0;font-size:14px;color:var(--sub);line-height:1.9}
+/* 一言 */
+#sy .quiet{padding:160px 0;text-align:center}
+#sy .quiet p{margin:0;font-size:clamp(24px,3vw,38px);line-height:1.9;letter-spacing:.18em}
+/* 予約 */
+#sy .cta{position:relative;padding:150px 0 170px;text-align:center;color:#fff;overflow:hidden}
+#sy .cta > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#sy .cta::before{content:"";position:absolute;inset:0;background:rgba(25,32,18,.45)}
+#sy .cta .in{position:relative}
+#sy .cta h2{color:#fff}
+#sy .cta .go{display:inline-flex;align-items:center;gap:16px;margin-top:40px;padding:20px 40px;border-radius:999px;background:#fff;color:var(--deep);text-decoration:none;font-size:17px;letter-spacing:.14em;transition:background .3s,color .3s}
+#sy .cta .go:hover{background:var(--dusk);color:#fff}
+#sy .cta .info{margin:30px 0 0;font-size:13px;opacity:.85}
+#sy footer{padding:40px 32px 120px;background:var(--deep);color:#cfd4bf;font-size:12px;line-height:1.9;text-align:center}
+@media (max-width:860px){
+ #sy{font-size:15px}
+ #sy header{padding:14px 18px;gap:14px}
+ #sy header nav{display:none}
+ #sy .rsv{margin-left:auto;padding:9px 16px;font-size:13px}
+ #sy .logo b{font-size:19px}
+ #sy .hero h1{right:7%;top:20%;font-size:32px}
+ #sy .hero .meta{left:20px;bottom:100px;font-size:13px}
+ #sy section.s{padding:100px 0}
+ #sy .wrap{padding:0 22px}
+ #sy .intro,#sy .day article,#sy .day article:nth-child(2n),#sy .mapwrap{grid-template-columns:1fr;gap:40px}
+ #sy .day article:nth-child(2n) figure{order:0}
+ #sy .intro figure{max-width:300px;margin:0 auto}
+ #sy .three-things{gap:16px}
+ #sy .day{gap:90px}
+ #sy .num{font-size:80px}
+ #sy .map{position:relative;top:0}
+ #sy .seasons{grid-template-columns:1fr 1fr;gap:12px}
+ #sy .seasons li{padding:22px 18px}
+ #sy .quiet{padding:110px 0}
+ #sy .seed{width:36px;height:48px}
+}
+@media (prefers-reduced-motion:reduce){#sy .fx{opacity:1;transform:none}#sy .hero img,#sy .wind path,#sy .grass g{animation:none}#sy .seed{display:none}}
+</style>
+<p class="note">提案用サンプル｜このページは架空のキャンプ場です。実在の施設とは関係ありません。</p>
+<div class="seed" aria-hidden="true"><svg viewBox="0 0 46 60"><g stroke="#fff" stroke-width="1.2" stroke-linecap="round" fill="none" style="filter:drop-shadow(0 1px 2px rgba(40,50,30,.6))"><path d="M23 22v34"/><path d="M23 22 8 6M23 22 15 2M23 22 23 0M23 22 31 2M23 22 38 6M23 22 4 14M23 22 42 14"/></g><g fill="#fff"><circle cx="8" cy="6" r="2.2"/><circle cx="15" cy="2" r="2.2"/><circle cx="23" cy="0" r="2.2"/><circle cx="31" cy="2" r="2.2"/><circle cx="38" cy="6" r="2.2"/><circle cx="4" cy="14" r="2.2"/><circle cx="42" cy="14" r="2.2"/></g><ellipse cx="23" cy="57" rx="2.4" ry="3.4" fill="#a08a5a"/></svg></div>
+<header>
+<a class="logo" href="#"><b>そよぎ野</b><small class="serif">Soyogino</small></a>
+<nav aria-label="メニュー"><a href="#sy-day">過ごしかた</a><a href="#sy-map">泊まりかた</a><a href="#sy-season">四季</a></nav>
+<a class="rsv" href="#sy-cta">予約する</a>
+</header>
+<div class="hero">
+<img src="img/s-hero.jpg" alt="夕方の高原と、遠くの山。草原に小さなテントが見える">
+<svg class="wind" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 40C200 20 420 70 700 40S1200 10 1500 50"/><path d="M-40 80C260 60 520 100 820 70S1220 50 1500 86"/><path d="M-40 20C300 6 600 40 900 18S1300 4 1500 24"/></svg>
+<h1>風のとおる<br>野原で眠る</h1>
+<p class="meta"><span class="serif">Soyogino Camp Field</span>標高八〇〇メートルの高原に、<br>テントを張るだけのキャンプ場。</p>
+<svg class="grass" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+</div>
+
+<section class="s"><div class="wrap intro">
+<div>
+<p class="kick fx"><span class="serif">Introduction</span>はじめに</p>
+<h2 class="fx">ここには<br>なにもありません</h2>
+<ul class="three-things fx">
+<li><svg viewBox="0 0 70 56"><path d="M10 52q4-22 2-38M22 52q0-26 8-42M34 52q-2-18-8-30M46 52q2-24 10-36M58 52q-2-14-6-22" fill="none" stroke="#7e8c5a" stroke-width="2" stroke-linecap="round"/></svg>草と</li>
+<li><svg viewBox="0 0 70 56"><path d="M6 20h40a8 8 0 1 0-8-8M6 32h52a8 8 0 1 1-8 8M6 44h26" fill="none" stroke="#7e8c5a" stroke-width="2" stroke-linecap="round"/></svg>風と</li>
+<li><svg viewBox="0 0 70 56"><path d="M2 50 24 18l12 14 10-12 22 30Z" fill="none" stroke="#7e8c5a" stroke-width="2" stroke-linejoin="round"/></svg>遠くの山だけ</li>
+</ul>
+<p class="lead fx">電源も、売店も、大きな遊具もありません。<br>そのかわり、一区画がとても広く、<br>となりの声が届かないくらいの距離があります。<br>いつもより少しだけ、<br>ゆっくり時間が流れる場所です。</p>
+</div>
+<figure class="fx"><img src="img/s-inside.jpg" alt="テントの入口から見える、草原と山"><figcaption>テントの中から、草原をながめる</figcaption></figure>
+</div></section>
+
+<section class="s" id="sy-day" style="padding-top:20px"><div class="wrap">
+<p class="kick fx"><span class="serif">How to spend</span>過ごしかた</p>
+<h2 class="fx">風にまかせる<br>そよぎ野の一日</h2>
+<div class="day">
+<article><figure class="fx"><img src="img/s-sun.jpg" alt="木立のあいだから朝日が差しこむテントサイト"><img class="sub" src="img/s-tea.jpg" alt="テントの前で温かい飲み物を飲む人"></figure><div class="fx"><span class="num serif">01</span><span class="when">朝</span><h3>光で<br>目がさめる</h3><p>森のサイトは東向き。<br>木立のあいだから差しこむ朝日が、<br>目覚まし代わりです。</p></div></article>
+<article><figure class="fx"><img src="img/s-hammock.jpg" alt="松林に掛けたハンモック" style="aspect-ratio:3/4;object-position:50% 60%"></figure><div class="fx"><span class="num serif">02</span><span class="when">昼</span><h3>ハンモックで<br>風にゆられる</h3><p>松林には、ハンモックを掛けられる木がたくさん。<br>本を一冊、持ってきてください。</p></div></article>
+<article><figure class="fx"><img src="img/s-cabin.jpg" alt="森の中の、薪ストーブつきの小屋"></figure><div class="fx"><span class="num serif">03</span><span class="when">夜</span><h3>テントがなくても<br>小屋がある</h3><p>薪ストーブつきの小屋が、二棟だけ。<br>はじめての方や、寒い季節にどうぞ。</p></div></article>
+</div>
+</div></section>
+
+<section class="s mapsec" id="sy-map"><div class="wrap">
+<p class="kick fx"><span class="serif">Where to stay</span>泊まりかた</p>
+<h2 class="fx">風の通り道を見て<br>寝る場所をえらぶ</h2>
+<p class="lead fx">高原の風は、西の山から吹いてきます。<br>風を感じたい日は草原へ、<br>おだやかに過ごしたい日は森へ。</p>
+<div class="mapwrap">
+<div class="map fx" id="sy-mapbox" aria-label="キャンプ場の地図（イメージ）" role="img">
+<svg viewBox="0 0 400 400">
+<rect width="400" height="400" fill="#dfe5c9"/>
+<path d="M0 0h400v70C320 90 220 60 140 80S30 70 0 90Z" fill="#cfd6b4"/>
+<path d="M20 64 70 22l30 26 34-34 46 50" fill="none" stroke="#9aa47a" stroke-width="2" stroke-linejoin="round"/>
+<text x="26" y="92" font-size="11" fill="#5d5f52" font-family="Zen Kaku Gothic New">西の山</text>
+<g class="area a-grass"><path d="M30 130q90-30 190 0v150q-100 20-190 0Z" fill="#e9eccf" stroke="#7e8c5a" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g fill="#7e8c5a"><path d="M70 190l10-16 10 16Z"/><path d="M130 220l10-16 10 16Z"/><path d="M170 170l10-16 10 16Z"/><path d="M90 250l10-16 10 16Z"/></g>
+<text x="96" y="150" font-size="13" fill="#3d4a2b" font-family="Zen Kaku Gothic New">草原サイト</text></g>
+<g class="area a-forest"><path d="M250 120h130v180H250Z" fill="#c4cfa3" rx="20"/>
+<g fill="#6d7d48"><circle cx="272" cy="150" r="14"/><circle cx="304" cy="140" r="12"/><circle cx="340" cy="152" r="15"/><circle cx="366" cy="138" r="10"/><circle cx="284" cy="190" r="13"/><circle cx="322" cy="200" r="15"/><circle cx="360" cy="186" r="12"/><circle cx="270" cy="236" r="12"/><circle cx="306" cy="250" r="14"/><circle cx="352" cy="236" r="15"/><circle cx="290" cy="282" r="11"/><circle cx="336" cy="280" r="12"/></g>
+<text x="276" y="318" font-size="13" fill="#3d4a2b" font-family="Zen Kaku Gothic New">森のサイト</text></g>
+<g class="area a-cabin"><rect x="276" y="336" width="26" height="20" fill="#a37a52"/><path d="M272 338l17-14 17 14Z" fill="#6b4f35"/><rect x="320" y="340" width="26" height="20" fill="#a37a52"/><path d="M316 342l17-14 17 14Z" fill="#6b4f35"/>
+<text x="356" y="356" font-size="12" fill="#3d4a2b" font-family="Zen Kaku Gothic New">小屋</text></g>
+<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M10 110q40-10 70 0t60 0"><animate attributeName="stroke-dashoffset" from="200" to="0" dur="4s" repeatCount="indefinite"/></path><path d="M10 300q50-12 90 0t70 0" stroke-dasharray="60 140"><animate attributeName="stroke-dashoffset" from="200" to="0" dur="5s" repeatCount="indefinite"/></path></g>
+<path d="M200 390V320" stroke="#b9a984" stroke-width="10" stroke-linecap="round"/><text x="210" y="384" font-size="11" fill="#5d5f52" font-family="Zen Kaku Gothic New">入口</text>
+</svg>
+</div>
+<ul class="plans">
+<li class="fx" data-area="grass"><h3>草原サイト<span>風を感じる</span></h3><p>山が見える、いちばん広い区画。<br>風がいちばん通る場所です。</p><span class="fee">[料金を入れる]</span></li>
+<li class="fx" data-area="forest"><h3>森のサイト<span>木陰でおだやか</span></h3><p>木が風をやわらげる、涼しい区画。<br>ハンモックも掛けられます。</p><span class="fee">[料金を入れる]</span></li>
+<li class="fx" data-area="cabin"><h3>小屋<span>はじめてでも</span></h3><p>薪ストーブつき。二棟のみ。<br>寒い季節や、雨の日も安心です。</p><span class="fee">[料金を入れる]</span></li>
+</ul>
+</div>
+<p class="small fx" style="margin-top:30px">※ チェックイン [時間を入れる]／チェックアウト [時間を入れる]　※ 定休日 [曜日を入れる]　※ 地図はイメージです</p>
+</div></section>
+
+<section class="s" id="sy-season"><div class="wrap">
+<p class="kick fx"><span class="serif">Four seasons</span>四季</p>
+<h2 class="fx">季節ごとに<br>ちがう風が吹く</h2>
+<ul class="seasons">
+<li class="fx"><svg viewBox="0 0 240 70" aria-hidden="true"><path d="M8 70Q10 54.345521607325416 5 43.909202678875694" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M17 70Q19 51.65291460241919 23 39.421524337365305" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M26 70Q28 46.435305796195706 20 30.725509660326168" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M35 70Q37 46.84576958515773 41 31.409615975262888" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M44 70Q46 53.90917810770864 41 43.181963512847744" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70Q55 55.28842027849589 59 45.48070046415982" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M62 70Q64 48.164132733167605 68 33.606887888612675" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M71 70Q73 51.0984546286092 68 38.49742438101533" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M80 70Q82 54.4687910903159 77 44.11465181719316" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M89 70Q91 41.491875734276746 95 22.486459557127915" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M98 70Q100 44.078462133489595 92 26.79743688914933" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M107 70Q109 55.94824122884947 101 46.58040204808244" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M116 70Q118 53.05413974587947 110 41.756899576465784" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M125 70Q127 42.399161570841414 128 23.998602618069015" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M134 70Q136 49.55591859122448 140 35.92653098537413" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M143 70Q145 44.63175853433147 149 27.719597557219117" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M152 70Q154 51.14274655838483 158 38.571244263974705" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M161 70Q163 39.53248746480071 158 19.22081244133451" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M170 70Q172 41.27112012910395 164 22.118533548506583" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M179 70Q181 58.46791271884915 185 50.779854531415246" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M188 70Q190 54.773466398844 194 44.62244399807333" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M197 70Q199 43.308959251764236 200 25.514932086273717" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M206 70Q208 50.60857034364524 212 37.68095057274206" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M215 70Q217 47.48993620009293 221 32.48322700015488" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M224 70Q226 47.28126342340794 227 32.135439039013235" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M233 70Q235 45.28756441264668 227 28.812607354411135" stroke="#9fc27a" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="30" cy="40" r="3.5" fill="#f2b7c4"/><circle cx="90" cy="30" r="3.5" fill="#f2b7c4"/><circle cx="150" cy="44" r="3.5" fill="#f2b7c4"/><circle cx="206" cy="34" r="3.5" fill="#f2b7c4"/></svg><h3>春<small>四月〜五月</small></h3><p>草原が若草色に変わるころ。<br>夜はまだ冷えるので、上着を一枚。</p></li>
+<li class="fx"><svg viewBox="0 0 240 70" aria-hidden="true"><path d="M8 70Q10 41.72942844550619 5 22.882380742510307" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M17 70Q19 44.948236245237254 20 28.24706040872875" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M26 70Q28 39.52148787489514 20 19.20247979149191" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M35 70Q37 44.63813278844634 32 27.730221314077227" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M44 70Q46 46.28729154046773 47 30.478819234112876" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70Q55 53.38686777548141 47 42.31144629246902" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M62 70Q64 49.36717097595016 68 35.611951626583604" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M71 70Q73 57.39423090056154 65 48.990384834269236" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M80 70Q82 50.82657872214346 77 38.0442978702391" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M89 70Q91 58.78944277766808 95 51.31573796278013" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M98 70Q100 43.516645499542165 92 25.86107583257028" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M107 70Q109 58.29852275295732 101 50.49753792159552" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M116 70Q118 51.492782713054225 119 39.15463785509038" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M125 70Q127 47.96263060293742 128 33.27105100489571" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M134 70Q136 48.8894243775799 128 34.815707295966504" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M143 70Q145 52.88273090908268 137 41.471218181804474" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M152 70Q154 56.99436615828304 146 48.32394359713841" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M161 70Q163 39.84253194014243 167 19.737553233570715" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M170 70Q172 53.25110706647091 173 42.085178444118185" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M179 70Q181 56.01354058332328 173 46.689234305538804" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M188 70Q190 39.2103199384906 191 18.683866564150996" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M197 70Q199 52.79785739371173 194 41.329762322852886" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M206 70Q208 40.90814331487693 212 21.51357219146155" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M215 70Q217 51.5142751589987 221 39.19045859833116" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M224 70Q226 46.06467014489037 218 30.10778357481729" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M233 70Q235 46.54942683691665 236 30.91571139486109" stroke="#4f7a3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M40 6l1.2 3 3 .2-2.3 2 .7 3-2.6-1.6-2.6 1.6.7-3-2.3-2 3-.2Z" fill="#e0b84a"/><path d="M120 2l1.2 3 3 .2-2.3 2 .7 3-2.6-1.6-2.6 1.6.7-3-2.3-2 3-.2Z" fill="#e0b84a"/><path d="M200 10l1.2 3 3 .2-2.3 2 .7 3-2.6-1.6-2.6 1.6.7-3-2.3-2 3-.2Z" fill="#e0b84a"/></svg><h3>夏<small>六月〜八月</small></h3><p>高原は下界より涼しく、<br>夜は満天の星。<br>虫よけはお忘れなく。</p></li>
+<li class="fx"><svg viewBox="0 0 240 70" aria-hidden="true"><path d="M8 70Q10 50.40369231000897 5 37.33948718334828" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M17 70Q19 40.09670758141449 23 20.161179302357482" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M26 70Q28 39.25293474444784 29 18.754891240746396" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M35 70Q37 48.01201845918801 29 33.353364098646686" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M44 70Q46 43.1167120958098 47 25.194520159682995" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70Q55 58.79092103778618 50 51.31820172964362" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M62 70Q64 57.974357583194454 65 49.95726263865742" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M71 70Q73 49.68849123418716 74 36.147485390311935" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M80 70Q82 46.77917607708436 83 31.298626795140592" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M89 70Q91 44.1441004992585 83 26.906834165430837" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M98 70Q100 47.176710083814214 92 31.961183473023688" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M107 70Q109 39.54856616012035 110 19.247610266867248" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M116 70Q118 46.389425405049565 119 30.64904234174928" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M125 70Q127 47.10949373640362 128 31.849156227339364" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M134 70Q136 55.5806111676642 131 45.96768527944034" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M143 70Q145 52.82151851158302 146 41.36919751930503" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M152 70Q154 41.98564469702036 155 23.30940782836727" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M161 70Q163 53.071758943341976 167 41.786264905569965" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M170 70Q172 57.06061679307835 164 48.434361321797255" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M179 70Q181 39.38396017839862 176 18.973266963997695" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M188 70Q190 52.875659413634104 185 41.45943235605684" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M197 70Q199 45.86404502393547 200 29.773408373225777" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M206 70Q208 54.33061839128403 203 43.88436398547337" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M215 70Q217 45.36750231624559 209 28.945837193742648" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M224 70Q226 57.122429470309825 227 48.53738245051637" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M233 70Q235 39.83735902899076 230 19.728931714984597" stroke="#b89a52" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M40 30q8-6 4-16q-6 8-4 16Z" fill="#e3cf9a" stroke="#b89a52" stroke-width="1"/><path d="M100 24q8-6 4-16q-6 8-4 16Z" fill="#e3cf9a" stroke="#b89a52" stroke-width="1"/><path d="M160 32q8-6 4-16q-6 8-4 16Z" fill="#e3cf9a" stroke="#b89a52" stroke-width="1"/><path d="M214 26q8-6 4-16q-6 8-4 16Z" fill="#e3cf9a" stroke="#b89a52" stroke-width="1"/></svg><h3>秋<small>九月〜十一月</small></h3><p>すすきが揺れて、<br>いちばん「そよぎ野」らしい季節です。</p></li>
+<li class="fx"><svg viewBox="0 0 240 70" aria-hidden="true"><path d="M8 70Q10 50.25601305574771 5 37.093355092912844" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M17 70Q19 57.56905389674836 14 49.2817564945806" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M26 70Q28 41.14807525280571 32 21.913458754676185" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M35 70Q37 53.67976242757911 29 42.79960404596518" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M44 70Q46 58.50825813409386 41 50.84709689015642" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70Q55 52.77112576024044 50 41.285209600400734" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M62 70Q64 41.57995693025529 65 22.633261550425495" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M71 70Q73 42.73258106939414 65 24.554301782323577" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M80 70Q82 42.75234004084488 83 24.587233401408128" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M89 70Q91 47.17459267492847 95 31.957654458214115" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M98 70Q100 53.244365026240715 101 42.073941710401186" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M107 70Q109 49.71969576876144 113 36.199492947935724" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M116 70Q118 53.27586535093686 122 42.12644225156143" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M125 70Q127 58.474897080805206 131 50.791495134675344" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M134 70Q136 56.017643677657475 128 46.69607279609579" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M143 70Q145 49.46200840143365 149 35.770014002389416" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M152 70Q154 47.79902140361602 149 32.99836900602669" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M161 70Q163 58.54070972793796 167 50.901182879896595" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M170 70Q172 42.13134694271564 173 23.552244904526063" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M179 70Q181 48.10523460091798 176 33.5087243348633" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M188 70Q190 41.62476506986783 191 22.707941783113043" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M197 70Q199 56.75207501554553 194 47.920125025909215" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M206 70Q208 58.28043307425866 203 50.46738845709777" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M215 70Q217 40.910029834325414 221 21.51671639054235" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M224 70Q226 47.43015055800319 218 32.38358426333865" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M233 70Q235 49.3866242766076 227 35.644373794345995" stroke="#9aa3a8" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M0 70q40-18 80-6t80-4t80 6v4H0Z" fill="#eef2f5" stroke="#cfd7dc" stroke-width="1.5"/></svg><h3>冬<small>十二月〜三月</small></h3><p>小屋の薪ストーブで、<br>静かな冬ごもりを。<br>[営業の有無を入れる]</p></li>
+</ul>
+</div></section>
+
+<section class="quiet"><div class="wrap"><p class="fx">なにもしない時間を、<br>持ってきてください。</p></div></section>
+
+<section class="cta" id="sy-cta">
+<img src="img/s-hero.jpg" alt="" style="object-position:50% 80%">
+<div class="in wrap">
+<p class="kick fx" style="justify-content:center;color:#e9edd8"><span class="serif">Reservation</span>予約</p>
+<h2 class="fx">次の週末は<br>風のとおる場所へ</h2>
+<a class="go fx" id="sy-go" href="#">空きを確かめて予約する <span aria-hidden="true">→</span></a>
+<p class="info fx">[所在地]　[電話番号]</p>
+</div>
+</section>
+<footer>※このページは提案用のサンプルです。架空のキャンプ場で、実在の施設とは関係ありません。<br>写真：Unsplash（Unsplash License・イメージ）　Design by Forma Studio</footer>
+
+<script>
+{
+const sy=document.getElementById('sy');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+sy.querySelectorAll('.fx').forEach(el=>io.observe(el));
+// 草：ヒーローの下に、ゆれる草を生やす
+const g=sy.querySelector('.grass');let h='';
+for(let i=0;i<150;i++){const x=i*9.7+Math.random()*6,ht=30+Math.random()*55,c=Math.random()<.5?'#3d4a2b':'#55633a',bend=(Math.random()-.3)*16;h+=`<g><path d="M${x} 92Q${x+bend*.3} ${92-ht*.6} ${x+bend} ${92-ht}Q${x+bend*.3+3} ${92-ht*.6} ${x+4} 92Z" fill="${c}"/></g>`}
+g.innerHTML=h;
+// 地図とプランをつなぐ
+const map=document.getElementById('sy-mapbox'),plans=[...sy.querySelectorAll('.plans li')];
+plans.forEach(li=>{const on=()=>{map.dataset.on=li.dataset.area;plans.forEach(p=>p.classList.toggle('on',p===li))};li.addEventListener('mouseenter',on);li.tabIndex=0;li.addEventListener('focus',on)});
+const pio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&matchMedia('(hover:none)').matches){const li=e.target;map.dataset.on=li.dataset.area;plans.forEach(p=>p.classList.toggle('on',p===li))}}),{rootMargin:'-45% 0px -45% 0px'});
+plans.forEach(li=>pio.observe(li));
+// わたげ：スクロールにあわせて、風にのって下りていく。最後は予約ボタンのそばへ
+const seed=sy.querySelector('.seed'),go=document.getElementById('sy-go');
+let tk=false,t0=performance.now();
+function pos(){tk=false;if(calm)return;
+ const H=document.documentElement.scrollHeight-innerHeight,p=H>0?Math.min(1,scrollY/H):0,W=innerWidth,t=(performance.now()-t0)/1000;
+ let x=W*(.15+.7*(.5+.5*Math.sin(p*9.5)))+Math.sin(t*1.3)*8,y=innerHeight*(.18+.1*Math.sin(p*6))+Math.cos(t*1.1)*6,rot=Math.sin(p*9.5+1.4)*22+Math.sin(t*1.7)*5;
+ const r=go.getBoundingClientRect();
+ if(r.top<innerHeight*.9){const k=Math.min(1,(innerHeight*.9-r.top)/(innerHeight*.5));const tx=r.right+8,ty=r.top-42;x=x+(tx-x)*k;y=y+(ty-y)*k;rot=rot*(1-k)+12*k}
+ seed.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${rot.toFixed(1)}deg)`}
+function loop(){pos();requestAnimationFrame(loop)}
+if(!calm)requestAnimationFrame(loop);
+}
+</script>
+</section>
+
+
+<div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
+<div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
+<button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
+<p class="k">LP｜キャンプ場｜風とわたげ</p>
+<h2>風にのったわたげが、<br>予約まで連れていく高原キャンプ場LP</h2>
+<ol><li><b>物語</b><span>→ わたげが一つ、風にのってページを下りていき、最後は予約ボタンのそばに降りる</span><span>なぜ：「風のとおる野原」に、読む人がふわっと降り立つ流れにするため。わたげが降りた場所が、次に行く場所になる</span></li><li><b>風を感じる</b><span>→ 最初の画面は大きな写真に、流れる風の線と、ゆれる草</span><span>なぜ：言葉より先に「風が通る」ことが伝わるように</span></li><li><b>選びやすさ</b><span>→ 区画の地図とプランを並べ、プランにふれると地図の場所が光る。風の通り道も地図に描いた</span><span>なぜ：「風を感じたい日は草原、おだやかな日は森」と、風で寝る場所を選べるように</span></li><li><b>のんびり</b><span>→ 余白を大きく、細いゴシックと筆記体の英字、数字は線だけの白抜き</span><span>なぜ：詰め込まないことで、急がない滞在の雰囲気になるから</span></li><li><b>四季</b><span>→ 季節ごとに、草の色と小さな絵（花・星・すすき・雪）を変えたカード</span><span>なぜ：同じ野原でも、行く季節で景色が変わることを見せるため</span></li></ol>
+<div class="sw"><i style="background:#f6f5ef" title="#f6f5ef"></i><i style="background:#7e8c5a" title="#7e8c5a"></i><i style="background:#d9894a" title="#d9894a"></i></div>
+<a class="pf-line" href="https://lin.ee/Vj0iTpP" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
+<small>フォント：Zen Kaku Gothic New / Cormorant Garamond<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+</div>
+<script>
+{const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
+const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
+o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+</script>
+</body></html>

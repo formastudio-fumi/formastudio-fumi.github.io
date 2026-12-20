@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>カフェ｜木もれ日の一日（架空・提案用サンプル）｜Forma Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&family=Klee+One:wght@600&family=Shippori+Mincho:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Josefin+Sans:wght@300;600;700&family=Dela+Gothic+One&family=Archivo:ital,wght@0,400;0,500;0,600;1,600&family=Zilla+Slab:wght@400;500&family=Shippori+Mincho+B1:wght@800&family=Yusei+Magic&family=Yuji+Syuku&family=EB+Garamond:wght@400;500&family=BIZ+UDPGothic:wght@400;700&family=Lora:ital,wght@1,500&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#111;font:16px/1.8 'Zen Kaku Gothic New',sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.note{margin:0;padding:6px 12px;font-size:12px;text-align:center}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.row{display:flex;flex-wrap:wrap;gap:32px}
+.row>*{flex:1 1 280px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#pf-ui{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:8px;font:500 14px/1 'Zen Kaku Gothic New',sans-serif}
+#pf-ui a,#pf-ui button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:#141310;color:#f1eee8;text-decoration:none;font:inherit;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#pf-ui button{background:#ff5a2c;color:#141310;border-color:#ff5a2c;font-weight:700}
+#pf-ui a:focus-visible,#pf-ui button:focus-visible,#pf-panel button:focus-visible{outline:2px solid #ff5a2c;outline-offset:3px}
+#pf-panel{position:fixed;right:16px;bottom:72px;z-index:9999;width:min(420px,calc(100vw - 32px));max-height:calc(100vh - 100px);overflow:auto;background:#f1eee8;color:#141310;border-radius:16px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.35);font:15px/1.8 'Zen Kaku Gothic New',sans-serif}
+#pf-panel[hidden]{display:none}
+#pf-panel h2{margin:0;font-size:20px;line-height:1.5;word-break:auto-phrase}
+#pf-panel .k{margin:0 0 4px;font:500 12px/1.4 'Archivo',sans-serif;letter-spacing:.08em;color:#5d5a53}
+#pf-panel ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:n}
+#pf-panel li{padding:14px 0;border-top:1px solid #d7d2c8}
+#pf-panel li b{display:block}
+#pf-panel li span{display:block;font-size:14px;color:#5d5a53}
+#pf-panel .sw{display:flex;gap:6px;margin-top:14px}
+#pf-panel .sw i{width:28px;height:28px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+#pf-panel .x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:transparent;font-size:20px;cursor:pointer;color:#141310}
+#pf-panel small{display:block;margin-top:16px;font-size:12px;color:#5d5a53;line-height:1.7}
+#pf-panel .pf-line{display:flex;justify-content:center;align-items:center;min-height:46px;margin-top:16px;border-radius:999px;background:#06c755;color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+#pf-panel .pf-line:hover{background:#05a648}
+#pf-panel .pf-line:focus-visible{outline:3px solid #1a1a1a;outline-offset:3px}
+
+
+
+</style></head><body>
+<section class="lp v2" id="kb">
+<style>
+#kb{--bg:#f4efe4;--ink:#2a2622;--sub:#6b6358;--red:#b5452f;--leaf:#5d6b45;--line:#ddd3c2;
+ background:var(--bg);color:var(--ink);font-family:'Shippori Mincho',serif;font-weight:500;font-size:16px;line-height:2.1;letter-spacing:.08em;word-break:auto-phrase;line-break:strict;overflow:clip;transition:background-color 1.2s}
+#kb a{color:inherit}
+#kb :is(a,button):focus-visible{outline:1px solid var(--red);outline-offset:4px}
+#kb .note{margin:0;padding:6px 12px;background:var(--ink);color:#e9e2d4;font-size:12px;text-align:center;line-height:1.6;font-family:'Zen Kaku Gothic New',sans-serif}
+#kb .en{font-family:'EB Garamond',serif;font-style:italic;letter-spacing:.1em}
+/* 木もれ日：葉の影がページ全体でゆれる。影の向きは時間帯で変わる */
+#kb .komorebi{position:fixed;inset:-10%;z-index:5;pointer-events:none;mix-blend-mode:multiply;opacity:var(--ko,.5);transform:rotate(var(--ang,-12deg)) translateX(var(--shift,0px));transition:opacity 1.2s,transform 1.6s}
+#kb .komorebi svg{width:100%;height:100%;filter:blur(7px)}
+#kb .komorebi g{animation:kbsway 9s ease-in-out infinite alternate;transform-origin:50% 0}
+#kb .komorebi g:nth-child(2){animation-duration:13s;animation-delay:-5s}
+@keyframes kbsway{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(18px,8px) rotate(.8deg)}100%{transform:translate(-14px,-6px) rotate(-.6deg)}}
+#kb > *:not(.komorebi){position:relative}
+#kb header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background-color 1.2s}
+#kb .hd{max-width:1200px;margin:0 auto;padding:14px 30px;display:flex;align-items:center;gap:22px}
+#kb .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+#kb .seal{display:grid;place-items:center;width:38px;height:38px;border-radius:6px;background:var(--red);color:#fff;font-size:15px;line-height:1.1;text-align:center;letter-spacing:0}
+#kb .logo b{font-weight:500;font-size:18px;letter-spacing:.22em}
+#kb .logo small{display:block;font-family:'EB Garamond',serif;font-style:italic;font-size:12px;color:var(--sub);letter-spacing:.1em}
+#kb nav{margin-left:auto;display:flex;gap:24px;font-size:14px}
+#kb nav a{text-decoration:none}
+/* 日時計：いまページのどの時間にいるか */
+#kb .dial{position:fixed;right:26px;bottom:26px;z-index:25;width:96px;padding:10px 10px 8px;text-align:center;background:color-mix(in srgb,var(--bg) 90%,transparent);border:1px solid var(--line);border-radius:60px 60px 10px 10px;font-size:12px;color:var(--sub)}
+#kb .dial svg{display:block;width:76px;height:42px;margin:0 auto}
+#kb .dial b{display:block;font-weight:500;color:var(--ink);font-size:14px;letter-spacing:.2em}
+#kb .wrap{max-width:1100px;margin:0 auto;padding:0 30px}
+#kb h2{margin:0;font-size:clamp(25px,2.8vw,36px);font-weight:500;letter-spacing:.16em;line-height:1.75}
+#kb .time{display:flex;align-items:baseline;gap:14px;margin:0 0 18px;color:var(--red);font-size:14px}
+#kb .time .en{font-size:30px;color:var(--ink);font-style:normal;letter-spacing:.04em}
+#kb .lead{margin:22px 0 0;color:var(--sub);font-size:15px}
+#kb .fx{opacity:0;transform:translateY(16px);transition:opacity 1.2s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+#kb .fx.in{opacity:1;transform:none}
+
+/* ヒーロー */
+#kb .hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 66px)}
+#kb .hero .copy{display:flex;align-items:center;justify-content:center;gap:40px;padding:60px 30px}
+#kb .hero h1{margin:0;writing-mode:vertical-rl;font-size:clamp(34px,4vw,56px);font-weight:500;letter-spacing:.26em;line-height:1.8}
+#kb .hero h1 span{display:block}
+#kb .hero .sub{writing-mode:vertical-rl;margin:0;font-size:15px;color:var(--sub);line-height:2.4;letter-spacing:.2em}
+#kb .hero .open{writing-mode:vertical-rl;margin:0;padding:14px 8px;border:1px solid var(--ink);font-size:13px;letter-spacing:.3em}
+#kb .hero figure{margin:0;position:relative;overflow:hidden}
+#kb .hero figure img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.06);animation:kbzoom 14s ease-out forwards}
+@keyframes kbzoom{to{transform:scale(1)}}
+
+/* 朝・昼・夕の各章 */
+#kb .ch{padding:130px 0}
+#kb .row{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+#kb .row.rev > :first-child{order:2}
+#kb .ph{margin:0;position:relative}
+#kb .ph img{display:block;width:100%;object-fit:cover}
+#kb .ph figcaption{margin-top:10px;font-size:12px;color:var(--sub);font-family:'Zen Kaku Gothic New',sans-serif}
+#kb .pair{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;align-items:end}
+#kb .pair img:first-child{aspect-ratio:4/5}
+#kb .pair img:last-child{aspect-ratio:3/4}
+#kb .beans{margin:30px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+#kb .beans li{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
+#kb .beans b{font-weight:500;font-size:17px;letter-spacing:.12em}
+#kb .beans small{grid-column:1/3;color:var(--sub);font-size:14px;line-height:1.8}
+#kb .meter{display:flex;gap:4px;align-items:center;font-size:12px;color:var(--sub);font-family:'Zen Kaku Gothic New',sans-serif}
+#kb .meter i{width:9px;height:9px;border-radius:50%;border:1px solid var(--ink)}
+#kb .meter i.on{background:var(--ink)}
+#kb .menu{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin:54px 0 0;padding:0;list-style:none}
+#kb .menu li img{display:block;width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:14px}
+#kb .menu h3{margin:0;font-size:18px;font-weight:500;letter-spacing:.12em;display:flex;justify-content:space-between;gap:10px}
+#kb .menu h3 span{font-size:15px;color:var(--sub)}
+#kb .menu p{margin:6px 0 0;font-size:14px;color:var(--sub);line-height:1.9}
+#kb .seats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:40px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+#kb .seats li{padding:22px 20px 22px 0;border-right:1px solid var(--line)}
+#kb .seats li:last-child{border-right:0}
+#kb .seats b{display:block;font-weight:500;font-size:17px;letter-spacing:.14em}
+#kb .seats span{font-size:14px;color:var(--sub)}
+#kb .info{padding:120px 0 140px}
+#kb .card{max-width:760px;margin:0 auto;padding:56px 60px;background:#fffdf8;border:1px solid var(--line);position:relative}
+#kb .card .seal{position:absolute;right:36px;top:-19px}
+#kb dl{display:grid;grid-template-columns:110px 1fr;gap:14px 20px;margin:30px 0 0;font-size:15px}
+#kb dt{color:var(--sub)}
+#kb dd{margin:0}
+#kb footer{padding:26px 20px 120px;text-align:center;font-size:12px;color:var(--sub);font-family:'Zen Kaku Gothic New',sans-serif}
+@media (max-width:900px){
+ #kb{font-size:15px}
+ #kb nav a{display:none}
+ #kb .hd{padding:10px 16px}
+ #kb .hero{grid-template-columns:1fr;min-height:0}
+ #kb .hero .copy{padding:50px 20px 40px;gap:26px;min-height:58vh}
+ #kb .hero h1{font-size:34px}
+ #kb .hero figure{height:56vh}
+ #kb .ch,#kb .info{padding:84px 0}
+ #kb .row{grid-template-columns:1fr;gap:40px}
+ #kb .row.rev > :first-child{order:0}
+ #kb .menu{grid-template-columns:1fr;gap:34px}
+ #kb .seats{grid-template-columns:1fr}
+ #kb .seats li{border-right:0;border-bottom:1px solid var(--line);padding:16px 0}
+ #kb .card{padding:40px 22px}
+ #kb dl{grid-template-columns:82px 1fr}
+ #kb .dial{right:12px;bottom:12px;width:76px;padding:8px 6px 6px}
+ #kb .dial svg{width:58px;height:32px}
+}
+@media (prefers-reduced-motion:reduce){#kb .fx{opacity:1;transform:none}#kb .komorebi g,#kb .hero figure img{animation:none}}
+</style>
+<p class="note">提案用サンプル｜架空のお店です。実在の店舗とは関係ありません。</p>
+<div class="komorebi" aria-hidden="true"><svg viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><defs><g id="kbl"><path d="M0 0c18-26 52-30 70-4-18 26-52 28-70 4z"/></g></defs>
+<g fill="#5a5238" opacity=".42"><use href="#kbl" transform="translate(80 120) rotate(20) scale(1.6)"/><use href="#kbl" transform="translate(160 80) rotate(-30) scale(1.2)"/><use href="#kbl" transform="translate(240 160) rotate(60) scale(1.8)"/><use href="#kbl" transform="translate(120 230) rotate(-10) scale(1.4)"/><use href="#kbl" transform="translate(830 120) rotate(40) scale(1.7)"/><use href="#kbl" transform="translate(900 220) rotate(-50) scale(1.3)"/><use href="#kbl" transform="translate(760 260) rotate(10) scale(1.5)"/><use href="#kbl" transform="translate(860 420) rotate(80) scale(1.4)"/><use href="#kbl" transform="translate(60 520) rotate(30) scale(1.5)"/><use href="#kbl" transform="translate(140 600) rotate(-40) scale(1.2)"/><use href="#kbl" transform="translate(900 700) rotate(15) scale(1.6)"/><use href="#kbl" transform="translate(800 820) rotate(-25) scale(1.3)"/><use href="#kbl" transform="translate(100 860) rotate(55) scale(1.7)"/></g>
+<g fill="#5a5238" opacity=".3"><circle cx="200" cy="140" r="60"/><circle cx="880" cy="300" r="70"/><circle cx="110" cy="700" r="55"/><circle cx="840" cy="760" r="64"/><path d="M0 0h1000v40C800 80 700 20 500 60S200 20 0 70z"/></g>
+</svg></div>
+<header><div class="hd">
+<a class="logo" href="#"><span class="seal" aria-hidden="true">木<br>漏</span><span><b>こもれび珈琲</b><small>Komorebi Coffee</small></span></a>
+<nav aria-label="メニュー"><a href="#kb-am">朝の豆</a><a href="#kb-noon">昼の一皿</a><a href="#kb-pm">午後の席</a><a href="#kb-info">店舗案内</a></nav>
+</div></header>
+<div class="dial" aria-hidden="true"><svg viewBox="0 0 76 42"><path d="M4 40a34 34 0 0 1 68 0" fill="none" stroke="#c9bda8" stroke-width="1.5" stroke-dasharray="2 4"/><path d="M0 40.5h76" stroke="#2a2622"/><circle class="sun" cx="4" cy="40" r="5" fill="#d89a3c"/></svg><b class="tl">朝</b></div>
+
+<section class="hero" data-t="0">
+<div class="copy">
+<p class="open fx">[開店時間]から</p>
+<p class="sub fx">葉のあいだから落ちる光の下で、<br>ゆっくり一杯を。</p>
+<h1 class="fx"><span>木もれ日の</span><span>下で一杯を</span></h1>
+</div>
+<figure><img src="img/d-window.jpg" alt="窓から日が差しこむ、木のテーブルの店内"></figure>
+</section>
+
+<section class="ch" id="kb-am" data-t="0.1"><div class="wrap row">
+<div>
+<p class="time fx"><span class="en">Morning</span>朝の豆</p>
+<h2 class="fx">朝いちばんに<br>その日の豆を焼く</h2>
+<p class="lead fx">焙煎は、毎朝お店をあける前に。<br>その日の天気を見て、<br>焼き加減を少しだけ変えています。</p>
+<ul class="beans fx">
+<li><b>こもれびブレンド</b><span class="meter" aria-label="深さ 5段階中3">浅<i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i>深</span><small>朝の一杯に。軽くて、すっきり。</small></li>
+<li><b>深煎り［産地名］</b><span class="meter" aria-label="深さ 5段階中5">浅<i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i>深</span><small>ケーキと合わせたい日に。</small></li>
+<li><b>季節の豆</b><span class="meter" aria-label="深さは季節によって変わります">浅<i></i><i></i><i></i><i></i><i></i>深</span><small>［季節ごとに変わる豆を入れる］</small></li>
+</ul>
+</div>
+<div class="pair fx"><img src="img/k-cherry.jpg" alt="枝についたコーヒーの実" loading="lazy"><img src="img/k-beans.jpg" alt="手のひらにのせた焙煎豆" loading="lazy"></div>
+</div></section>
+
+<section class="ch" id="kb-noon" data-t="0.45"><div class="wrap">
+<p class="time fx"><span class="en">Noon</span>昼の一皿</p>
+<h2 class="fx">日がいちばん高いころ<br>甘いものをひとつ</h2>
+<ul class="menu">
+<li class="fx"><img src="img/d-latte.jpg" alt="ラテアートのカフェラテ" loading="lazy"><h3>カフェラテ<span>[価格]</span></h3><p>朝に焼いた豆で。<br>ミルクは［種類］。</p></li>
+<li class="fx"><img src="img/f-cake2.jpg" alt="チョコレートとクリームのケーキ" loading="lazy"><h3>今日のケーキ<span>[価格]</span></h3><p>深煎りと合うものを、<br>日替わりで。</p></li>
+<li class="fx"><img src="img/f-pastry.jpg" alt="木のトレーにのった焼き菓子とラテ" loading="lazy"><h3>焼き菓子のセット<span>[価格]</span></h3><p>ドリンクと、<br>小さな焼き菓子をふたつ。</p></li>
+</ul>
+</div></section>
+
+<section class="ch" id="kb-pm" data-t="0.75"><div class="wrap row rev">
+<div>
+<p class="time fx"><span class="en">Afternoon</span>午後の席</p>
+<h2 class="fx">影が長くなるまで<br>いてください</h2>
+<p class="lead fx">窓ぎわの席は、午後になると、<br>葉の影がテーブルの上でゆれます。<br>読みかけの本と一緒に、どうぞ。</p>
+<ul class="seats fx">
+<li><b>窓ぎわ</b><span>［◯］席</span></li>
+<li><b>カウンター</b><span>［◯］席</span></li>
+<li><b>テーブル</b><span>［◯］席</span></li>
+</ul>
+</div>
+<figure class="ph fx"><img src="img/d-plants.jpg" alt="植物が並ぶ明るい店内" loading="lazy" style="aspect-ratio:4/3"></figure>
+</div></section>
+
+<section class="info" id="kb-info" data-t="1"><div class="wrap">
+<div class="card fx">
+<span class="seal" aria-hidden="true">木<br>漏</span>
+<p class="time" style="margin:0"><span class="en">Information</span>店舗案内</p>
+<h2>また<br>明日の光の下で</h2>
+<dl>
+<dt>営業時間</dt><dd>[営業時間]</dd>
+<dt>定休日</dt><dd>[定休日]</dd>
+<dt>住所</dt><dd>[住所]</dd>
+<dt>席</dt><dd>[席数]　テイクアウトあり</dd>
+</dl>
+</div>
+</div></section>
+<footer>※架空のお店のサンプルです　写真：Unsplash（イメージ）　Design by Forma Studio</footer>
+
+<script>
+{
+const kb=document.getElementById('kb'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+kb.querySelectorAll('.fx').forEach(el=>io.observe(el));
+// 読み進めるほど、朝→昼→夕方へ。背景の色、葉の影の向きと濃さ、日時計の太陽が動く
+const C=[[244,239,228],[249,246,238],[241,226,204]],sun=kb.querySelector('.dial .sun'),tl=kb.querySelector('.dial .tl'),ko=kb.querySelector('.komorebi');
+function mix(a,b,t){return a.map((v,i)=>Math.round(v+(b[i]-v)*t))}
+let tk=false;
+function upd(){tk=false;const H=document.documentElement.scrollHeight-innerHeight,p=H>0?Math.min(1,Math.max(0,scrollY/H)):0;
+ const c=p<.5?mix(C[0],C[1],p*2):mix(C[1],C[2],(p-.5)*2);kb.style.setProperty('--bg',`rgb(${c})`);
+ ko.style.setProperty('--ang',(-24+p*48)+'deg');ko.style.setProperty('--ko',(.42-Math.sin(p*Math.PI)*.18+p*.1).toFixed(3));ko.style.setProperty('--shift',(p*-60)+'px');
+ const a=Math.PI*(1-p),x=38-34*Math.cos(a),y=40-34*Math.sin(a);sun.setAttribute('cx',x.toFixed(1));sun.setAttribute('cy',y.toFixed(1));
+ sun.setAttribute('fill',p<.7?'#d89a3c':'#c8643a');tl.textContent=p<.3?'朝':p<.62?'昼':'夕'}
+if(!calm){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true})}
+addEventListener('resize',upd);upd();
+}
+</script>
+</section>
+
+
+<div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
+<div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
+<button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
+<p class="k">ホームページ｜カフェ｜木もれ日の一日</p>
+<h2>読み進めると、<br>朝から夕方へ光が移っていくカフェのサイト</h2>
+<ol><li><b>物語</b><span>→ ページ全体に葉の影がゆれていて、読み進めるほど朝→昼→夕方へ。背景の色と影の向きが変わり、右下の日時計の太陽も動く</span><span>なぜ：店名の「こもれび」を、店で過ごす一日の光の移り変わりとして感じてもらうため</span></li><li><b>章立て</b><span>→ 朝の豆・昼の一皿・午後の席と、時間帯ごとにお店の楽しみ方を分けた</span><span>なぜ：いつ来ても楽しめる店だと、メニュー表より先に伝えるため</span></li><li><b>豆の深さ</b><span>→ 豆ごとに、浅煎り〜深煎りを5つの丸で示した</span><span>なぜ：コーヒーにくわしくない人でも、選ぶ手がかりになるように</span></li><li><b>和の印</b><span>→ 「木漏」の朱色の角印をロゴと店舗案内に</span><span>なぜ：やわらかい写真の中で、お店の顔をひとつだけ強く覚えてもらうため</span></li><li><b>盛らない</b><span>→ 価格・席数・営業時間は空欄。お客さまの声は入れない</span><span>なぜ：架空のお店なので、作り話の情報を書かないため</span></li></ol>
+<div class="sw"><i style="background:#f4efe4" title="#f4efe4"></i><i style="background:#5d6b45" title="#5d6b45"></i><i style="background:#b5452f" title="#b5452f"></i></div>
+<a class="pf-line" href="https://lin.ee/Vj0iTpP" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
+<small>フォント：Shippori Mincho / EB Garamond<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+</div>
+<script>
+{const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
+const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
+o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+</script>
+</body></html>

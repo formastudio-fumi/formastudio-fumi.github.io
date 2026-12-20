@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>こども教室｜1枚の絵ができるまで（架空・提案用サンプル）｜Forma Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&family=Klee+One:wght@600&family=Shippori+Mincho:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Josefin+Sans:wght@300;600;700&family=Dela+Gothic+One&family=Archivo:ital,wght@0,400;0,500;0,600;1,600&family=Zilla+Slab:wght@400;500&family=Shippori+Mincho+B1:wght@800&family=Yusei+Magic&family=Yuji+Syuku&family=EB+Garamond:wght@400;500&family=BIZ+UDPGothic:wght@400;700&family=Lora:ital,wght@1,500&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#111;font:16px/1.8 'Zen Kaku Gothic New',sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.note{margin:0;padding:6px 12px;font-size:12px;text-align:center}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.row{display:flex;flex-wrap:wrap;gap:32px}
+.row>*{flex:1 1 280px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#pf-ui{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:8px;font:500 14px/1 'Zen Kaku Gothic New',sans-serif}
+#pf-ui a,#pf-ui button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:#141310;color:#f1eee8;text-decoration:none;font:inherit;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#pf-ui button{background:#ff5a2c;color:#141310;border-color:#ff5a2c;font-weight:700}
+#pf-ui a:focus-visible,#pf-ui button:focus-visible,#pf-panel button:focus-visible{outline:2px solid #ff5a2c;outline-offset:3px}
+#pf-panel{position:fixed;right:16px;bottom:72px;z-index:9999;width:min(420px,calc(100vw - 32px));max-height:calc(100vh - 100px);overflow:auto;background:#f1eee8;color:#141310;border-radius:16px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.35);font:15px/1.8 'Zen Kaku Gothic New',sans-serif}
+#pf-panel[hidden]{display:none}
+#pf-panel h2{margin:0;font-size:20px;line-height:1.5;word-break:auto-phrase}
+#pf-panel .k{margin:0 0 4px;font:500 12px/1.4 'Archivo',sans-serif;letter-spacing:.08em;color:#5d5a53}
+#pf-panel ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:n}
+#pf-panel li{padding:14px 0;border-top:1px solid #d7d2c8}
+#pf-panel li b{display:block}
+#pf-panel li span{display:block;font-size:14px;color:#5d5a53}
+#pf-panel .sw{display:flex;gap:6px;margin-top:14px}
+#pf-panel .sw i{width:28px;height:28px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+#pf-panel .x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:transparent;font-size:20px;cursor:pointer;color:#141310}
+#pf-panel small{display:block;margin-top:16px;font-size:12px;color:#5d5a53;line-height:1.7}
+#pf-panel .pf-line{display:flex;justify-content:center;align-items:center;min-height:46px;margin-top:16px;border-radius:999px;background:#06c755;color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+#pf-panel .pf-line:hover{background:#05a648}
+#pf-panel .pf-line:focus-visible{outline:3px solid #1a1a1a;outline-offset:3px}
+
+
+
+</style></head><body>
+<section class="lp v2" id="ka">
+<style>
+#ka{--paper:#fbf7ee;--ink:#3b3a36;--sub:#6c6960;--yel:#f2bd2c;--red:#e8573f;--blu:#4b8fd6;--grn:#5cae62;--line:#e6dfcf;
+ background:var(--paper);color:var(--ink);font-family:'Zen Maru Gothic',sans-serif;font-weight:500;font-size:16px;line-height:2;letter-spacing:.05em;word-break:auto-phrase;line-break:strict;overflow:clip}
+#ka a{color:inherit}
+#ka :is(a,button,summary):focus-visible{outline:3px solid var(--blu);outline-offset:3px}
+#ka .note{margin:0;padding:6px 12px;background:var(--ink);color:#fff;font-size:12px;text-align:center;line-height:1.6}
+#ka .hand{font-family:'Yusei Magic',sans-serif;font-weight:400}
+#ka header{position:sticky;top:0;z-index:30;background:rgba(251,247,238,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#ka .hd{max-width:1240px;margin:0 auto;padding:12px 26px;display:flex;align-items:center;gap:16px}
+#ka .logo{text-decoration:none;font-size:18px;letter-spacing:.12em;font-weight:700}
+#ka .logo small{margin-left:8px;font-size:12px;color:var(--sub);font-weight:500}
+#ka .go{margin-left:auto;display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-size:14px}
+#ka .go:hover{background:var(--red)}
+#ka h2{margin:0;font-family:'Yusei Magic',sans-serif;font-weight:400;font-size:clamp(26px,3vw,38px);line-height:1.5}
+#ka .fx{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+#ka .fx.in{opacity:1;transform:none}
+#ka .wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+
+/* 2列：右にスケッチブック（1枚の絵が描かれていく）、左に体験会の60分 */
+#ka .draw{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;max-width:1240px;margin:0 auto;padding:0 26px}
+#ka .book{position:sticky;top:76px;height:calc(100vh - 96px);display:grid;place-items:center}
+#ka .sb{position:relative;width:min(100%,620px);aspect-ratio:4/3.3;background:#fff;border-radius:6px;box-shadow:0 2px 0 #e7e0cf,0 4px 0 #fff,0 6px 0 #e7e0cf,0 26px 40px -24px rgba(59,58,54,.45);transform:rotate(1.2deg)}
+#ka .sb::before{content:"";position:absolute;left:5%;right:5%;top:-14px;height:24px;background:repeating-linear-gradient(90deg,transparent 0 14px,#9d998f 14px 18px,transparent 18px 26px);border-radius:4px}
+#ka .sb svg{position:absolute;inset:5% 4% 9%;width:92%;height:86%;overflow:visible}
+#ka .sb .stk{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:var(--l,1000);stroke-dashoffset:var(--l,1000);transition:stroke-dashoffset 1.6s cubic-bezier(.5,0,.3,1)}
+#ka .sb .fil{opacity:0;transition:opacity 1.2s .6s}
+#ka .sb .on .stk{stroke-dashoffset:0}
+#ka .sb .on .fil{opacity:1}
+#ka .sb .sign{position:absolute;right:7%;bottom:3%;font-family:'Yusei Magic',sans-serif;font-size:15px;color:var(--sub);opacity:0;transition:opacity 1s}
+#ka .sb.done .sign{opacity:1}
+#ka .timer{position:absolute;left:4%;bottom:-6%;display:flex;align-items:center;gap:10px;padding:6px 14px 6px 8px;background:var(--paper);border:2px solid var(--ink);border-radius:999px;font-size:14px;transform:rotate(-2deg)}
+#ka .timer svg{position:static;width:30px;height:30px}
+#ka .timer b{font-family:'Yusei Magic',sans-serif;font-weight:400;font-size:20px}
+#ka .crayon{position:absolute;width:120px;height:20px;left:var(--cx,60%);top:var(--cy,40%);transform:translate(-10%,-50%) rotate(-34deg);transition:left 1.4s cubic-bezier(.5,0,.3,1),top 1.4s cubic-bezier(.5,0,.3,1);pointer-events:none;filter:drop-shadow(2px 4px 3px rgba(0,0,0,.18))}
+#ka .crayon i{position:absolute;inset:0;border-radius:3px 10px 10px 3px;background:var(--cc,#f2bd2c);transition:background .6s}
+#ka .crayon i::before{content:"";position:absolute;left:-14px;top:3px;border-right:16px solid var(--cc,#f2bd2c);border-top:7px solid transparent;border-bottom:7px solid transparent;transition:border-color .6s}
+#ka .crayon i::after{content:"";position:absolute;left:30%;right:20%;top:0;bottom:0;background:rgba(255,255,255,.35)}
+
+#ka .tl{padding:20px 0 120px}
+#ka .hero{min-height:calc(100vh - 96px);display:flex;flex-direction:column;justify-content:center;padding:20px 0}
+#ka .hero .kick{display:inline-block;margin:0 0 16px;padding:2px 14px;border:2px solid var(--ink);border-radius:999px;font-size:13px;align-self:flex-start}
+#ka .hero h1{margin:0;font-family:'Yusei Magic',sans-serif;font-weight:400;font-size:clamp(32px,3.8vw,50px);line-height:1.5}
+#ka .hero h1 span{display:block;white-space:nowrap}
+#ka .hero h1 u{text-decoration:none;background:linear-gradient(transparent 62%,rgba(242,189,44,.6) 62%)}
+#ka .hero p{margin:20px 0 0;color:var(--sub)}
+#ka .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+#ka .hero .meta span{padding:6px 14px;background:#fff;border:2px dashed var(--line);border-radius:12px;font-size:14px}
+#ka .step{min-height:64vh;display:flex;flex-direction:column;justify-content:center}
+#ka .step .min{display:inline-flex;align-items:center;gap:10px;font-family:'Yusei Magic',sans-serif;font-size:20px}
+#ka .step .min i{display:inline-block;width:46px;height:12px;border-radius:6px;background:var(--c)}
+#ka .step h3{margin:8px 0 0;font-family:'Yusei Magic',sans-serif;font-weight:400;font-size:28px;line-height:1.5}
+#ka .step p{margin:12px 0 0;color:var(--sub);font-size:15px}
+
+/* おうちの人へ */
+#ka .family{padding:120px 0;background:#fff}
+#ka .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-top:40px}
+#ka .fgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transform:rotate(-1.5deg);box-shadow:0 14px 26px -18px rgba(0,0,0,.5)}
+#ka .facts{display:grid;grid-template-columns:110px 1fr;gap:12px 18px;margin:0;font-size:15px}
+#ka .facts dt{font-family:'Yusei Magic',sans-serif;color:var(--red)}
+#ka .facts dd{margin:0}
+#ka .qa{max-width:780px;margin:80px auto 0}
+#ka details{margin:0 0 12px;border:2px solid var(--ink);border-radius:16px;background:var(--paper)}
+#ka summary{padding:14px 50px 14px 18px;cursor:pointer;list-style:none;position:relative}
+#ka summary::-webkit-details-marker{display:none}
+#ka summary::after{content:"＋";position:absolute;right:18px;top:14px;transition:transform .3s}
+#ka details[open] summary::after{transform:rotate(45deg)}
+#ka details p{margin:0;padding:0 18px 16px;color:var(--sub);font-size:15px}
+
+#ka .end{padding:120px 0 150px;text-align:center}
+#ka .end .ph{display:block;width:min(420px,80%);margin:0 auto 34px;transform:rotate(2deg);box-shadow:0 14px 26px -18px rgba(0,0,0,.5)}
+#ka .end p{color:var(--sub)}
+#ka .end .go{margin:30px auto 0;padding:18px 40px;font-size:16px;background:var(--red)}
+#ka .end .go:hover{background:var(--ink)}
+#ka footer{padding:24px 20px 110px;text-align:center;font-size:12px;color:var(--sub)}
+@media (max-width:900px){
+ #ka{font-size:15px}
+ #ka .hd{padding:10px 16px}
+ #ka .logo small{display:none}
+ #ka .go{white-space:nowrap;padding:8px 14px;font-size:13px}
+ #ka .draw{grid-template-columns:1fr;gap:0;padding:0 16px}
+ #ka .book{top:52px;z-index:5;height:auto;padding:16px 0 46px;background:var(--paper);order:-1}
+ #ka .sb{width:min(100%,300px)}
+ #ka .crayon{width:70px;height:12px}
+ #ka .crayon i::before{left:-9px;top:2px;border-right-width:10px;border-top-width:4px;border-bottom-width:4px}
+ #ka .timer{bottom:-16%;font-size:12px}
+ #ka .timer b{font-size:16px}
+ #ka .hero{min-height:0;padding:30px 0 40px}
+ #ka .hero h1{font-size:27px}
+ #ka .step{min-height:50vh}
+ #ka .step h3{font-size:23px}
+ #ka .fgrid{grid-template-columns:1fr;gap:30px}
+ #ka .family,#ka .end{padding:84px 0}
+ #ka .facts{grid-template-columns:92px 1fr}
+}
+@media (prefers-reduced-motion:reduce){#ka .fx{opacity:1;transform:none}#ka .sb .stk{transition:none}}
+</style>
+<p class="note">提案用サンプル｜架空の教室です。実在の施設とは関係ありません。</p>
+<header><div class="hd"><a class="logo" href="#">そらの木<small>こどもアトリエ・体験会</small></a><a class="go" href="#ka-end">体験会を予約する</a></div></header>
+
+<div class="draw">
+<div class="tl">
+<div class="hero" data-s="0">
+<p class="kick fx">3さい〜12さい・60分の体験会</p>
+<h1 class="fx"><span>はじめての1本の線から</span><span>その子だけの<u>1枚</u>が</span><span>生まれる</span></h1>
+<p class="fx">白い画用紙とクレヨンだけ。<br>「上手に描く」ための時間ではありません。<br>読み進めると、右の画用紙に<br>1枚の絵ができていきます。</p>
+<div class="meta fx"><span>参加費 ［金額］</span><span>［曜日］［時間］</span><span>持ちもの なし</span></div>
+</div>
+<div class="step" data-s="1" style="--c:#5cae62"><span class="min fx"><i></i>10分</span><h3 class="fx">まずは地面を1本</h3><p class="fx">何を描くか決まらなくても大丈夫。<br>好きな色を1本えらんで、<br>画用紙のはしからはしまで、線をひきます。</p></div>
+<div class="step" data-s="2" style="--c:#e8573f"><span class="min fx"><i></i>20分</span><h3 class="fx">四角と三角で<br>おうちになる</h3><p class="fx">スタッフは、描き方を教えません。<br>「それ、なあに？」と聞くだけです。</p></div>
+<div class="step" data-s="3" style="--c:#8a5a3c"><span class="min fx"><i></i>30分</span><h3 class="fx">はみ出しても<br>そのまま続ける</h3><p class="fx">線がはみ出したら、<br>それが木の枝になることもあります。<br>まちがいは、ここにはありません。</p></div>
+<div class="step" data-s="4" style="--c:#f2bd2c"><span class="min fx"><i></i>40分</span><h3 class="fx">空に<br>大きなおひさま</h3><p class="fx">黄色は、いちばん人気の色。<br>画用紙からはみ出すくらい、<br>大きく描く子も多いです。</p></div>
+<div class="step" data-s="5" style="--c:#4b8fd6"><span class="min fx"><i></i>50分</span><h3 class="fx">空をぬって<br>鳥を飛ばす</h3><p class="fx">最後に、すきまを好きな色で。<br>ここで手を止めるかどうかも、<br>その子が決めます。</p></div>
+<div class="step" data-s="6" style="--c:#3b3a36"><span class="min fx"><i></i>60分</span><h3 class="fx">名前を書いて<br>できあがり</h3><p class="fx">描いた絵は、その日にお持ち帰りいただけます。<br>おうちの人に、<br>絵のことを話してもらう時間もあります。</p></div>
+</div>
+<div class="book" aria-hidden="true">
+<div class="sb">
+<svg viewBox="0 0 600 440">
+<defs><filter id="kacr"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></defs>
+<g filter="url(#kacr)">
+<g data-s="5"><path class="fil" d="M20 20h560v300H20z" fill="rgba(75,143,214,.16)"/><path class="stk" d="M40 60c120-10 240 10 360-4M60 110c100 8 200-6 300 6" stroke="#4b8fd6" stroke-width="10" opacity=".55" style="--l:700"/><path class="stk" d="M420 150q12-12 24 0q12-12 24 0M470 110q10-10 20 0q10-10 20 0" stroke="#3b3a36" stroke-width="4" style="--l:120"/></g>
+<g data-s="1"><path class="stk" d="M20 330c80-14 160 8 260-4s200 10 300-6" stroke="#5cae62" stroke-width="12" style="--l:700"/><path class="fil" d="M20 334c80-14 160 8 260-4s200 10 300-6v100H20z" fill="rgba(92,174,98,.22)"/></g>
+<g data-s="2"><path class="fil" d="M110 330V230h130v100z" fill="rgba(232,87,63,.25)"/><path class="stk" d="M110 330V230h130v100M96 236l79-66 80 66z" stroke="#e8573f" stroke-width="7" style="--l:800"/><path class="stk" d="M160 330v-46h32v46" stroke="#3b3a36" stroke-width="5" style="--l:160"/><path class="stk" d="M206 256h22v22h-22z" stroke="#4b8fd6" stroke-width="5" style="--l:100"/></g>
+<g data-s="3"><path class="stk" d="M380 330c4-40-6-80 2-120M382 250l-30-24M384 232l26-28" stroke="#8a5a3c" stroke-width="10" style="--l:260"/><path class="fil" d="M380 214c-60 4-70-70-20-84 10-40 70-40 80 0 50 14 40 88-20 84z" fill="rgba(92,174,98,.4)"/><path class="stk" d="M380 214c-60 4-70-70-20-84 10-40 70-40 80 0 50 14 40 88-20 84z" stroke="#5cae62" stroke-width="7" style="--l:520"/></g>
+<g data-s="4"><circle class="fil" cx="500" cy="80" r="44" fill="rgba(242,189,44,.5)"/><circle class="stk" cx="500" cy="80" r="44" stroke="#f2bd2c" stroke-width="9" style="--l:300"/><path class="stk" d="M500 16v-14M556 50l14-8M564 96l14 4M440 46l-12-8M500 140v14M446 120l-12 8" stroke="#f2bd2c" stroke-width="7" style="--l:120"/></g>
+</g>
+</svg>
+<span class="sign">［なまえ］ 5さい</span>
+<span class="crayon"><i></i></span>
+<span class="timer"><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="12" fill="#fff" stroke="#3b3a36" stroke-width="2"/><path class="pie" d="M15 15V3" stroke="#e8573f" stroke-width="2"/></svg><b class="tm">0</b>分 / 60分</span>
+</div>
+</div>
+</div>
+
+<section class="family"><div class="wrap">
+<h2 class="fx">おうちの人へ</h2>
+<div class="fgrid">
+<img class="fx" src="img/a-note.jpg" alt="木の机に置いた白いスケッチブックとクレヨン" loading="lazy">
+<dl class="facts fx">
+<dt>対象</dt><dd>3さい〜12さい</dd>
+<dt>時間</dt><dd>60分（［曜日］［時間］）</dd>
+<dt>参加費</dt><dd>［金額］</dd>
+<dt>持ちもの</dt><dd>なし（汚れてもいい服で）</dd>
+<dt>見学</dt><dd>［見学の可否・方法を入れる］</dd>
+</dl>
+</div>
+<div class="qa">
+<details class="fx"><summary>絵がにがてな子でも、大丈夫？</summary><p>大丈夫です。<br>上手に描くことより、<br>やってみることを大切にしています。</p></details>
+<details class="fx"><summary>途中であきてしまったら？</summary><p>［対応を入れる］</p></details>
+<details class="fx"><summary>体験のあと、入会しなくてもいい？</summary><p>［入会のご案内について入れる］</p></details>
+</div>
+</div></section>
+
+<section class="end" id="ka-end"><div class="wrap">
+<img class="ph fx" src="img/a-paint.jpg" alt="絵の具で描いた花の絵" loading="lazy">
+<h2 class="fx">その子だけの1枚を<br>見に来てください</h2>
+<p class="fx">次の体験会は［日付］です。</p>
+<a class="go fx" href="#">体験会を予約する →</a>
+</div></section>
+<footer>※架空の教室のサンプルです　写真：Unsplash（イメージ）　絵：Forma Studio　Design by Forma Studio</footer>
+
+<script>
+{
+const ka=document.getElementById('ka'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+ka.querySelectorAll('.fx').forEach(el=>io.observe(el));
+// 読んだぶんだけ、画用紙に線が描き足される。クレヨンはいま描いている場所へ動く
+const gs=[...ka.querySelectorAll('.sb svg g[data-s]')],sb=ka.querySelector('.sb'),cr=ka.querySelector('.crayon'),tm=ka.querySelector('.tm'),pie=ka.querySelector('.timer .pie');
+const POS={0:['70%','12%','#f2bd2c'],1:['70%','74%','#5cae62'],2:['36%','50%','#e8573f'],3:['66%','40%','#8a5a3c'],4:['86%','20%','#f2bd2c'],5:['50%','14%','#4b8fd6'],6:['82%','94%','#3b3a36']};
+function set(s){gs.forEach(g=>g.classList.toggle('on',+g.dataset.s<=s));sb.classList.toggle('done',s>=6);
+ const [x,y,c]=POS[s];cr.style.setProperty('--cx',x);cr.style.setProperty('--cy',y);cr.style.setProperty('--cc',c);
+ tm.textContent=s*10;const a=s/6*Math.PI*2;pie.setAttribute('d',`M15 15L${(15+12*Math.sin(a)).toFixed(1)} ${(15-12*Math.cos(a)).toFixed(1)}`)}
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)set(+e.target.dataset.s)}),{rootMargin:'-45% 0px -45% 0px'});
+ka.querySelectorAll('.tl [data-s]').forEach(x=>io2.observe(x));set(0);
+}
+</script>
+</section>
+
+
+<div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
+<div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
+<button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
+<p class="k">LP｜こども教室｜1枚の絵ができるまで</p>
+<h2>読むほど、<br>1枚の絵が描き足されていく体験会LP</h2>
+<ol><li><b>物語</b><span>→ 右に大きなスケッチブック。体験会の10分ごとの流れを読むたびに、地面→おうち→木→おひさま→空と鳥の順に線が描き足され、60分で名前が入って完成する</span><span>なぜ：体験会の60分で何が起きるかを、説明より先に「1枚ができていく様子」で見せるため</span></li><li><b>いまの時間</b><span>→ 画用紙の下に、0分→60分のタイマー。クレヨンが、いま描いている場所へ動いていく</span><span>なぜ：体験会の長さと中身が、読まなくても伝わるように</span></li><li><b>正解がない安心感</b><span>→ 見出しは「はみ出しても、そのまま続ける」など。描き方を教えない教室の考え方を、絵の進み方と合わせた</span><span>なぜ：絵がにがてな子のおうちの人の不安を、先にほどくため</span></li><li><b>前の案から</b><span>→ 絵の大きさを画面いっぱいに。スマホでは画用紙を上に小さく残して、読みながら絵が見えるように</span><span>なぜ：前の案は絵が小さく、スクロール中に見えなくなっていたため</span></li><li><b>顔を出さない</b><span>→ 写真はスケッチブックと絵だけ。絵はForma Studioのイラスト</span><span>なぜ：子どもの写真を使わずに、教室の雰囲気を伝えるため</span></li></ol>
+<div class="sw"><i style="background:#fbf7ee" title="#fbf7ee"></i><i style="background:#3b3a36" title="#3b3a36"></i><i style="background:#f2bd2c" title="#f2bd2c"></i></div>
+<a class="pf-line" href="https://lin.ee/Vj0iTpP" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
+<small>フォント：Yusei Magic / Zen Maru Gothic<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+</div>
+<script>
+{const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
+const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
+o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+</script>
+</body></html>

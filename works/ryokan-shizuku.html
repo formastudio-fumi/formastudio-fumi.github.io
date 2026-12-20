@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>旅館｜しずく・波紋（架空・提案用サンプル）｜Forma Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&family=Klee+One:wght@600&family=Shippori+Mincho:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Josefin+Sans:wght@300;600;700&family=Dela+Gothic+One&family=Archivo:ital,wght@0,400;0,500;0,600;1,600&family=Zilla+Slab:wght@400;500&family=Shippori+Mincho+B1:wght@800&family=Yusei+Magic&family=Yuji+Syuku&family=EB+Garamond:wght@400;500&family=BIZ+UDPGothic:wght@400;700&family=Lora:ital,wght@1,500&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#111;font:16px/1.8 'Zen Kaku Gothic New',sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.note{margin:0;padding:6px 12px;font-size:12px;text-align:center}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.row{display:flex;flex-wrap:wrap;gap:32px}
+.row>*{flex:1 1 280px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#pf-ui{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:8px;font:500 14px/1 'Zen Kaku Gothic New',sans-serif}
+#pf-ui a,#pf-ui button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:#141310;color:#f1eee8;text-decoration:none;font:inherit;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#pf-ui button{background:#ff5a2c;color:#141310;border-color:#ff5a2c;font-weight:700}
+#pf-ui a:focus-visible,#pf-ui button:focus-visible,#pf-panel button:focus-visible{outline:2px solid #ff5a2c;outline-offset:3px}
+#pf-panel{position:fixed;right:16px;bottom:72px;z-index:9999;width:min(420px,calc(100vw - 32px));max-height:calc(100vh - 100px);overflow:auto;background:#f1eee8;color:#141310;border-radius:16px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.35);font:15px/1.8 'Zen Kaku Gothic New',sans-serif}
+#pf-panel[hidden]{display:none}
+#pf-panel h2{margin:0;font-size:20px;line-height:1.5;word-break:auto-phrase}
+#pf-panel .k{margin:0 0 4px;font:500 12px/1.4 'Archivo',sans-serif;letter-spacing:.08em;color:#5d5a53}
+#pf-panel ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:n}
+#pf-panel li{padding:14px 0;border-top:1px solid #d7d2c8}
+#pf-panel li b{display:block}
+#pf-panel li span{display:block;font-size:14px;color:#5d5a53}
+#pf-panel .sw{display:flex;gap:6px;margin-top:14px}
+#pf-panel .sw i{width:28px;height:28px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+#pf-panel .x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:transparent;font-size:20px;cursor:pointer;color:#141310}
+#pf-panel small{display:block;margin-top:16px;font-size:12px;color:#5d5a53;line-height:1.7}
+#pf-panel .pf-line{display:flex;justify-content:center;align-items:center;min-height:46px;margin-top:16px;border-radius:999px;background:#06c755;color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+#pf-panel .pf-line:hover{background:#05a648}
+#pf-panel .pf-line:focus-visible{outline:3px solid #1a1a1a;outline-offset:3px}
+
+
+
+</style></head><body>
+<section class="lp" id="r1">
+<style>
+#r1{--sumi:#1f1d1a;--kinari:#f4f1ea;--koke:#7b8063;background:var(--kinari);color:var(--sumi);font-family:'Shippori Mincho',serif}
+#r1 .note{background:var(--sumi);color:#e9e4da;font-family:'Zen Kaku Gothic New'}
+#r1 .eg{font-family:'EB Garamond',serif}
+#r1 .brush{font-family:'Yuji Syuku',serif;margin:0;line-height:1}
+#r1 header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px clamp(20px,4vw,48px);font-family:'Zen Kaku Gothic New';font-size:13px;letter-spacing:.14em}
+#r1 header nav{display:flex;gap:24px;align-items:center}
+#r1 header a{color:inherit;text-decoration:none}
+#r1 .rsv{border:1px solid var(--sumi);padding:10px 20px;border-radius:999px}
+@media (max-width:760px){#r1 header nav .hide{display:none}}
+/* hero: 写真が円形に広がって開く */
+#r1 .hero{position:relative;margin:0 clamp(12px,2vw,24px);height:clamp(520px,84vh,820px);border-radius:16px;overflow:hidden;background:var(--sumi)}
+#r1 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.7);clip-path:circle(6% at 50% 55%);transform:scale(1.08);transition:clip-path 2.6s cubic-bezier(.6,0,.2,1),transform 5s ease-out}
+#r1.go .hero img{clip-path:circle(80% at 50% 55%);transform:scale(1)}
+#r1 .ripple{position:absolute;left:50%;top:55%;width:0;height:0;pointer-events:none}
+#r1 .ripple i{position:absolute;left:-90px;top:-90px;width:180px;height:180px;border:1px solid rgba(244,241,234,.55);border-radius:50%;animation:r1rip 6s ease-out infinite;opacity:0}
+#r1 .ripple i:nth-child(2){animation-delay:2s}#r1 .ripple i:nth-child(3){animation-delay:4s}
+@keyframes r1rip{0%{transform:scale(.3);opacity:0}15%{opacity:.9}100%{transform:scale(4.2);opacity:0}}
+#r1 .htitle{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:var(--kinari);opacity:0;transition:opacity 2s ease 1.6s}
+#r1.go .htitle{opacity:1}
+#r1 .htitle .brush{font-size:clamp(64px,10vw,132px);letter-spacing:.08em}
+#r1 .htitle p{margin:20px 0 0;font-size:clamp(15px,1.6vw,19px);letter-spacing:.32em}
+/* 四つの章 */
+#r1 .ch{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center;max-width:1180px;margin:0 auto;padding:clamp(72px,10vw,130px) clamp(20px,4vw,48px)}
+#r1 .ch.rev .ph{order:2}
+#r1 .ph{aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 16px 16px}
+#r1 .ph img{width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transition:clip-path 1.8s cubic-bezier(.6,0,.2,1)}
+#r1 .ph.in img{clip-path:inset(0 0 0 0)}
+/* 丸い窓：中心から水の輪のように開く */
+#r1 .ph.c{aspect-ratio:1/1;border-radius:50%}
+#r1 .ph.c img{clip-path:circle(0% at 50% 50%)}
+#r1 .ph.c.in img{clip-path:circle(75% at 50% 50%)}
+/* しずくの窓：とがった角から落ちるように開く */
+#r1 .ph.d{aspect-ratio:1/1;border-radius:50% 0 50% 50%}
+#r1 .ph.d img{clip-path:circle(0% at 100% 0)}
+#r1 .ph.d.in img{clip-path:circle(150% at 100% 0)}
+#r1 .no{display:flex;align-items:center;gap:16px;margin:0;color:var(--koke);font-size:14px;letter-spacing:.3em}
+#r1 .no::after{content:"";width:56px;height:1px;background:currentColor}
+#r1 .ch h2{margin:18px 0 28px;font-weight:500;font-size:clamp(26px,3vw,38px);line-height:1.7;letter-spacing:.12em}
+#r1 .ch p.t{margin:0 0 16px;font-size:15px;line-height:2.3;color:#5d5850;letter-spacing:.06em}
+#r1 .fx{opacity:0;transform:translateY(14px);transition:opacity 1.4s ease,transform 1.4s ease}
+#r1 .fx.in{opacity:1;transform:none}
+/* 客室：横に流す */
+#r1 .rooms{background:var(--sumi);color:var(--kinari);padding:clamp(72px,9vw,120px) 0}
+#r1 .rooms .head{max-width:1180px;margin:0 auto 40px;padding:0 clamp(20px,4vw,48px);display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+#r1 .strip{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 clamp(20px,4vw,48px) 12px}
+#r1 .strip figure{flex:0 0 min(72vw,420px);margin:0;scroll-snap-align:start}
+#r1 .strip img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+#r1 .strip figure:nth-child(2) img{border-radius:999px 999px 12px 12px}
+#r1 .strip figure:nth-child(3) img{border-radius:50%}
+#r1 .strip figure:nth-child(4) img{border-radius:12px 160px 12px 12px}
+#r1 .strip figcaption{margin-top:12px;font-size:14px;letter-spacing:.14em;color:#cfc8bb}
+#r1 .rate{max-width:760px;margin:0 auto;padding:clamp(72px,9vw,120px) 24px;text-align:center}
+#r1 .rate dl{margin:40px 0 0;border-top:1px solid #d6d0c4;text-align:left}
+#r1 .rate dl div{display:flex;justify-content:space-between;gap:16px;padding:18px 4px;border-bottom:1px solid #d6d0c4}
+#r1 .rate dt{letter-spacing:.12em}#r1 .rate dd{margin:0}
+#r1 .cta{display:inline-block;margin-top:48px;background:var(--sumi);color:var(--kinari);text-decoration:none;padding:18px 52px;border-radius:999px;letter-spacing:.3em}
+@media (max-width:760px){#r1 .ch{grid-template-columns:1fr}#r1 .ch.rev .ph{order:0}#r1 .ph{max-width:420px;width:100%;margin:0 auto}}
+@media (prefers-reduced-motion:reduce){#r1 .hero img,#r1 .ph img{clip-path:none!important;transition:none;transform:none}#r1 .htitle,#r1 .fx{opacity:1;transform:none;transition:none}#r1 .ripple{display:none}}
+
+/* 2026-12 みがき：本文を少し大きく・濃く */
+#r1 .ch p.t,#r1 .intro{font-size:16px;color:#46423b}
+#r1 .course li span,#r1 .faq details p{font-size:15px;color:#46423b}
+#r1 .note2,#r1 .map{font-size:14px}
+#r1 .bc{font-size:13px}
+#r1 .htitle{transition:opacity 1.6s ease .5s}
+/* 湯の章：写真のかわりに、湯面に落ちるしずくと湯けむり */
+#r1 .yu{position:relative;aspect-ratio:1/1;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 38%,#3d4a48 0%,#22292a 55%,#141818 100%)}
+#r1 .yu .w{position:absolute;left:50%;top:58%;width:0;height:0}
+#r1 .yu .w i{position:absolute;left:-60px;top:-22px;width:120px;height:44px;border:1.5px solid rgba(244,241,234,.6);border-radius:50%;opacity:0;animation:r1yu 5s ease-out .45s infinite}
+#r1 .yu .w i:nth-child(2){animation-delay:.85s}#r1 .yu .w i:nth-child(3){animation-delay:1.25s}
+@keyframes r1yu{0%{transform:scale(.2);opacity:0}12%{opacity:.9}100%{transform:scale(3.4);opacity:0}}
+#r1 .yu .drop{position:absolute;left:calc(50% - 3px);top:12%;width:6px;height:9px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:#e9e4da;opacity:0;animation:r1drop 5s ease-in infinite}
+@keyframes r1drop{0%{top:8%;opacity:0}3%{opacity:1}9%{top:56%;opacity:1}10%{top:56%;opacity:0}100%{top:56%;opacity:0}}
+#r1 .yu .st{position:absolute;bottom:30%;width:60px;height:160px;border-radius:50%;background:radial-gradient(ellipse,rgba(244,241,234,.22),transparent 70%);filter:blur(8px);animation:r1st 7s ease-in-out infinite}
+#r1 .yu .st:nth-of-type(1){left:22%}#r1 .yu .st:nth-of-type(2){left:52%;animation-delay:-3s}#r1 .yu .st:nth-of-type(3){left:68%;animation-delay:-5s}
+@keyframes r1st{0%{transform:translateY(20px) scaleX(.8);opacity:0}40%{opacity:1}100%{transform:translateY(-80px) scaleX(1.3);opacity:0}}
+#r1 .yu .cap{position:absolute;left:0;right:0;bottom:14%;text-align:center;color:#cfc8bb;font-size:13px;letter-spacing:.3em}
+@media (prefers-reduced-motion:reduce){#r1 .yu *{animation:none!important}}
+</style>
+<style>
+#r1 header nav a[aria-current=page]{border-bottom:1px solid currentColor}
+#r1 .more{display:inline-flex;align-items:center;gap:12px;margin-top:20px;color:var(--sumi);text-decoration:none;font-size:14px;letter-spacing:.2em;border-bottom:1px solid var(--sumi);padding-bottom:6px}
+#r1 .more:hover{color:var(--koke);border-color:var(--koke)}
+#r1 .rooms .more{color:var(--kinari);border-color:var(--kinari)}
+/* 下層ページの見出し：写真の帯に、円い窓から宿名をのぞかせる */
+#r1 .sub{position:relative;margin:0 clamp(12px,2vw,24px);height:clamp(300px,46vh,440px);border-radius:16px;overflow:hidden;background:var(--sumi)}
+#r1 .sub img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.62);clip-path:circle(10% at 50% 50%);transition:clip-path 2s cubic-bezier(.6,0,.2,1)}
+#r1.go .sub img{clip-path:circle(80% at 50% 50%)}
+#r1 .sub div{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:var(--kinari)}
+#r1 .sub h1{margin:0;font-weight:500;font-size:clamp(30px,4vw,48px);letter-spacing:.3em}
+#r1 .sub p{margin:10px 0 0;font-size:13px;letter-spacing:.3em}
+#r1 .bc{max-width:1180px;margin:20px auto 0;padding:0 clamp(20px,4vw,48px);font-family:'Zen Kaku Gothic New';font-size:12px;color:#8a857c;letter-spacing:.1em}
+#r1 .bc a{color:inherit}
+#r1 .intro{max-width:720px;margin:0 auto;padding:clamp(56px,8vw,100px) 24px 0;text-align:center;font-size:15px;line-height:2.4;letter-spacing:.08em;color:#5d5850}
+/* 客室 */
+#r1 .room{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;max-width:1180px;margin:0 auto;padding:clamp(56px,8vw,100px) clamp(20px,4vw,48px);border-bottom:1px solid #ddd7cb}
+#r1 .room:nth-of-type(even) .ph2{order:2}
+#r1 .ph2{overflow:hidden;border-radius:16px;aspect-ratio:4/3}
+#r1 .ph2 img{width:100%;height:100%;object-fit:cover;clip-path:circle(0% at 50% 50%);transition:clip-path 1.6s cubic-bezier(.6,0,.2,1)}
+#r1 .ph2.in img{clip-path:circle(80% at 50% 50%)}
+#r1 .room .ph2.r1{border-radius:180px 16px 16px 16px}
+#r1 .room .ph2.r2{border-radius:50%}
+#r1 .room .ph2.r3{border-radius:16px 16px 16px 180px}
+#r1 .room h2{margin:14px 0 20px;font-weight:500;font-size:clamp(24px,2.6vw,32px);letter-spacing:.14em}
+#r1 .spec{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;margin:20px 0 0;font-size:14px}
+#r1 .spec dt{color:var(--koke);letter-spacing:.14em}#r1 .spec dd{margin:0}
+#r1 .ame{max-width:1180px;margin:0 auto;padding:clamp(56px,8vw,100px) clamp(20px,4vw,48px)}
+#r1 .ame ul{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+#r1 .ame li{border:1px solid #d6d0c4;border-radius:999px;padding:12px 20px;font-size:14px;letter-spacing:.1em;text-align:center}
+/* お料理 */
+#r1 .course{max-width:880px;margin:0 auto;padding:clamp(56px,8vw,100px) 24px}
+#r1 .course ol{list-style:none;margin:32px 0 0;padding:0;border-top:1px solid #d6d0c4}
+#r1 .course li{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:24px 4px;border-bottom:1px solid #d6d0c4}
+#r1 .course li b{font-weight:500;letter-spacing:.2em}
+#r1 .course li span{font-size:14px;line-height:2;color:#5d5850}
+#r1 .wide{margin:0 clamp(12px,2vw,24px);border-radius:16px 16px 16px clamp(120px,22vw,300px);overflow:hidden;height:clamp(280px,48vw,560px)}
+#r1 .wide img{width:100%;height:100%;object-fit:cover}
+#r1 .note2{max-width:880px;margin:0 auto;padding:0 24px clamp(56px,8vw,100px);font-size:13px;color:#7a746a;line-height:2}
+/* アクセス */
+#r1 .acc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);max-width:1180px;margin:0 auto;padding:clamp(56px,8vw,100px) clamp(20px,4vw,48px)}
+#r1 .map{border-radius:50%;aspect-ratio:1/1;max-width:460px;width:100%;margin:0 auto;background:#e5e0d5 radial-gradient(circle at 50% 50%,transparent 0 40px,rgba(31,29,26,.08) 41px 42px,transparent 43px 80px,rgba(31,29,26,.06) 81px 82px,transparent 83px);display:grid;place-items:center;text-align:center;font-family:'Zen Kaku Gothic New';font-size:13px;color:#7a746a}
+#r1 .acc h2{margin:0 0 20px;font-weight:500;font-size:clamp(22px,2.4vw,28px);letter-spacing:.14em}
+#r1 .acc dl{margin:0;border-top:1px solid #d6d0c4}
+#r1 .acc dl div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:16px 4px;border-bottom:1px solid #d6d0c4;font-size:14px}
+#r1 .acc dt{color:var(--koke);letter-spacing:.14em}#r1 .acc dd{margin:0;line-height:1.9}
+#r1 .faq{max-width:880px;margin:0 auto;padding:0 24px clamp(56px,8vw,100px)}
+#r1 .faq details{border-bottom:1px solid #d6d0c4;padding:4px 0}
+#r1 .faq summary{cursor:pointer;padding:16px 4px;letter-spacing:.1em;list-style:none;display:flex;justify-content:space-between;gap:16px}
+#r1 .faq summary::after{content:"＋";color:var(--koke)}
+#r1 .faq details[open] summary::after{content:"－"}
+#r1 .faq details p{margin:0 4px 18px;font-size:14px;line-height:2;color:#5d5850}
+/* 共通フッター */
+#r1 .sitefoot{background:var(--sumi);color:#cfc8bb;padding:56px clamp(20px,4vw,48px) 28px;font-family:'Zen Kaku Gothic New';font-size:13px}
+#r1 .sitefoot .in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+#r1 .sitefoot nav{display:flex;flex-wrap:wrap;gap:12px 28px}
+#r1 .sitefoot a{color:inherit;text-decoration:none;letter-spacing:.14em}
+#r1 .sitefoot small{display:block;max-width:1180px;margin:40px auto 0;color:#8a857c;font-size:12px}
+@media (max-width:760px){#r1 .room,#r1 .acc{grid-template-columns:1fr}#r1 .room:nth-of-type(even) .ph2{order:0}#r1 .course li{grid-template-columns:1fr;gap:6px}#r1 .acc dl div{grid-template-columns:1fr;gap:2px}}
+@media (prefers-reduced-motion:reduce){#r1 .sub img,#r1 .ph2 img{clip-path:none!important;transition:none}}
+</style>
+<p class="note">提案用サンプル｜架空の宿です。実在の施設とは関係ありません。</p>
+<header>
+<a href="ryokan-shizuku.html" class="brush" style="font-size:30px">しずく庵</a>
+<nav><a class="hide" href="ryokan-shizuku.html" aria-current="page">はじめに</a><a class="hide" href="ryokan-shizuku-rooms.html">客室</a><a class="hide" href="ryokan-shizuku-dining.html">お料理</a><a class="hide" href="ryokan-shizuku-access.html">アクセス</a><a class="rsv" href="ryokan-shizuku-access.html#rsv">ご予約</a></nav>
+</header>
+<div class="hero">
+<img src="img/r-ike.jpg" alt="器に生けた枝の影">
+<div class="ripple" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="htitle"><p class="brush">しずく庵</p><p>ひとしずくの、静けさを。</p></div>
+</div>
+
+<div class="ch" id="r1-1">
+<div class="ph"><img src="img/r-room.jpg" alt="障子と畳の広間"></div>
+<div><p class="no fx">一　空間</p><h2 class="fx">梁も柱も<br>そのままに</h2><p class="t fx">古い商家を、梁と柱を残したまま宿にしました。</p><p class="t fx">音の少ない部屋で、時間をゆっくり過ごしてください。</p></div>
+</div>
+<div class="ch rev" id="r1-2">
+<div class="yu fx" role="img" aria-label="湯面にしずくが落ち、湯けむりが立つようす"><span class="st"></span><span class="st"></span><span class="st"></span><span class="drop"></span><div class="w"><i></i><i></i><i></i></div><p class="cap">朝の湯・夜の湯</p></div>
+<div><p class="no fx">二　湯</p><h2 class="fx">朝の湯と<br>夜の湯</h2><p class="t fx">山あいの湯は、朝と夜で表情が変わります。</p><p class="t fx">[泉質・効能などの説明]</p></div>
+</div>
+<div class="ch" id="r1-3">
+<div class="ph d"><img src="img/r-meal.jpg" alt="小鉢が並ぶ会席料理"></div>
+<div><p class="no fx">三　食</p><h2 class="fx">その日いちばん<br>おいしい形で</h2><p class="t fx">地のものを、季節ごとの献立でお出しします。</p><p class="t fx">[料理・食材の説明]</p><a class="more fx" href="ryokan-shizuku-dining.html">お料理を見る →</a></div>
+</div>
+
+<section class="rooms" id="r1-rooms">
+<div class="head"><div><p class="no fx" style="color:#a9ad92">四　客室</p><h2 class="fx" style="margin:16px 0 0;font-weight:500;font-size:clamp(26px,3vw,38px);letter-spacing:.12em">[部屋数]室だけの宿</h2></div><a class="more" href="ryokan-shizuku-rooms.html">客室を見る →</a></div>
+<div class="strip" tabindex="0" aria-label="客室の写真">
+<figure><img src="img/r-window.jpg" alt="窓辺に座卓のある客室"><figcaption>庭を望む和室</figcaption></figure>
+<figure><img src="img/r-room2.jpg" alt="掛け軸のある客室"><figcaption>床の間のある和室</figcaption></figure>
+<figure><img src="img/r-ike2.jpg" alt="器に生けた花"><figcaption>季節のしつらえ</figcaption></figure>
+<figure><img src="img/r-room.jpg" alt="畳の広間"><figcaption>[客室名]</figcaption></figure>
+</div>
+</section>
+
+<div class="rate" id="r1-rate">
+<p class="no fx" style="justify-content:center">ご宿泊</p>
+<dl class="fx">
+<div><dt>一泊二食（和室）</dt><dd class="eg">[料金]</dd></div>
+<div><dt>一泊二食（露天風呂つき客室）</dt><dd class="eg">[料金]</dd></div>
+<div><dt>素泊まり</dt><dd class="eg">[料金]</dd></div>
+</dl>
+<a class="cta" href="ryokan-shizuku-access.html#rsv">空室を確かめる</a>
+<p style="margin:24px 0 0;font-size:13px;color:#7a746a">[所在地]　[電話番号]　[アクセス]</p>
+</div>
+<footer class="sitefoot"><div class="in">
+<div><p class="brush" style="font-size:28px;color:#f4f1ea">しずく庵</p><p style="margin:12px 0 0;line-height:1.9">[所在地]<br>[電話番号]</p></div>
+<nav aria-label="サイト内のページ"><a href="ryokan-shizuku.html">はじめに</a><a href="ryokan-shizuku-rooms.html">客室</a><a href="ryokan-shizuku-dining.html">お料理</a><a href="ryokan-shizuku-access.html">アクセス・ご予約</a></nav>
+</div><small>※架空の宿のサンプルです。実在の施設とは関係ありません。写真：Unsplash（イメージ）　Design by Forma Studio</small></footer>
+<script>
+{
+const r1=document.getElementById('r1');
+requestAnimationFrame(()=>requestAnimationFrame(()=>r1.classList.add('go')));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+r1.querySelectorAll('.fx,.ph').forEach(el=>io.observe(el));
+}
+</script>
+</section>
+
+
+<div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
+<div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
+<button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
+<p class="k">ホームページ｜旅館｜しずく・波紋</p>
+<h2>波紋の動きで「しずく」を表した旅館サイト（4ページ）</h2>
+<ol><li><b>静けさ</b><span>→ 生成りと墨、筆文字の宿名</span><span>なぜ：色数を減らし、筆の文字ひとつで和の宿だと伝えるため</span></li><li><b>名前を体験にする</b><span>→ 写真が水面の輪のように円く開き、波紋が広がる</span><span>なぜ：「しずく」という名前を、見た瞬間の動きで感じてもらうため</span></li><li><b>ゆっくり読む</b><span>→ 章ごとに写真と文を交互に、客室は横に流す</span><span>なぜ：急がずに一章ずつ読む、宿での時間に近づけるため</span></li><li><b>サイト一式</b><span>→ トップ＋客室・お料理・アクセスの4ページ。どのページの見出しも、円い窓から写真が開く</span><span>なぜ：ページが変わっても同じ動きと色で、ひとつの宿だと感じてもらうため</span></li></ol>
+<div class="sw"><i style="background:#f4f1ea" title="#f4f1ea"></i><i style="background:#1f1d1a" title="#1f1d1a"></i><i style="background:#7b8063" title="#7b8063"></i></div>
+<a class="pf-line" href="https://lin.ee/Vj0iTpP" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
+<small>フォント：Yuji Syuku / Shippori Mincho / EB Garamond<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+</div>
+<script>
+{const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
+const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
+o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+</script>
+</body></html>

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>民泊清掃｜ととのっていく（架空・提案用サンプル）｜Forma Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&family=Klee+One:wght@600&family=Shippori+Mincho:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Josefin+Sans:wght@300;600;700&family=Dela+Gothic+One&family=Archivo:ital,wght@0,400;0,500;0,600;1,600&family=Zilla+Slab:wght@400;500&family=Shippori+Mincho+B1:wght@800&family=Yusei+Magic&family=Yuji+Syuku&family=EB+Garamond:wght@400;500&family=BIZ+UDPGothic:wght@400;700&family=Lora:ital,wght@1,500&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#111;font:16px/1.8 'Zen Kaku Gothic New',sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.note{margin:0;padding:6px 12px;font-size:12px;text-align:center}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.row{display:flex;flex-wrap:wrap;gap:32px}
+.row>*{flex:1 1 280px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#pf-ui{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:8px;font:500 14px/1 'Zen Kaku Gothic New',sans-serif}
+#pf-ui a,#pf-ui button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:#141310;color:#f1eee8;text-decoration:none;font:inherit;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#pf-ui button{background:#ff5a2c;color:#141310;border-color:#ff5a2c;font-weight:700}
+#pf-ui a:focus-visible,#pf-ui button:focus-visible,#pf-panel button:focus-visible{outline:2px solid #ff5a2c;outline-offset:3px}
+#pf-panel{position:fixed;right:16px;bottom:72px;z-index:9999;width:min(420px,calc(100vw - 32px));max-height:calc(100vh - 100px);overflow:auto;background:#f1eee8;color:#141310;border-radius:16px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.35);font:15px/1.8 'Zen Kaku Gothic New',sans-serif}
+#pf-panel[hidden]{display:none}
+#pf-panel h2{margin:0;font-size:20px;line-height:1.5;word-break:auto-phrase}
+#pf-panel .k{margin:0 0 4px;font:500 12px/1.4 'Archivo',sans-serif;letter-spacing:.08em;color:#5d5a53}
+#pf-panel ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:n}
+#pf-panel li{padding:14px 0;border-top:1px solid #d7d2c8}
+#pf-panel li b{display:block}
+#pf-panel li span{display:block;font-size:14px;color:#5d5a53}
+#pf-panel .sw{display:flex;gap:6px;margin-top:14px}
+#pf-panel .sw i{width:28px;height:28px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+#pf-panel .x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:transparent;font-size:20px;cursor:pointer;color:#141310}
+#pf-panel small{display:block;margin-top:16px;font-size:12px;color:#5d5a53;line-height:1.7}
+#pf-panel .pf-line{display:flex;justify-content:center;align-items:center;min-height:46px;margin-top:16px;border-radius:999px;background:#06c755;color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+#pf-panel .pf-line:hover{background:#05a648}
+#pf-panel .pf-line:focus-visible{outline:3px solid #1a1a1a;outline-offset:3px}
+
+
+
+</style></head><body>
+<section class="lp v2" id="cc">
+<style>
+#cc{--bg:#f1f0ec;--sand:#dccdb1;--ink:#1f2320;--sub:#5e605b;--grn:#5f7d5b;--line:#d8d4ca;
+ background:var(--bg);color:var(--ink);font-family:'Zen Kaku Gothic New',sans-serif;font-weight:500;font-size:16px;line-height:2;letter-spacing:.06em;word-break:auto-phrase;line-break:strict;overflow:clip}
+#cc a{color:inherit}
+#cc :is(a,button):focus-visible{outline:2px solid var(--grn);outline-offset:3px}
+#cc .note{margin:0;padding:6px 12px;background:var(--ink);color:#fff;font-size:12px;text-align:center;line-height:1.6}
+#cc header{position:sticky;top:0;z-index:30;background:rgba(241,240,236,.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#cc .hd{max-width:1200px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:24px}
+#cc .logo{display:flex;align-items:center;gap:10px;font-size:18px;letter-spacing:.2em;text-decoration:none}
+#cc .logo i{display:grid;grid-template-columns:repeat(2,8px);gap:3px}
+#cc .logo i b{width:8px;height:8px;background:var(--ink)}
+#cc .logo i b:nth-child(2){background:var(--sand)}#cc .logo i b:nth-child(3){background:var(--grn)}
+#cc nav{margin-left:auto;display:flex;gap:22px;font-size:14px}
+#cc nav a{text-decoration:none}
+#cc .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 24px;background:var(--ink);color:#fff;text-decoration:none;font-size:14px}
+#cc .btn:hover{background:var(--grn)}
+#cc .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+#cc .kick{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:13px;color:var(--grn);letter-spacing:.2em}
+#cc .kick::before{content:"";width:34px;height:1px;background:var(--grn)}
+#cc h2{margin:0;font-size:clamp(26px,3vw,38px);line-height:1.6;letter-spacing:.1em;font-weight:500}
+#cc .lead{margin:20px 0 0;color:var(--sub)}
+#cc .fx{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+#cc .fx.in{opacity:1;transform:none}
+
+/* ヒーロー：散らかった写真が、読み進めるほど整列していく */
+#cc .tidy{position:relative;height:230vh}
+#cc .stage{position:sticky;top:64px;height:calc(100vh - 64px);display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:40px;max-width:1200px;margin:0 auto;padding:0 28px}
+#cc .hcopy h1{margin:0;font-size:clamp(30px,3.8vw,52px);line-height:1.6;letter-spacing:.1em;font-weight:500}
+#cc .hcopy h1 span{display:block;white-space:nowrap}
+#cc .hcopy .lead{font-size:15px}
+#cc .meter{display:flex;align-items:center;gap:14px;margin-top:34px;font-size:13px;color:var(--sub)}
+#cc .meter .bar{position:relative;width:160px;height:3px;background:var(--line)}
+#cc .meter .bar i{position:absolute;inset:0;background:var(--grn);transform-origin:left;transform:scaleX(var(--p,0))}
+#cc .meter b{font-weight:500;color:var(--ink);min-width:6em}
+#cc .board{position:relative;aspect-ratio:6/5}
+#cc .pc{position:absolute;margin:0;background:#fff;padding:6px;box-shadow:0 14px 26px -18px rgba(31,35,32,.6);will-change:transform}
+#cc .pc img{display:block;width:100%;height:100%;object-fit:cover}
+#cc .mess{position:absolute;pointer-events:none;will-change:transform,opacity}
+#cc .grid-line{position:absolute;inset:-12px;border:1px dashed var(--grn);opacity:var(--done,0);transition:opacity .6s}
+#cc .scrollhint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:12px;color:var(--sub);letter-spacing:.2em;opacity:calc(1 - var(--p,0)*3)}
+
+/* チェックリスト：読み進めると、部屋のイラストが一か所ずつきれいになる */
+#cc .check{padding:120px 0;background:#fff}
+#cc .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;margin-top:50px}
+#cc .room{position:sticky;top:120px}
+#cc .room svg{display:block;width:100%;height:auto;background:var(--bg)}
+#cc .room .dirty{transition:opacity .7s}
+#cc .room .clean{opacity:0;transition:opacity .7s .2s}
+#cc .room .ok .dirty{opacity:0}
+#cc .room .ok .clean{opacity:1}
+#cc .room figcaption{margin-top:12px;font-size:13px;color:var(--sub);display:flex;justify-content:space-between}
+#cc .room figcaption b{font-weight:500;color:var(--grn)}
+#cc .steps{margin:0;padding:0;list-style:none}
+#cc .steps li{display:grid;grid-template-columns:44px 1fr;gap:18px;min-height:50vh;align-content:center;color:#a9a8a2;transition:color .5s}
+#cc .steps li.on{color:var(--ink)}
+#cc .steps .box{width:30px;height:30px;border:1.5px solid currentColor;display:grid;place-items:center;margin-top:6px}
+#cc .steps .box svg{width:18px;height:18px;stroke:var(--grn);stroke-width:3;fill:none;stroke-dasharray:30;stroke-dashoffset:30;transition:stroke-dashoffset .5s .2s}
+#cc .steps li.on .box svg{stroke-dashoffset:0}
+#cc .steps h3{margin:0;font-size:22px;letter-spacing:.12em;font-weight:500}
+#cc .steps p{margin:8px 0 0;font-size:15px;color:var(--sub);line-height:1.95}
+
+/* サービス */
+#cc .svc{padding:120px 0}
+#cc .svcs{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:50px 0 0;padding:0;list-style:none}
+#cc .svcs figure{margin:0 0 16px;aspect-ratio:4/3;overflow:hidden}
+#cc .svcs img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+#cc .svcs li:hover img{transform:scale(1.04)}
+#cc .svcs h3{margin:0;font-size:18px;letter-spacing:.1em;font-weight:500}
+#cc .svcs p{margin:6px 0 0;font-size:14px;color:var(--sub);line-height:1.9}
+#cc .svcs .no{font-family:'Lora',serif;font-style:italic;color:var(--grn);font-size:14px;margin-right:8px}
+
+/* 報告の見本 */
+#cc .report{padding:120px 0;background:var(--sand)}
+#cc .rgrid{display:grid;grid-template-columns:1fr 380px;gap:70px;align-items:center}
+#cc .phone{position:relative;padding:18px 16px 22px;background:#fff;border-radius:28px;box-shadow:0 0 0 8px var(--ink),0 30px 50px -30px rgba(31,35,32,.7)}
+#cc .phone .top{display:flex;align-items:center;gap:10px;padding:0 4px 12px;border-bottom:1px solid var(--line);font-size:13px}
+#cc .phone .top i{width:28px;height:28px;background:var(--ink);display:grid;grid-template-columns:repeat(2,6px);gap:2px;place-content:center}
+#cc .phone .top i b{width:6px;height:6px;background:#fff}
+#cc .msg{margin:14px 0 0;padding:14px;background:var(--bg);border-radius:4px 16px 16px 16px;font-size:13px;line-height:1.8}
+#cc .msg .pics{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:10px 0}
+#cc .msg .pics img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+#cc .msg ul{margin:6px 0 0;padding:0;list-style:none}
+#cc .msg li::before{content:"✓ ";color:var(--grn)}
+#cc .msg .warn{margin:10px 0 0;padding:8px 10px;background:#fff;border-left:3px solid #c98a3d}
+#cc .msg time{display:block;margin-top:6px;font-size:11px;color:var(--sub);text-align:right}
+#cc .phone .tag{position:absolute;right:-10px;top:-14px;padding:2px 10px;background:var(--grn);color:#fff;font-size:11px}
+#cc .rpoints{margin:28px 0 0;padding:0;list-style:none}
+#cc .rpoints li{padding:14px 0;border-bottom:1px solid rgba(31,35,32,.15);display:flex;gap:16px}
+#cc .rpoints b{font-family:'Lora',serif;font-style:italic;font-weight:500;color:var(--grn)}
+
+/* 流れ */
+#cc .flow{padding:120px 0}
+#cc .fl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:50px 0 0;padding:0;list-style:none;counter-reset:f}
+#cc .fl li{position:relative;padding:0 22px 0 0;counter-increment:f}
+#cc .fl li::before{content:"0" counter(f);display:block;font-family:'Lora',serif;font-style:italic;font-size:34px;color:var(--grn);line-height:1}
+#cc .fl li::after{content:"";position:absolute;left:58px;right:12px;top:17px;height:1px;background:var(--line)}
+#cc .fl li:last-child::after{display:none}
+#cc .fl h3{margin:16px 0 6px;font-size:17px;letter-spacing:.1em;font-weight:500}
+#cc .fl p{margin:0;font-size:14px;color:var(--sub);line-height:1.9}
+
+/* 問い合わせ */
+#cc .cta{padding:110px 0 140px;background:var(--ink);color:#fff;text-align:center}
+#cc .cta .kick{justify-content:center;color:var(--sand)}
+#cc .cta .kick::before{background:var(--sand)}
+#cc .cta .lead{color:#c9c7c0;margin:20px auto 0}
+#cc .cta .btn{margin-top:34px;background:#fff;color:var(--ink);padding:18px 40px;font-size:16px}
+#cc .cta .btn:hover{background:var(--sand)}
+#cc .cta .info{margin:22px 0 0;font-size:13px;color:#a9a8a2}
+#cc .sq{display:inline-grid;grid-template-columns:repeat(3,10px);gap:4px;margin-bottom:20px}
+#cc .sq b{width:10px;height:10px;background:#fff;opacity:.25}
+#cc .sq b.on{opacity:1}
+#cc footer{padding:26px 20px 110px;text-align:center;font-size:12px;color:var(--sub);background:var(--ink)}
+@media (max-width:900px){
+ #cc{font-size:15px}
+ #cc nav a:not(.btn){display:none}
+ #cc .hd{padding:10px 16px}
+ #cc .btn{padding:10px 16px;font-size:13px}
+ #cc .tidy{height:200vh}
+ #cc .stage{top:56px;height:calc(100vh - 56px);grid-template-columns:1fr;align-content:center;gap:18px;padding:0 18px}
+ #cc .board{width:100%;max-width:420px;margin:0 auto}
+ #cc .hcopy h1{font-size:28px}
+ #cc .hcopy .lead{margin-top:10px;font-size:14px;line-height:1.8}
+ #cc .meter{margin-top:14px}
+ #cc .scrollhint{display:none}
+ #cc .check,#cc .svc,#cc .report,#cc .flow{padding:80px 0}
+ #cc .cgrid{grid-template-columns:1fr;gap:0;margin-top:30px}
+ #cc .room{top:64px;z-index:2;background:#fff;padding-bottom:10px}
+ #cc .steps li{min-height:46vh}
+ #cc .svcs{grid-template-columns:1fr;gap:36px}
+ #cc .rgrid{grid-template-columns:1fr;gap:50px}
+ #cc .phone{max-width:330px;margin:0 auto}
+ #cc .fl{grid-template-columns:1fr 1fr;gap:36px 20px}
+ #cc .fl li::after{display:none}
+}
+@media (prefers-reduced-motion:reduce){#cc .fx{opacity:1;transform:none}}
+</style>
+<p class="note">提案用サンプル｜架空のサービスです。実在の会社とは関係ありません。</p>
+<header><div class="hd">
+<a class="logo" href="#"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>ととのえ舎</a>
+<nav aria-label="メニュー"><a href="#cc-check">お仕事</a><a href="#cc-svc">サービス</a><a href="#cc-report">ご報告</a><a href="#cc-flow">ご依頼の流れ</a><a class="btn" href="#cc-cta">お問い合わせ</a></nav>
+</div></header>
+
+<section class="tidy" aria-label="ととのえ舎について">
+<div class="stage">
+<div class="hcopy">
+<p class="kick">民泊・貸別荘の清掃</p>
+<h1><span>次のゲストにも</span><span>このお部屋を</span></h1>
+<p class="lead">チェックアウトのあとの部屋を、<br>次のゲストを迎えられる状態に<br>ととのえます。</p>
+<div class="meter" aria-hidden="true"><span class="bar"><i></i></span><b>ととのえ中…</b></div>
+</div>
+<div class="board" aria-hidden="true">
+<span class="grid-line"></span>
+<figure class="pc"><img src="img/c-bed.jpg" alt=""></figure>
+<figure class="pc"><img src="img/c-towel2.jpg" alt=""></figure>
+<figure class="pc"><img src="img/c-bed2.jpg" alt=""></figure>
+<figure class="pc"><img src="img/c-stool.jpg" alt=""></figure>
+<figure class="pc"><img src="img/c-bath.jpg" alt=""></figure>
+<figure class="pc"><img src="img/c-towel.jpg" alt=""></figure>
+<svg class="mess" viewBox="0 0 60 50" style="width:9%;left:4%;top:70%"><path d="M8 30c-6-10 6-22 16-16 8-10 24-4 22 8 10 4 6 20-6 20-6 8-24 6-26-2-10 2-14-6-6-10z" fill="#fff" stroke="#c9c5bb" stroke-width="2"/><path d="M18 24c6 2 12 0 16-4M22 34c6-2 12 2 14 6" stroke="#c9c5bb" stroke-width="2" fill="none"/></svg>
+<svg class="mess" viewBox="0 0 80 40" style="width:12%;left:60%;top:-4%"><path d="M40 4v6M40 10C20 14 6 26 4 34h72C74 26 60 14 40 10z" fill="none" stroke="#8f8b80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg class="mess" viewBox="0 0 40 40" style="width:6%;left:92%;top:40%"><circle cx="20" cy="20" r="14" fill="#e9e3d3" stroke="#c9b98f" stroke-width="2"/><circle cx="20" cy="20" r="6" fill="none" stroke="#c9b98f" stroke-width="2"/></svg>
+<svg class="mess" viewBox="0 0 70 40" style="width:10%;left:36%;top:92%"><path d="M6 26c10-14 24-6 30-14 8 10 20 2 28 12-14 8-44 12-58 2z" fill="#e5e1d6" stroke="#c9c5bb" stroke-width="2"/></svg>
+</div>
+</div>
+<p class="scrollhint" aria-hidden="true">SCROLL</p>
+</section>
+
+<section class="check" id="cc-check"><div class="wrap">
+<p class="kick fx">Our work</p>
+<h2 class="fx">チェックアウトから<br>チェックインまで</h2>
+<p class="lead fx">1部屋ごとに、同じ順番で、<br>同じところを見ています。</p>
+<div class="cgrid">
+<figure class="room fx">
+<svg viewBox="0 0 400 300" role="img" aria-label="部屋のイラスト。読み進めると一か所ずつきれいになる">
+<g fill="none" stroke="#1f2320" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 230h400"/>
+<rect x="250" y="40" width="110" height="80" fill="#fff"/><path d="M305 40v80M250 80h110"/>
+<rect x="30" y="40" width="54" height="74" rx="27" fill="#fff"/>
+<path d="M120 230v-60h170v60M120 195h170"/><path d="M120 170v-30h18v30"/>
+<rect x="320" y="185" width="40" height="45"/><path d="M316 185h48"/>
+<path d="M30 150h60M36 150v40M84 150v40"/>
+</g>
+<g data-s="0"><g class="dirty" fill="none" stroke="#8f8b80" stroke-width="2"><path d="M140 186c20-10 40 8 60-2s40 6 60-4 20 4 26 2"/><path d="M150 176c10 6 30-6 44 2M220 178c12-4 24 6 40-2"/><path d="M146 170c14-16 34-10 40 0" fill="#eee9dd"/></g>
+<g class="clean"><path d="M140 170h40v-14c-14-4-26-4-40 0z" fill="#fff" stroke="#1f2320" stroke-width="2"/><path d="M190 194h96" stroke="#dccdb1" stroke-width="10"/></g></g>
+<g data-s="1"><g class="dirty" stroke="#b5b0a3" stroke-width="3" stroke-linecap="round"><path d="M42 62l8 10M58 56l-6 16M66 86l8 4M40 92l6-4"/></g>
+<g class="clean" stroke="#5f7d5b" stroke-width="2" stroke-linecap="round" fill="none"><path d="M44 58l14-10M48 70l20-14"/></g></g>
+<g data-s="2"><g class="dirty"><path d="M326 186l6-14 8 10 6-12 8 16" fill="#e5e1d6" stroke="#8f8b80" stroke-width="2"/><circle cx="300" cy="226" r="6" fill="#e5e1d6" stroke="#8f8b80" stroke-width="2"/></g>
+<g class="clean"><path d="M330 200h20" stroke="#5f7d5b" stroke-width="2"/></g></g>
+<g data-s="3"><g class="dirty"><path d="M44 150v10" stroke="#8f8b80" stroke-width="2"/></g>
+<g class="clean"><rect x="40" y="150" width="16" height="26" fill="#fff" stroke="#1f2320" stroke-width="2"/><rect x="62" y="150" width="16" height="26" fill="#dccdb1" stroke="#1f2320" stroke-width="2"/></g></g>
+<g data-s="4"><g class="dirty"><text x="262" y="142" font-size="14" fill="#8f8b80">?</text><circle cx="276" cy="138" r="3" fill="#8f8b80"/></g>
+<g class="clean"><rect x="256" y="126" width="12" height="18" fill="#fff" stroke="#1f2320" stroke-width="2"/><rect x="272" y="130" width="10" height="14" fill="#fff" stroke="#1f2320" stroke-width="2"/><circle cx="345" cy="150" r="14" fill="#5f7d5b"/><path d="M338 150l5 5 9-10" stroke="#fff" stroke-width="2.5" fill="none"/></g></g>
+</svg>
+<figcaption><span>きれいになったところ</span><b><span class="cnt">0</span> / 5</b></figcaption>
+</figure>
+<ol class="steps">
+<li><span class="box" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3 10l5 5 9-10"/></svg></span><div><h3>ベッドメイク</h3><p>シーツとカバーを取り替えて、<br>しわを伸ばします。<br>枕の向きも、毎回そろえます。</p></div></li>
+<li><span class="box" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3 10l5 5 9-10"/></svg></span><div><h3>鏡・水まわり</h3><p>鏡、洗面台、浴室。<br>水あとと髪の毛が、<br>いちばん目につく場所です。</p></div></li>
+<li><span class="box" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3 10l5 5 9-10"/></svg></span><div><h3>ごみの回収</h3><p>分別して回収し、<br>ベッドの下や家具のすきまも<br>確かめます。</p></div></li>
+<li><span class="box" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3 10l5 5 9-10"/></svg></span><div><h3>タオルの補充</h3><p>使ったタオルを回収して、<br>人数分のタオルを、<br>同じたたみ方で置きます。</p></div></li>
+<li><span class="box" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3 10l5 5 9-10"/></svg></span><div><h3>備品のチェック</h3><p>シャンプーやトイレットペーパーの<br>残りを確かめます。<br>足りないものは、報告でお知らせします。</p></div></li>
+</ol>
+</div>
+</div></section>
+
+<section class="svc" id="cc-svc"><div class="wrap">
+<p class="kick fx">Service</p>
+<h2 class="fx">お願いできること</h2>
+<ul class="svcs">
+<li class="fx"><figure><img src="img/c-bed.jpg" alt="ベッドメイクされたホテルの客室" loading="lazy"></figure><h3><span class="no">01</span>清掃・ベッドメイク</h3><p>チェックアウト後に、<br>次のゲストを迎える状態へ。</p></li>
+<li class="fx"><figure><img src="img/c-towel2.jpg" alt="たたまれた白いタオル" loading="lazy"></figure><h3><span class="no">02</span>リネン・タオル</h3><p>交換から洗濯、補充まで。<br>洗濯と保管も、こちらで。</p></li>
+<li class="fx"><figure><img src="img/c-stool.jpg" alt="木の椅子に重ねたタオル" loading="lazy"></figure><h3><span class="no">03</span>備品チェック・報告</h3><p>減り具合を見て、<br>写真つきでお知らせします。</p></li>
+</ul>
+</div></section>
+
+<section class="report" id="cc-report"><div class="wrap rgrid">
+<div>
+<p class="kick fx">Report</p>
+<h2 class="fx">終わったら<br>写真でお知らせします</h2>
+<p class="lead fx" style="color:var(--ink)">遠くに住むオーナーさまでも、<br>部屋のようすがわかるように。<br>清掃のたびに、写真と一緒に報告します。</p>
+<ul class="rpoints fx">
+<li><b>01</b><span>仕上がりの写真</span></li>
+<li><b>02</b><span>終わった時間</span></li>
+<li><b>03</b><span>気づいたこと（備品の残り・こわれ物など）</span></li>
+</ul>
+</div>
+<div class="phone fx" role="img" aria-label="清掃完了の報告メッセージの見本">
+<span class="tag">見本</span>
+<div class="top"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i><span>ととのえ舎</span></div>
+<div class="msg">「海辺の一軒家」の清掃が終わりました。
+<div class="pics"><img src="img/c-bed2.jpg" alt=""><img src="img/c-bath.jpg" alt=""></div>
+<ul><li>ベッドメイク</li><li>水まわり</li><li>タオル補充（4人分）</li></ul>
+<p class="warn">シャンプーが残り少なめです。<br>次回の清掃で補充します。</p>
+<time>14:32</time></div>
+</div>
+</div></section>
+
+<section class="flow" id="cc-flow"><div class="wrap">
+<p class="kick fx">Flow</p>
+<h2 class="fx">ご依頼の流れ</h2>
+<ol class="fl">
+<li class="fx"><h3>お問い合わせ</h3><p>物件の場所と、<br>部屋数をお知らせください。</p></li>
+<li class="fx"><h3>下見・お見積り</h3><p>お部屋を見せていただき、<br>料金をお伝えします。</p></li>
+<li class="fx"><h3>清掃の手順を決める</h3><p>タオルの置き方や備品など、<br>物件ごとの決まりを共有します。</p></li>
+<li class="fx"><h3>清掃スタート</h3><p>予約に合わせて清掃し、<br>毎回報告します。</p></li>
+</ol>
+</div></section>
+
+<section class="cta" id="cc-cta"><div class="wrap">
+<div class="sq fx" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+<p class="kick fx">Contact</p>
+<h2 class="fx">物件のこと<br>まずはお聞かせください</h2>
+<p class="lead fx">下見とお見積りは無料です。<br>料金のめやすは、1回 6,000円〜（1LDK・2名まで）。</p>
+<a class="btn fx" href="#">お問い合わせ →</a>
+<p class="info fx">対応エリア 福岡市・糸島市　受付 9:00〜18:00（土日も対応）<br>※架空のサービスのため、料金とエリアはサンプル用の仮のものです。</p>
+</div></section>
+<footer>※架空のサービスのサンプルです　写真：Unsplash（イメージ）　Design by Forma Studio</footer>
+
+<script>
+{
+const cc=document.getElementById('cc'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+cc.querySelectorAll('.fx').forEach(el=>io.observe(el));
+// ヒーロー：散らかった写真が、整った3×2の並びへ
+const tidy=cc.querySelector('.tidy'),board=cc.querySelector('.board'),pcs=[...cc.querySelectorAll('.pc')],mess=[...cc.querySelectorAll('.mess')],lab=cc.querySelector('.meter b');
+const S=[[-.06,.04,-14],[.30,-.08,11],[.62,.10,-8],[.02,.58,9],[.48,.50,-16],[.74,.62,7]];
+const MS=[[-30,40,-40],[20,-50,30],[60,0,60],[0,60,-30]];
+function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+let tk=false;
+function upd(){tk=false;const r=tidy.getBoundingClientRect(),H=tidy.offsetHeight-innerHeight;
+ const p=calm?1:Math.min(1,Math.max(0,-r.top/(H*.8))),e=ease(p),W=board.clientWidth,Hh=board.clientHeight;
+ const gw=(W-24)/3,gh=(Hh-12)/2;
+ pcs.forEach((el,i)=>{const col=i%3,row=Math.floor(i/3),tx=col*(gw+12),ty=row*(gh+12);
+  const [sx,sy,sr]=S[i],x0=sx*W,y0=sy*Hh,w0=gw*(i%2?.82:1.08),h0=gh*(i%2?.82:1.08);
+  el.style.width=(w0+(gw-w0)*e)+'px';el.style.height=(h0+(gh-h0)*e)+'px';
+  el.style.transform=`translate(${x0+(tx-x0)*e}px,${y0+(ty-y0)*e}px) rotate(${sr*(1-e)}deg)`;el.style.zIndex=e>.5?1:i});
+ mess.forEach((el,i)=>{const [dx,dy,dr]=MS[i];el.style.opacity=Math.max(0,1-p*2.2);el.style.transform=`translate(${dx*p}px,${dy*p}px) rotate(${dr*p}deg) scale(${1-p*.6})`});
+ tidy.style.setProperty('--p',p.toFixed(3));cc.querySelector('.meter').style.setProperty('--p',p.toFixed(3));board.style.setProperty('--done',p>.97?1:0);
+ lab.textContent=p>.97?'ととのいました':'ととのえ中…'}
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();
+// チェックリスト：読んだ項目の場所が、イラストの中できれいになる
+const lis=[...cc.querySelectorAll('.steps li')],gs=[...cc.querySelectorAll('.room [data-s]')],cnt=cc.querySelector('.cnt');
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=lis.indexOf(e.target);lis.forEach((l,j)=>l.classList.toggle('on',j<=i));gs.forEach((g,j)=>g.classList.toggle('ok',j<=i));cnt.textContent=i+1}}),{rootMargin:'-45% 0px -45% 0px'});
+lis.forEach(l=>io2.observe(l));
+// 問い合わせ：9つの四角が、ひとつずつそろう
+const sq=[...cc.querySelectorAll('.sq b')];
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){sq.forEach((b,i)=>setTimeout(()=>b.classList.add('on'),calm?0:i*110));o.disconnect()}}).observe(cc.querySelector('.sq'));
+}
+</script>
+</section>
+
+
+<div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
+<div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
+<button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
+<p class="k">LP｜民泊清掃｜ととのっていく</p>
+<h2>スクロールすると、<br>散らかった部屋がととのっていく民泊清掃LP</h2>
+<ol><li><b>物語</b><span>→ 最初は写真やタオル・ハンガーが散らかっている。読み進めるほど写真がまっすぐ3×2に並び、散らかりが消えて「ととのいました」になる</span><span>なぜ：清掃のビフォーアフターそのものを、スクロールで体験してもらうため</span></li><li><b>仕事が見える</b><span>→ チェックリストを読むと、横の部屋のイラストが1か所ずつきれいになり、チェックがつく</span><span>なぜ：目立たない仕事の中身を、「どこを・どの順で」見ているかで伝えるため</span></li><li><b>遠くのオーナー向け</b><span>→ スマホに届く清掃報告の見本（写真・時間・気づいたこと）</span><span>なぜ：民泊オーナーがいちばん不安な「本当にやってくれたか」に答えるため</span></li><li><b>ととのう色</b><span>→ 生成り・砂色・墨に、チェックの緑だけを差し色に</span><span>なぜ：緑＝終わった・大丈夫のしるしとして、意味のある所だけに使うため</span></li><li><b>盛らない</b><span>→ お客さまの声や実績の数字は入れず、料金や対応エリアは空欄</span><span>なぜ：架空のサンプルなので、作り話の実績を書かないため</span></li></ol>
+<div class="sw"><i style="background:#f1f0ec" title="#f1f0ec"></i><i style="background:#dccdb1" title="#dccdb1"></i><i style="background:#5f7d5b" title="#5f7d5b"></i></div>
+<a class="pf-line" href="https://lin.ee/Vj0iTpP" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
+<small>フォント：Zen Kaku Gothic New / Lora<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+</div>
+<script>
+{const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
+const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
+o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+</script>
+</body></html>

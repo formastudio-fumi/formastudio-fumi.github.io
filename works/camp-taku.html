@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>キャンプ場｜火を育てる（架空・提案用サンプル）｜Forma Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&family=Klee+One:wght@600&family=Shippori+Mincho:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Josefin+Sans:wght@300;600;700&family=Dela+Gothic+One&family=Archivo:ital,wght@0,400;0,500;0,600;1,600&family=Zilla+Slab:wght@400;500&family=Shippori+Mincho+B1:wght@800&family=Yusei+Magic&family=Yuji+Syuku&family=EB+Garamond:wght@400;500&family=BIZ+UDPGothic:wght@400;700&family=Lora:ital,wght@1,500&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#111;font:16px/1.8 'Zen Kaku Gothic New',sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.note{margin:0;padding:6px 12px;font-size:12px;text-align:center}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.row{display:flex;flex-wrap:wrap;gap:32px}
+.row>*{flex:1 1 280px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#pf-ui{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:8px;font:500 14px/1 'Zen Kaku Gothic New',sans-serif}
+#pf-ui a,#pf-ui button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:#141310;color:#f1eee8;text-decoration:none;font:inherit;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#pf-ui button{background:#ff5a2c;color:#141310;border-color:#ff5a2c;font-weight:700}
+#pf-ui a:focus-visible,#pf-ui button:focus-visible,#pf-panel button:focus-visible{outline:2px solid #ff5a2c;outline-offset:3px}
+#pf-panel{position:fixed;right:16px;bottom:72px;z-index:9999;width:min(420px,calc(100vw - 32px));max-height:calc(100vh - 100px);overflow:auto;background:#f1eee8;color:#141310;border-radius:16px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.35);font:15px/1.8 'Zen Kaku Gothic New',sans-serif}
+#pf-panel[hidden]{display:none}
+#pf-panel h2{margin:0;font-size:20px;line-height:1.5;word-break:auto-phrase}
+#pf-panel .k{margin:0 0 4px;font:500 12px/1.4 'Archivo',sans-serif;letter-spacing:.08em;color:#5d5a53}
+#pf-panel ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:n}
+#pf-panel li{padding:14px 0;border-top:1px solid #d7d2c8}
+#pf-panel li b{display:block}
+#pf-panel li span{display:block;font-size:14px;color:#5d5a53}
+#pf-panel .sw{display:flex;gap:6px;margin-top:14px}
+#pf-panel .sw i{width:28px;height:28px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+#pf-panel .x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:transparent;font-size:20px;cursor:pointer;color:#141310}
+#pf-panel small{display:block;margin-top:16px;font-size:12px;color:#5d5a53;line-height:1.7}
+#pf-panel .pf-line{display:flex;justify-content:center;align-items:center;min-height:46px;margin-top:16px;border-radius:999px;background:#06c755;color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+#pf-panel .pf-line:hover{background:#05a648}
+#pf-panel .pf-line:focus-visible{outline:3px solid #1a1a1a;outline-offset:3px}
+
+
+
+</style></head><body>
+<section class="lp v2" id="tk">
+<style>
+#tk{--paper:#f2f0ec;--ink:#251c18;--sub:#5f5650;--fire:#d4642b;--ember:#f2a03d;--line:#d8d2c8;
+ background:var(--paper);color:var(--ink);font-family:'Zen Kaku Gothic New',sans-serif;font-weight:500;font-size:16px;line-height:2;letter-spacing:.06em;word-break:auto-phrase;line-break:strict;overflow:clip}
+#tk::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.45;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .2 0 0 0 .1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+#tk{position:relative}
+#tk a{color:inherit}
+#tk :is(a,button):focus-visible{outline:2px solid var(--fire);outline-offset:3px}
+#tk .note{position:relative;margin:0;padding:6px 12px;background:var(--ink);color:#d9d0c4;font-size:12px;text-align:center;line-height:1.6}
+#tk .hand{font-family:'Yusei Magic',sans-serif;font-weight:400}
+#tk header{position:sticky;top:0;z-index:30;background:rgba(242,240,236,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+#tk .hd{max-width:1200px;margin:0 auto;padding:10px 26px;display:flex;align-items:center;gap:18px}
+#tk .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+#tk .logo b{font-family:'Yuji Syuku',serif;font-weight:400;font-size:34px;line-height:1}
+#tk .logo small{font-size:11px;color:var(--sub);line-height:1.5}
+#tk nav{margin-left:auto;display:flex;gap:20px;font-size:14px}
+#tk nav a{text-decoration:none}
+#tk .rsv{padding:9px 18px;border-radius:6px;background:var(--fire);color:#fff;text-decoration:none;font-size:14px;transform:rotate(-1.5deg)}
+#tk .wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+#tk h2{margin:0;font-family:'Yusei Magic',sans-serif;font-weight:400;font-size:clamp(28px,3.2vw,42px);line-height:1.5;letter-spacing:.06em}
+#tk .fx{opacity:0;transform:translateY(16px) rotate(-.6deg);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1.2)}
+#tk .fx.in{opacity:1;transform:none}
+
+/* 画面のすみの焚き火：読み進めるほど、火が育っていく */
+#tk .camp{position:fixed;left:24px;bottom:20px;z-index:25;width:130px;text-align:center;pointer-events:none}
+#tk .camp svg{display:block;width:130px;height:150px;overflow:visible}
+#tk .camp .s{opacity:0;transition:opacity .8s}
+#tk .camp[data-s="1"] .s1,#tk .camp[data-s="2"] .s2,#tk .camp[data-s="3"] .s3,#tk .camp[data-s="4"] .s4,#tk .camp[data-s="5"] .s5{opacity:1}
+#tk .camp .s g{transform-origin:65px 120px;animation:tkflick 1.4s ease-in-out infinite alternate}
+@keyframes tkflick{to{transform:scaleY(1.07) scaleX(.96)}}
+#tk .camp b{display:inline-block;white-space:nowrap;margin-top:2px;padding:1px 10px;background:var(--ink);color:#fff;font-size:12px;font-weight:500;border-radius:4px;font-family:'Yusei Magic',sans-serif}
+#tk .spark{position:absolute;left:62px;bottom:70px;width:4px;height:4px;border-radius:50%;background:var(--ember);opacity:0}
+#tk .camp[data-s="3"] .spark,#tk .camp[data-s="4"] .spark{animation:tkspark 2.4s ease-out infinite}
+#tk .spark:nth-of-type(2){animation-delay:-.8s!important;left:72px}
+#tk .spark:nth-of-type(3){animation-delay:-1.6s!important;left:54px}
+@keyframes tkspark{0%{opacity:1;transform:translate(0,0)}100%{opacity:0;transform:translate(14px,-90px)}}
+
+/* ヒーロー：上のふちが破れた写真 */
+#tk .hero{padding:30px 0 60px}
+#tk .hero .pic{position:relative;max-width:1200px;margin:0 auto;padding:0 26px}
+#tk .hero .pic img{width:100%;height:min(76vh,700px);object-fit:cover;display:block;clip-path:polygon(0 4%,8% 1%,15% 3%,24% 0,33% 2%,41% 0,52% 3%,60% 1%,70% 3%,79% 0,88% 2%,100% 0,100% 100%,0 100%)}
+#tk .hero .t{position:absolute;left:60px;bottom:40px;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.6)}
+#tk .hero .t b{display:block;font-family:'Yuji Syuku',serif;font-weight:400;font-size:clamp(90px,12vw,170px);line-height:1}
+#tk .hero h1{margin:10px 0 0;font-family:'Yusei Magic',sans-serif;font-weight:400;font-size:clamp(24px,2.8vw,36px);letter-spacing:.08em;line-height:1.6}
+#tk .hero .sub{max-width:760px;margin:46px auto 0;padding:0 28px;text-align:center;color:var(--sub)}
+
+/* 火を育てる5つの章 */
+#tk .steps{padding:60px 0 40px}
+#tk .stp{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding:70px 0}
+#tk .stp:nth-child(even) figure{order:2}
+#tk .stp figure{margin:0;position:relative}
+#tk .stp figure img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transform:rotate(var(--r,-1deg));box-shadow:0 14px 26px -18px rgba(0,0,0,.5)}
+#tk .stp figure::after{content:"";position:absolute;width:90px;height:26px;top:-10px;left:40%;background:rgba(212,100,43,.35);transform:rotate(-5deg)}
+#tk .stp .no{display:inline-flex;align-items:center;gap:10px;font-family:'Yusei Magic',sans-serif;color:var(--fire);font-size:18px}
+#tk .stp .no i{display:grid;place-items:center;width:40px;height:40px;border:2px solid var(--fire);border-radius:47% 53% 45% 55% / 55% 45% 55% 45%;font-style:normal}
+#tk .stp h3{margin:10px 0 0;font-family:'Yusei Magic',sans-serif;font-weight:400;font-size:28px;line-height:1.5}
+#tk .stp p{margin:14px 0 0;color:var(--sub);font-size:15px;line-height:2}
+#tk .memo{display:inline-block;margin-top:16px;padding:10px 16px;background:#fff;border:1.5px dashed var(--ink);border-radius:6px;font-size:14px;transform:rotate(-1deg)}
+#tk .memo b{color:var(--fire);font-weight:500}
+#tk .rules{margin:16px 0 0;padding:0;list-style:none}
+#tk .rules li{padding:8px 0 8px 30px;position:relative;font-size:15px;border-bottom:1px dashed var(--line)}
+#tk .rules li::before{content:"✓";position:absolute;left:4px;color:var(--fire);font-family:'Yusei Magic',sans-serif}
+
+/* 料金 */
+#tk .price{padding:110px 0;background:#e9e4dc}
+#tk .seasons{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:40px 0 0;border:2px solid var(--ink);border-radius:10px;overflow:hidden;background:#fff}
+#tk .seasons > div{padding:26px 28px}
+#tk .seasons > div + div{border-left:2px solid var(--ink)}
+#tk .seasons h3{margin:0;font-family:'Yusei Magic',sans-serif;font-weight:400;font-size:22px}
+#tk .seasons h3 small{margin-left:10px;font-family:'Zen Kaku Gothic New',sans-serif;font-size:13px;color:var(--fire)}
+#tk .seasons table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+#tk .seasons td{padding:10px 4px;border-bottom:1px dashed var(--line);white-space:nowrap}
+#tk .seasons td:last-child{text-align:right}
+#tk .ci{margin:18px 0 0;text-align:center;font-size:14px;color:var(--sub)}
+
+/* 最後 */
+#tk .end{padding:120px 0 160px;text-align:center}
+#tk .end .lead{margin:20px auto 0;color:var(--sub)}
+#tk .end .go{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:18px 40px;border-radius:8px;background:var(--ink);color:#fff;text-decoration:none;font-size:16px;transform:rotate(-1deg);box-shadow:5px 5px 0 var(--fire)}
+#tk .end .go:hover{transform:rotate(0) translate(2px,2px);box-shadow:3px 3px 0 var(--fire)}
+#tk .end .info{margin:22px 0 0;font-size:13px;color:var(--sub)}
+#tk footer{position:relative;padding:24px 20px 120px;text-align:center;font-size:12px;color:var(--sub)}
+@media (max-width:900px){
+ #tk{font-size:15px}
+ #tk nav{display:none}
+ #tk .rsv{margin-left:auto}
+ #tk .hd{padding:8px 16px}
+ #tk .hero .pic{padding:0 12px}
+ #tk .hero .pic img{height:62vh}
+ #tk .hero .t{left:30px;bottom:24px}
+ #tk .hero h1{font-size:22px}
+ #tk .stp{grid-template-columns:1fr;gap:30px;padding:46px 0}
+ #tk .stp:nth-child(even) figure{order:0}
+ #tk .stp h3{font-size:24px}
+ #tk .seasons{grid-template-columns:1fr}
+ #tk .seasons > div + div{border-left:0;border-top:2px solid var(--ink)}
+ #tk .seasons > div{padding:20px 16px}
+ #tk .camp{left:auto;right:8px;bottom:8px;width:76px}
+ #tk .camp svg{width:76px;height:88px}
+ #tk .spark{display:none}
+ #tk .price,#tk .end{padding:84px 0}
+}
+@media (prefers-reduced-motion:reduce){#tk .fx{opacity:1;transform:none}#tk .camp .s g,#tk .spark{animation:none!important}}
+</style>
+<p class="note">提案用サンプル｜架空のキャンプ場です。実在の施設とは関係ありません。</p>
+<header><div class="hd">
+<a class="logo" href="#"><b>焚</b><small>山あいの、<br>ちいさなキャンプ場</small></a>
+<nav aria-label="メニュー"><a href="#tk-steps">すごしかた</a><a href="#tk-price">料金</a><a href="#tk-end">ご利用案内</a></nav>
+<a class="rsv" href="#tk-end">空きを見る</a>
+</div></header>
+
+<div class="camp" data-s="0" aria-hidden="true">
+<svg viewBox="0 0 130 150">
+<ellipse cx="65" cy="134" rx="54" ry="9" fill="rgba(37,28,24,.15)"/>
+<g stroke="#251c18" stroke-width="2.5" stroke-linecap="round"><path d="M22 132l86-22" stroke="#7a4a2a" stroke-width="10"/><path d="M108 132L22 110" stroke="#8a5631" stroke-width="10"/><path d="M40 128l52-34" stroke="#6b3f22" stroke-width="8"/></g>
+<g class="s s1"><g><path d="M65 116c-6-6-4-14 0-20 4 6 6 14 0 20z" fill="#f2a03d"/></g></g>
+<g class="s s2"><g><path d="M65 118c-16-8-12-30 0-44 12 14 16 36 0 44z" fill="#e8742f"/><path d="M65 118c-8-6-6-16 0-24 6 8 8 18 0 24z" fill="#f7c45a"/></g></g>
+<g class="s s3"><g><path d="M65 120c-28-8-24-46 0-78 6 16 26 22 24 46-2 22-12 30-24 32z" fill="#d4642b"/><path d="M65 120c-14-6-14-28 0-48 12 18 14 40 0 48z" fill="#f2a03d"/><path d="M65 120c-6-4-6-14 0-22 6 8 6 18 0 22z" fill="#fde2a0"/></g></g>
+<g class="s s4"><g><path d="M65 122c-36-6-36-56 -4-96 4 22 34 30 32 60-2 26-14 34-28 36z" fill="#c9502a"/><path d="M65 122c-22-6-20-40 0-66 14 20 20 52 0 66z" fill="#f2a03d"/><path d="M65 122c-10-4-10-20 0-34 10 14 10 30 0 34z" fill="#fde2a0"/></g></g>
+<g class="s s5"><g><ellipse cx="65" cy="118" rx="28" ry="7" fill="#e8742f" opacity=".85"/><ellipse cx="65" cy="117" rx="14" ry="3.5" fill="#fde2a0"/><path d="M58 108c4-6 0-10 6-16M72 110c-2-6 4-8 2-14" stroke="#b8aea2" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/></g></g>
+</svg>
+<span class="spark"></span><span class="spark"></span><span class="spark"></span>
+<b class="lb">薪を組んだ</b>
+</div>
+
+<section class="hero">
+<div class="pic">
+<img src="img/t-fire.jpg" alt="燃えあがる焚き火の炎">
+<div class="t"><b>焚</b><h1>火のそばで　なにもしない</h1></div>
+</div>
+<p class="sub fx">山あいの、川ぞいの小さな森に、<br>焚き火ができる区画が［区画数］だけ。<br>ここでのすごし方は、<br>火をおこすところから始まります。</p>
+</section>
+
+<section class="steps" id="tk-steps"><div class="wrap">
+<h2 class="fx" style="text-align:center">火を育てるように</h2>
+<div class="stp" data-s="0"><figure class="fx" style="--r:-1.4deg"><img src="img/s-sun.jpg" alt="朝の光が差しこむ森のテントサイト" loading="lazy"></figure>
+<div class="fx"><span class="no"><i>一</i>薪を組む</span><h3>着いたら<br>まず薪を組む</h3><p>区画ごとに、焚き火台と<br>薪置き場があります。<br>テントを張ったら、<br>夜のぶんの薪をそろえましょう。</p><p class="memo">薪は<b>［受付で販売／持ちこみ可］</b></p></div></div>
+<div class="stp" data-s="1"><figure class="fx" style="--r:1.2deg"><img src="img/s-hero.jpg" alt="夕暮れの草原と遠くのテント" loading="lazy"></figure>
+<div class="fx"><span class="no"><i>二</i>火をつける</span><h3>夕方<br>小さな火をつける</h3><p>空が赤くなりはじめたら、<br>火をつける時間です。<br>はじめての方には、<br>受付で火のつけ方をお伝えします。</p></div></div>
+<div class="stp" data-s="2"><figure class="fx" style="--r:-.8deg"><img src="img/food.jpg" alt="焚き火で焼く野菜とフライパン" loading="lazy"></figure>
+<div class="fx"><span class="no"><i>三</i>育てる</span><h3>火が育ったら<br>ごはんにする</h3><p>火が落ちついたら、<br>フライパンをのせて。<br>近くの農家さんの野菜を<br>［受付で販売／予約制］。</p></div></div>
+<div class="stp" data-s="3"><figure class="fx" style="--r:1.4deg"><img src="img/s-inside.jpg" alt="テントの中から見る草原" loading="lazy"></figure>
+<div class="fx"><span class="no"><i>四</i>囲む</span><h3>火を囲めば<br>夜は長くなる</h3><p>何を話してもいいし、<br>何も話さなくてもいい。<br>火の音を聞きながら、<br>夜がふけていきます。</p></div></div>
+<div class="stp" data-s="4"><figure class="fx" style="--r:-1.2deg"><img src="img/coffee.jpg" alt="落ち葉の上のマグカップのコーヒー" loading="lazy"></figure>
+<div class="fx"><span class="no"><i>五</i>おき火に</span><h3>最後は<br>おき火で湯をわかす</h3><p>朝、残ったおき火で、<br>コーヒーの湯をわかして。<br>帰る前に、火の始末をお願いします。</p>
+<ul class="rules"><li>灰は、灰捨て場へ。</li><li>直火は［可否を入れる］。</li><li>消灯は［時刻］。</li></ul></div></div>
+</div></section>
+
+<section class="price" id="tk-price"><div class="wrap">
+<h2 class="fx">料金・時間</h2>
+<div class="seasons fx">
+<div><h3>4月〜10月<small>のびのびの季節</small></h3><table><tr><td>川ぞいサイト</td><td>［料金］</td></tr><tr><td>森のサイト</td><td>［料金］</td></tr><tr><td>小屋（薪ストーブつき）</td><td>［料金］</td></tr></table></div>
+<div><h3>11月〜3月<small>火がいちばんの季節</small></h3><table><tr><td>川ぞいサイト</td><td>［料金］</td></tr><tr><td>森のサイト</td><td>［料金］</td></tr><tr><td>小屋（薪ストーブつき）</td><td>［料金］</td></tr></table></div>
+</div>
+<p class="ci fx">チェックイン ［時刻］／チェックアウト ［時刻］　※料金は税込・1区画あたり</p>
+</div></section>
+
+<section class="end" id="tk-end"><div class="wrap">
+<h2 class="fx">次の休みは<br>火のそばで</h2>
+<p class="lead fx">ご予約は、予約サイトから受けつけています。</p>
+<a class="go fx" href="#">空きを確かめて予約する →</a>
+<p class="info fx">[所在地]　[電話番号]　[アクセス]</p>
+</div></section>
+<footer>※架空のキャンプ場のサンプルです　写真：Unsplash（イメージ）　Design by Forma Studio</footer>
+
+<script>
+{
+const tk=document.getElementById('tk'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+tk.querySelectorAll('.fx').forEach(el=>io.observe(el));
+// 章を読むたびに、すみの焚き火が一段ずつ育つ。最後はおき火に
+const camp=tk.querySelector('.camp'),lb=camp.querySelector('.lb'),S=[0,1,3,4,5],L={0:'薪を組んだ',1:'火がついた',3:'火が育った',4:'火を囲む',5:'おき火に'};
+const stps=[...tk.querySelectorAll('.stp')];
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const v=S[+e.target.dataset.s];camp.dataset.s=v;lb.textContent=L[v]}}),{rootMargin:'-45% 0px -45% 0px'});
+stps.forEach(s=>io2.observe(s));
+// いちばん上に戻ったら、まだ薪だけ
+addEventListener('scroll',()=>{if(scrollY<innerHeight*.4){camp.dataset.s=0;lb.textContent=L[0]}},{passive:true});
+}
+</script>
+</section>
+
+
+<div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
+<div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
+<button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
+<p class="k">ホームページ｜キャンプ場｜火を育てる</p>
+<h2>読むほど、<br>画面のすみの焚き火が育っていくキャンプ場サイト</h2>
+<ol><li><b>物語</b><span>→ すごし方を「薪を組む→火をつける→育てる→囲む→おき火に」の5章に。読むたびに、画面のすみの焚き火が一段ずつ育ち、最後はおき火になる</span><span>なぜ：店名の「焚」のとおり、ここでの一日は火と一緒に進むことを、ページの進み方そのもので伝えるため</span></li><li><b>手書きのゆるさ</b><span>→ 手書きの見出し、少し傾けた写真とマスキングテープ、点線のメモ書き</span><span>なぜ：整いすぎない、人の手が感じられる小さなキャンプ場らしさを出すため</span></li><li><b>火のマナー</b><span>→ 最後の章で、灰の捨て方・直火・消灯の時刻をチェックリストに</span><span>なぜ：楽しい流れの中で、自然に守ってほしいことを伝えるため</span></li><li><b>季節で分けた料金</b><span>→ 4〜10月と11〜3月を左右に並べ、それぞれに季節のひとことを</span><span>なぜ：いつ行くか迷っている人が、季節で比べやすいように</span></li><li><b>盛らない</b><span>→ 料金・時刻・区画数は空欄。お客さまの声は入れない</span><span>なぜ：架空のキャンプ場なので、作り話の情報を書かないため</span></li></ol>
+<div class="sw"><i style="background:#f2f0ec" title="#f2f0ec"></i><i style="background:#251c18" title="#251c18"></i><i style="background:#d4642b" title="#d4642b"></i></div>
+<a class="pf-line" href="https://lin.ee/Vj0iTpP" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
+<small>フォント：Yusei Magic / Yuji Syuku / Zen Kaku Gothic New<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+</div>
+<script>
+{const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
+const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
+o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+</script>
+</body></html>
