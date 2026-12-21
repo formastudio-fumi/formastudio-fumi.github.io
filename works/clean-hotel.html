@@ -96,8 +96,9 @@ img{display:block;max-width:100%}
 #ch .rules li{position:relative;display:grid;grid-template-columns:90px 1fr 1.3fr;gap:30px;align-items:baseline;padding:34px 0;counter-increment:r}
 #ch .rules li::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--gold);transform-origin:left;transform:scaleX(0);transition:transform 1.4s cubic-bezier(.6,0,.2,1)}
 #ch .rules li.in::before{transform:scaleX(1)}
-#ch .rules li:last-child::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform-origin:left;transform:scaleX(0);transition:transform 1.4s cubic-bezier(.6,0,.2,1) .5s}
-#ch .rules li.in:last-child::after{transform:scaleX(1)}
+#ch .rule-end{position:relative;height:1px}
+#ch .rule-end::before{content:"";position:absolute;inset:0;background:var(--gold);transform-origin:left;transform:scaleX(0);transition:transform 1.4s cubic-bezier(.6,0,.2,1)}
+#ch .rule-end.in::before{transform:scaleX(1)}
 #ch .rules .n{font-family:'Cormorant Garamond',serif;font-size:40px;color:var(--gold);line-height:1}
 #ch .rules h3{margin:0;font-size:20px;font-weight:500;letter-spacing:.16em}
 #ch .rules p{margin:0;font-size:15px;color:#c2bba6;line-height:2}
@@ -178,7 +179,7 @@ img{display:block;max-width:100%}
  #ch .key .chip{right:24px;top:28px}
  #ch .key .row{left:24px;right:24px;flex-direction:column;align-items:flex-start}
 }
-@media (prefers-reduced-motion:reduce){#ch .fx{opacity:1;transform:none}#ch .rules li::before,#ch .rules li:last-child::after{transform:none}}
+@media (prefers-reduced-motion:reduce){#ch .fx{opacity:1;transform:none}#ch .rules li::before,#ch .rule-end::before{transform:none}}
 
 /* 2026-12-21 読みやすさ：暗い背景の本文を1段大きく、少し明るく */
 #ch .rules p,#ch .lead,#ch .pts p,#ch .plan li,#ch .hcopy p{font-size:16.5px}
@@ -223,6 +224,7 @@ img{display:block;max-width:100%}
 <li class="fx"><span class="n">IV</span><h3>アメニティ</h3><p>残りを確かめて、<br>ラベルの向きまでそろえて置きます。</p></li>
 <li class="fx"><span class="n">V</span><h3>完了報告</h3><p>仕上がりを、<br>写真でお送りします。</p></li>
 </ol>
+<div class="rule-end fx" aria-hidden="true"></div>
 </div></section>
 
 <section class="eye" id="ch-eye">
