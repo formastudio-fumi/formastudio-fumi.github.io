@@ -168,6 +168,16 @@ header nav a{text-decoration:none}
 .pc .dots{display:flex;gap:8px}.pc .dots i{width:24px;height:24px;border-radius:50%;background:var(--hot)}.pc .dots i.off{background:#e3ded5}
 .pc .inc{margin:20px 0 0;font-size:15px;line-height:1.95;color:#3d3a35}
 @media (max-width:760px){.pks{grid-template-columns:1fr}.pl{grid-template-columns:1fr}}
+.flow{margin-top:clamp(48px,6vw,80px)}
+.flow h3{margin:0 0 20px;font-size:clamp(20px,2vw,24px);font-weight:700}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:f}
+.flow li{background:#fff;border:1px solid var(--line);border-radius:6px;padding:20px 20px 22px;counter-increment:f}
+.flow li:before{content:counter(f,decimal-leading-zero);display:block;font-family:'Archivo';font-weight:600;font-size:28px;line-height:1;color:var(--hot);margin-bottom:10px}
+.flow b{display:block;font-size:17px}
+.flow p{margin:8px 0 0;font-size:14.5px;line-height:1.85;color:#3d3a35}
+.flow em{font-style:normal;font-weight:700;color:var(--ink)}
+@media (max-width:860px){.flow ol{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.flow ol{grid-template-columns:1fr}}
 .cta{background:var(--ink);color:var(--paper);padding:clamp(72px,9vw,120px) 0}
 .cta h2{margin:0;font-family:'Archivo';font-weight:500;font-size:clamp(52px,9vw,140px);line-height:.9;letter-spacing:-.045em}
 .cta h2 i{color:var(--hot)}
