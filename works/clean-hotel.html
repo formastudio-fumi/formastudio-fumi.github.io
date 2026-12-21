@@ -186,6 +186,14 @@ img{display:block;max-width:100%}
 #ch .key .info,#ch .addnote{font-size:13.5px;color:#cfc7b0}
 #ch .pnote{font-size:14px}
 @media (max-width:900px){#ch .rules p,#ch .lead,#ch .pts p,#ch .plan li,#ch .hcopy p{font-size:16px}}
+
+/* 2026-12-21 スマホ：鍵カードの文字がカードの外へ出る不具合を直す（行を流れの中に置く） */
+#ch .key .info{flex:1 1 auto;width:auto}
+@media (max-width:900px){
+ #ch .key{padding:28px 24px 30px}
+ #ch .key .row{position:static;margin-top:28px;gap:18px}
+ #ch .key .info{width:100%}
+}
 </style>
 <p class="note"><span style="display:inline-block">提案用サンプル｜架空のサービスです。</span><span style="display:inline-block">金額・時間・住所なども例です。</span></p>
 <header><div class="hd"><a class="logo" href="#">ととのえ舎</a>
