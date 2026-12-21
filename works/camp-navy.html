@@ -142,11 +142,19 @@ img{display:block;max-width:100%}
  #an .sites li{padding:24px 12px}
 }
 @media (prefers-reduced-motion:reduce){#an .fx{opacity:1;transform:none}#an .ff i{animation:none}#an .trail i{transform:none}}
+
+/* 2026-12-21 読みやすさ：暗い背景の本文を1段大きく、少し明るく */
+#an p:not(.note),#an li,#an dd{font-size:16.5px}
+#an .txt p,#an .lead,#an .faq a{color:#d3cdbd}
+#an small,#an .pnote{font-size:14px}
+#an .pnote{color:#57523f}
+#an .info{font-size:14px;color:#b4ae9e}
+@media (max-width:900px){#an p:not(.note),#an li,#an dd{font-size:16px}}
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="anlan" viewBox="0 0 34 52"><circle cx="17" cy="30" r="17" fill="rgba(255,200,110,.28)" style="opacity:var(--lg,0);transition:opacity 1s"/><path d="M12 4h10M17 0v4" stroke="#c9a86a" stroke-width="1.6" fill="none"/><path d="M9 10h16l-2 5H11z" fill="#c9a86a"/><rect x="11" y="15" width="12" height="24" rx="3" style="fill:var(--lf,#5b4c35);transition:fill .8s"/><path d="M11 15h12v24H11z" fill="none" stroke="#c9a86a" stroke-width="1.4"/><path d="M9 39h16l-2 4H11z" fill="#c9a86a"/></symbol>
 </defs></svg>
-<p class="note">提案用サンプル｜架空のキャンプ場です。実在の施設とは関係ありません。</p>
+<p class="note"><span style="display:inline-block">提案用サンプル｜架空のキャンプ場です。</span><span style="display:inline-block">金額・時間・住所なども例です。</span></p>
 <header><div class="hd"><a class="logo" href="#">灯の森<small>AKARI NO MORI CAMP</small></a><a class="cta" href="#an-end">空きを確かめる</a></div></header>
 
 <section class="hero">
@@ -222,6 +230,7 @@ addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{pas
 </section>
 
 
+<div id="pf-space" aria-hidden="true" style="height:84px"></div>
 <div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
 <div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
 <button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
@@ -230,12 +239,16 @@ addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{pas
 <ol><li><b>物語</b><span>→ ページのまん中に点線の道。読み進めると道が金色になり、章ごとにランタンがひとつずつともる。最後は道の先のテントに灯りが入る</span><span>なぜ：「灯りをたどって、森の奥のテントまで」という一晩の流れを、スクロールで歩いてもらうため</span></li><li><b>写真も目をさます</b><span>→ 章の写真は、ランタンがともるまで少し暗く、ともると色が戻る</span><span>なぜ：夜の森で、灯りの届いたところだけが見える感じを出すため</span></li><li><b>読みやすさ</b><span>→ 前の案で読みにくかった紺地の文字を、クリーム色に。見出しと本文の明るさの差をつけた</span><span>なぜ：夜の雰囲気を保ったまま、内容がきちんと読めるように</span></li><li><b>サイトの形</b><span>→ 料金はアーチ型のカード。テント・ドーム・小屋・太陽の線画で種類を区別</span><span>なぜ：文字を読まなくても、どんな泊まり方かがわかるように</span></li><li><b>盛らない</b><span>→ 料金・時刻・ルールは空欄。お客さまの声は入れない</span><span>なぜ：架空のキャンプ場なので、作り話の情報を書かないため</span></li></ol>
 <div class="sw"><i style="background:#0f1a26" title="#0f1a26"></i><i style="background:#f4eedf" title="#f4eedf"></i><i style="background:#e2b36a" title="#e2b36a"></i></div>
 <a class="pf-line" href="https://line.me/R/oaMessage/%40784giwys/?%E3%80%90%E4%BD%9C%E5%93%81%E9%9B%86%E3%82%B5%E3%82%A4%E3%83%88%E3%80%91%E3%80%8C%E7%81%AF%E3%81%AE%E6%A3%AE%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
-<small>フォント：Shippori Mincho / Cormorant Garamond<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+<small>フォント：Shippori Mincho / Cormorant Garamond<br>※提案用のサンプルです。店名・金額・時間・住所は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
 </div>
 <script>
 {const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
 const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
 o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+// 右下のボタンが最後の文字にかぶらないよう、ページの下に余白を足す（色はいちばん下の背景に合わせる）
+{const s=document.getElementById('pf-space');let e=s.previousElementSibling,c='';
+while(e){const k=getComputedStyle(e).backgroundColor;if(k&&k!=='rgba(0, 0, 0, 0)'&&k!=='transparent')c=k;e=e.lastElementChild;while(e&&(e.tagName==='SCRIPT'||e.tagName==='STYLE'))e=e.previousElementSibling}
+if(c)s.style.background=c;}
 </script>
 </body></html>

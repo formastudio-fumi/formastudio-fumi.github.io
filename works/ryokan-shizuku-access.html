@@ -176,7 +176,7 @@ img{display:block;max-width:100%}
 @media (max-width:760px){#r1 .room,#r1 .acc{grid-template-columns:1fr}#r1 .room:nth-of-type(even) .ph2{order:0}#r1 .course li{grid-template-columns:1fr;gap:6px}#r1 .acc dl div{grid-template-columns:1fr;gap:2px}}
 @media (prefers-reduced-motion:reduce){#r1 .sub img,#r1 .ph2 img{clip-path:none!important;transition:none}}
 </style>
-<p class="note">提案用サンプル｜架空の宿です。実在の施設とは関係ありません。</p>
+<p class="note"><span style="display:inline-block">提案用サンプル｜架空の宿です。</span><span style="display:inline-block">金額・時間・住所なども例です。</span></p>
 <header>
 <a href="ryokan-shizuku.html" class="brush" style="font-size:30px">しずく庵</a>
 <nav><a class="hide" href="ryokan-shizuku.html">はじめに</a><a class="hide" href="ryokan-shizuku-rooms.html">客室</a><a class="hide" href="ryokan-shizuku-dining.html">お料理</a><a class="hide" href="ryokan-shizuku-access.html" aria-current="page">アクセス</a><a class="rsv" href="ryokan-shizuku-access.html#rsv">ご予約</a></nav>
@@ -186,9 +186,9 @@ img{display:block;max-width:100%}
 <div class="acc">
 <div class="map fx" role="img" aria-label="地図の場所">地図<br>（Googleマップを埋め込みます）</div>
 <div><h2 class="fx">しずく庵への道</h2><dl class="fx">
-<div><dt>所在地</dt><dd>[住所]</dd></div>
-<div><dt>お車で</dt><dd>[インターチェンジから約◯分]<br>駐車場 [台数]台（無料）</dd></div>
-<div><dt>電車で</dt><dd>[最寄り駅から約◯分]<br>送迎あり（要予約）</dd></div>
+<div><dt>所在地</dt><dd><span style="white-space:nowrap">〇〇県〇〇市みどり町1-2-3</span></dd></div>
+<div><dt>お車で</dt><dd><span style="white-space:nowrap">〇〇インターから約25分</span><br>駐車場 <span style="white-space:nowrap">10</span>台（無料）</dd></div>
+<div><dt>電車で</dt><dd>〇〇駅から車で約15分（送迎あり・要予約）<br>送迎あり（要予約）</dd></div>
 <div><dt>チェックイン</dt><dd>15:00〜18:00</dd></div>
 <div><dt>チェックアウト</dt><dd>10:00</dd></div>
 </dl></div></div>
@@ -196,15 +196,15 @@ img{display:block;max-width:100%}
 <p class="no fx" style="justify-content:center">ご予約</p>
 <p class="t fx" style="margin-top:20px">空室の確認とご予約は、予約サイトまたはお電話で承ります。</p>
 <a class="cta" href="#">空室を確かめる</a>
-<p style="margin:20px 0 0;font-size:14px;letter-spacing:.14em">お電話　[電話番号]（9:00〜18:00）</p>
+<p style="margin:20px 0 0;font-size:14px;letter-spacing:.14em">お電話　<span style="white-space:nowrap">000-0000-0000</span>（9:00〜18:00）</p>
 </div>
 <div class="faq"><p class="no fx">よくあるご質問</p>
-<details><summary>子ども連れでも泊まれますか？</summary><p>[回答]</p></details>
-<details><summary>夕食の時間は選べますか？</summary><p>[回答]</p></details>
-<details><summary>キャンセル料はかかりますか？</summary><p>[回答]</p></details>
+<details><summary>子ども連れでも泊まれますか？</summary><p>はい。お子さまの浴衣や食事もご用意できます。</p></details>
+<details><summary>夕食の時間は選べますか？</summary><p>18:00か19:00からお選びいただけます。</p></details>
+<details><summary>キャンセル料はかかりますか？</summary><p>前日は50%、当日は100%いただきます。</p></details>
 </div>
 <footer class="sitefoot"><div class="in">
-<div><p class="brush" style="font-size:28px;color:#f4f1ea">しずく庵</p><p style="margin:12px 0 0;line-height:1.9">[所在地]<br>[電話番号]</p></div>
+<div><p class="brush" style="font-size:28px;color:#f4f1ea">しずく庵</p><p style="margin:12px 0 0;line-height:1.9"><span style="white-space:nowrap">〇〇県〇〇市みどり町1-2-3</span><br><span style="white-space:nowrap">000-0000-0000</span></p></div>
 <nav aria-label="サイト内のページ"><a href="ryokan-shizuku.html">はじめに</a><a href="ryokan-shizuku-rooms.html">客室</a><a href="ryokan-shizuku-dining.html">お料理</a><a href="ryokan-shizuku-access.html">アクセス・ご予約</a></nav>
 </div><small>※架空の宿のサンプルです。実在の施設とは関係ありません。写真：Unsplash（イメージ）　Design by Forma Studio</small></footer>
 <script>
@@ -214,6 +214,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 r1.querySelectorAll('.fx,.ph,.ph2').forEach(el=>io.observe(el));}
 </script>
 </section>
+<div id="pf-space" aria-hidden="true" style="height:84px"></div>
 <div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
 <div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
 <button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
@@ -222,12 +223,16 @@ r1.querySelectorAll('.fx,.ph,.ph2').forEach(el=>io.observe(el));}
 <ol><li><b>静けさ</b><span>→ 生成りと墨、筆文字の宿名</span><span>なぜ：色数を減らし、筆の文字ひとつで和の宿だと伝えるため</span></li><li><b>名前を体験にする</b><span>→ 写真が水面の輪のように円く開き、波紋が広がる</span><span>なぜ：「しずく」という名前を、見た瞬間の動きで感じてもらうため</span></li><li><b>ゆっくり読む</b><span>→ 章ごとに写真と文を交互に、客室は横に流す</span><span>なぜ：急がずに一章ずつ読む、宿での時間に近づけるため</span></li><li><b>サイト一式</b><span>→ トップ＋客室・お料理・アクセスの4ページ。どのページの見出しも、円い窓から写真が開く</span><span>なぜ：ページが変わっても同じ動きと色で、ひとつの宿だと感じてもらうため</span></li></ol>
 <div class="sw"><i style="background:#f4f1ea" title="#f4f1ea"></i><i style="background:#1f1d1a" title="#1f1d1a"></i><i style="background:#7b8063" title="#7b8063"></i></div>
 <a class="pf-line" href="https://line.me/R/oaMessage/%40784giwys/?%E3%80%90%E4%BD%9C%E5%93%81%E9%9B%86%E3%82%B5%E3%82%A4%E3%83%88%E3%80%91%E3%80%8C%E3%81%97%E3%81%9A%E3%81%8F%E5%BA%B5%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
-<small>フォント：Yuji Syuku / Shippori Mincho / EB Garamond<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+<small>フォント：Yuji Syuku / Shippori Mincho / EB Garamond<br>※提案用のサンプルです。店名・金額・時間・住所は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
 </div>
 <script>
 {const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
 const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
 o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+// 右下のボタンが最後の文字にかぶらないよう、ページの下に余白を足す（色はいちばん下の背景に合わせる）
+{const s=document.getElementById('pf-space');let e=s.previousElementSibling,c='';
+while(e){const k=getComputedStyle(e).backgroundColor;if(k&&k!=='rgba(0, 0, 0, 0)'&&k!=='transparent')c=k;e=e.lastElementChild;while(e&&(e.tagName==='SCRIPT'||e.tagName==='STYLE'))e=e.previousElementSibling}
+if(c)s.style.background=c;}
 </script>
 </body></html>

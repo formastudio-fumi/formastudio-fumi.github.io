@@ -137,8 +137,16 @@ img{display:block;max-width:100%}
  #cn .info dl{grid-template-columns:84px 1fr;padding:0 20px}
 }
 @media (prefers-reduced-motion:reduce){#cn .fx{opacity:1;transform:none}#cn .hero figure img{animation:none;filter:none}}
+
+/* 2026-12-21 読みやすさ：暗い背景の本文を1段大きく、少し明るく */
+#cn p:not(.note),#cn li,#cn dd{font-size:16.5px}
+#cn p:not(.note):not(.lo):not(.mnote),#cn dd{color:#ddd3bf}
+#cn .hours,#cn .lab,#cn small{font-size:14px}
+#cn .menu .mnote,#cn .menu small{color:#5f5547}
+#cn .mnote{font-size:14px}
+@media (max-width:900px){#cn p:not(.note),#cn li,#cn dd{font-size:16px}}
 </style>
-<p class="note">提案用サンプル｜架空のお店です。実在の店舗とは関係ありません。</p>
+<p class="note"><span style="display:inline-block">提案用サンプル｜架空のお店です。</span><span style="display:inline-block">金額・時間・住所なども例です。</span></p>
 <header><div class="hd"><a class="logo" href="#">こもれび珈琲<small>after dark</small></a><a class="rsv" href="#cn-info">席を予約する</a></div></header>
 
 <section class="hero">
@@ -168,7 +176,7 @@ img{display:block;max-width:100%}
 <li data-h="21" data-m="0"><figure class="fx"><img src="img/f-cake2.jpg" alt="チョコレートとクリームの小さなケーキ" loading="lazy"></figure>
 <div class="fx"><span class="t">21:00</span><h3>小さなケーキを<br>ひとつだけ</h3><p>夜の深煎りに合わせて、<br>甘さを控えたケーキを。<br>数に限りがあります。</p></div></li>
 <li data-h="22" data-m="0"><figure class="fx"><img src="img/f-pastry.jpg" alt="木のトレーにのったラテと焼き菓子" loading="lazy"></figure>
-<div class="fx"><span class="t">22:00</span><h3>ひとりの時間を<br>守るために</h3><ul class="rules"><li>会話は、小さな声で。</li><li>ひとり席は［◯］席。</li><li>パソコンの作業は［可否を入れる］。</li></ul>
+<div class="fx"><span class="t">22:00</span><h3>ひとりの時間を<br>守るために</h3><ul class="rules"><li>会話は、小さな声で。</li><li>ひとり席は<span style="white-space:nowrap">6</span>席。</li><li>パソコンの作業は<span style="white-space:nowrap">OK（電源は2席）</span>。</li></ul>
 <div class="tables" aria-label="ほかの席の灯りが、少しずつ消えていく"><i></i><i></i><i></i><i></i><i></i><i></i></div><small>ほかの席の灯りが、ひとつずつ消えていきます。</small></div></li>
 <li data-h="23" data-m="30"><figure class="fx"><img src="img/n-lamp.jpg" alt="ランプの下のエスプレッソ" loading="lazy"></figure>
 <div class="fx"><span class="t">23:30</span><h3>最後の一杯は<br>ここまで</h3><p>ラストオーダーは23:30です。<br>24:00に、灯りを消します。</p><span class="lo">LAST ORDER 23:30</span></div></li>
@@ -179,10 +187,10 @@ img{display:block;max-width:100%}
 <span class="en fx">Night menu</span>
 <h2 class="fx">夜の品書き</h2>
 <ul class="mlist fx">
-<li><span><b>夜のブレンド</b><small>深煎り</small></span><span class="dots"></span><span class="yen">[価格]</span></li>
-<li><span><b>カフェ・ロワイヤル</b><small>角砂糖に火をともして</small></span><span class="dots"></span><span class="yen">[価格]</span></li>
-<li><span><b>ショコラのケーキ</b><small>甘さひかえめ・数量限定</small></span><span class="dots"></span><span class="yen">[価格]</span></li>
-<li><span><b>季節の焼き菓子</b><small>［内容を入れる］</small></span><span class="dots"></span><span class="yen">[価格]</span></li>
+<li><span><b>夜のブレンド</b><small>深煎り</small></span><span class="dots"></span><span class="yen"><span style="white-space:nowrap">650円</span></span></li>
+<li><span><b>カフェ・ロワイヤル</b><small>角砂糖に火をともして</small></span><span class="dots"></span><span class="yen"><span style="white-space:nowrap">900円</span></span></li>
+<li><span><b>ショコラのケーキ</b><small>甘さひかえめ・数量限定</small></span><span class="dots"></span><span class="yen"><span style="white-space:nowrap">600円</span></span></li>
+<li><span><b>季節の焼き菓子</b><small>フィナンシェとクッキー</small></span><span class="dots"></span><span class="yen"><span style="white-space:nowrap">400円</span></span></li>
 </ul>
 <p class="mnote fx">※価格は税込。夜の部のメニューです。</p>
 </div></section>
@@ -191,10 +199,10 @@ img{display:block;max-width:100%}
 <span class="en fx">See you tonight</span>
 <h2 class="fx">今夜　灯りの下で</h2>
 <dl class="fx">
-<dt>夜の部</dt><dd>19:00 — 24:00（L.O. 23:30）</dd>
-<dt>定休日</dt><dd>[定休日]</dd>
-<dt>場所</dt><dd>[住所]</dd>
-<dt>席</dt><dd>カウンター［◯］席・テーブル［◯］席</dd>
+<dt>夜の部</dt><dd><span style="white-space:nowrap">19:00 — 24:00</span><span style="display:inline-block">（L.O. 23:30）</span></dd>
+<dt>定休日</dt><dd>日曜日</dd>
+<dt>場所</dt><dd><span style="white-space:nowrap">〇〇県〇〇市みどり町1-2-3</span></dd>
+<dt>席</dt><dd>カウンター<span style="white-space:nowrap">6</span>席・テーブル<span style="white-space:nowrap">8</span>席</dd>
 </dl>
 <a class="go fx" href="#">今夜の席を予約する →</a>
 </div></section>
@@ -223,6 +231,7 @@ addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{pas
 </section>
 
 
+<div id="pf-space" aria-hidden="true" style="height:84px"></div>
 <div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
 <div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
 <button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
@@ -231,12 +240,16 @@ addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{pas
 <ol><li><b>物語</b><span>→ 左の時計が、読み進めるほど19:00から23:30へ進む。同時に店内はだんだん暗く、灯りはだんだん強くなる</span><span>なぜ：夜の部で過ごす数時間を、ページを読む時間の中で体験してもらうため</span></li><li><b>灯りがともる</b><span>→ 最初は暗い写真が、ランプがまたたくように明るくなる</span><span>なぜ：「夜にだけ開く店」に入った瞬間の感じを、最初の一秒で伝えるため</span></li><li><b>ひとりの時間</b><span>→ 22時の章で、ほかの席の灯りがひとつずつ消えていく</span><span>なぜ：静かに過ごす店のルールを、注意書きではなく雰囲気で伝えるため</span></li><li><b>昼との違い</b><span>→ こもれび珈琲の昼の案（木もれ日の一日）と同じ店の、夜の顔として作った</span><span>なぜ：同じお店でも、時間帯で客層と見せ方を変えられることを示すため</span></li><li><b>盛らない</b><span>→ 価格・席数は空欄。店主のことばやお客さまの声は入れない</span><span>なぜ：架空のお店なので、作り話の声を書かないため</span></li></ol>
 <div class="sw"><i style="background:#16130f" title="#16130f"></i><i style="background:#c9a45c" title="#c9a45c"></i><i style="background:#f1ebe0" title="#f1ebe0"></i></div>
 <a class="pf-line" href="https://line.me/R/oaMessage/%40784giwys/?%E3%80%90%E4%BD%9C%E5%93%81%E9%9B%86%E3%82%B5%E3%82%A4%E3%83%88%E3%80%91%E3%80%8C%E3%81%93%E3%82%82%E3%82%8C%E3%81%B3%E7%8F%88%E7%90%B2%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
-<small>フォント：Shippori Mincho / Cormorant Garamond<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+<small>フォント：Shippori Mincho / Cormorant Garamond<br>※提案用のサンプルです。店名・金額・時間・住所は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
 </div>
 <script>
 {const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
 const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
 o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+// 右下のボタンが最後の文字にかぶらないよう、ページの下に余白を足す（色はいちばん下の背景に合わせる）
+{const s=document.getElementById('pf-space');let e=s.previousElementSibling,c='';
+while(e){const k=getComputedStyle(e).backgroundColor;if(k&&k!=='rgba(0, 0, 0, 0)'&&k!=='transparent')c=k;e=e.lastElementChild;while(e&&(e.tagName==='SCRIPT'||e.tagName==='STYLE'))e=e.previousElementSibling}
+if(c)s.style.background=c;}
 </script>
 </body></html>

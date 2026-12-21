@@ -63,19 +63,28 @@ img{display:block;max-width:100%}
 #ch .arrive img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(calc(1.12 - var(--p,0)*.12));filter:brightness(calc(.28 + var(--p,0)*.6)) saturate(calc(.4 + var(--p,0)*.6))}
 #ch .arrive .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 30% 55%,rgba(255,190,110,calc(var(--p,0)*.22)),transparent 55%),linear-gradient(180deg,rgba(8,18,47,calc(.75 - var(--p,0)*.55)),rgba(8,18,47,calc(.85 - var(--p,0)*.45)))}
 #ch .door{position:absolute;inset:0;display:flex;pointer-events:none}
-#ch .door i{flex:1;background:var(--navy);transition:none}
-#ch .door i:first-child{transform:translateX(calc(var(--d,0)*-100%));box-shadow:inset -1px 0 0 rgba(180,154,94,.6)}
-#ch .door i:nth-of-type(2){transform:translateX(calc(var(--d,0)*100%));box-shadow:inset 1px 0 0 rgba(180,154,94,.6)}
-#ch .door b{position:absolute;left:50%;top:50%;width:1px;height:120px;background:var(--gold);transform:translate(-50%,-50%) scaleY(calc(1 - var(--d,0)*3));opacity:calc(1 - var(--d,0)*3)}
+#ch .door i{flex:1;position:relative;transition:none;
+ background:linear-gradient(90deg,rgba(255,255,255,.015),rgba(0,0,0,.18)),var(--navy)}
+#ch .door i::before,#ch .door i::after{content:"";position:absolute;left:14%;right:14%;border:1px solid rgba(180,154,94,.28);box-shadow:inset 0 0 0 6px rgba(8,18,47,.6),inset 0 0 0 7px rgba(180,154,94,.14)}
+#ch .door i::before{top:9%;height:38%}
+#ch .door i::after{bottom:9%;height:38%}
+#ch .door i:nth-of-type(2){background:linear-gradient(270deg,rgba(255,255,255,.015),rgba(0,0,0,.18)),var(--navy)}
+#ch .door u{position:absolute;top:50%;width:5px;height:64px;border-radius:3px;background:linear-gradient(180deg,#e8d39b,#8f7a45);transform:translateY(-50%);opacity:calc(1 - var(--d,0)*3)}
+#ch .door u:nth-of-type(1){left:calc(50% - 30px)}
+#ch .door u:nth-of-type(2){left:calc(50% + 25px)}
+#ch .door em{position:absolute;left:50%;top:0;bottom:0;width:340px;transform:translateX(-50%);background:radial-gradient(ellipse 50% 60% at 50% 55%,rgba(255,196,120,.32),transparent 70%);mix-blend-mode:screen;opacity:calc(1 - var(--d,0)*2)}
+#ch .door i:first-child{transform:translateX(calc(var(--d,0)*-100% - 6px));box-shadow:inset -1px 0 0 rgba(180,154,94,.6)}
+#ch .door i:nth-of-type(2){transform:translateX(calc(var(--d,0)*100% + 6px));box-shadow:inset 1px 0 0 rgba(180,154,94,.6)}
+#ch .door b{position:absolute;left:50%;top:0;bottom:0;width:12px;transform:translateX(-50%);background:linear-gradient(180deg,rgba(255,214,150,.15),rgba(255,214,150,.9) 50%,rgba(255,214,150,.15));filter:blur(3px);opacity:calc(1 - var(--d,0)*2)}
 #ch .hcopy{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:#f6efdd;opacity:var(--t,0)}
 #ch .hcopy .en{display:block;font-size:17px;color:var(--gold)}
 #ch .hcopy h1{margin:14px 0 0;font-size:clamp(30px,4.2vw,56px);font-weight:500;letter-spacing:.22em;line-height:1.7;text-shadow:0 2px 30px rgba(8,18,47,.6)}
 #ch .hcopy h1 span{display:block;white-space:nowrap}
 #ch .hcopy p{margin:20px 0 0;font-size:15px;color:#e6dcc4}
-#ch .plate{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:22px 34px;border:1px solid var(--gold);background:var(--navy);color:#e9dcb8;text-align:center;opacity:calc(1 - var(--d,0)*3);pointer-events:none}
+#ch .plate{position:absolute;left:50%;top:30%;transform:translate(-50%,-50%);padding:18px 30px;box-shadow:0 14px 40px rgba(0,0,0,.45);border:1px solid var(--gold);background:var(--navy);color:#e9dcb8;text-align:center;opacity:calc(1 - var(--d,0)*3);pointer-events:none}
 #ch .plate b{display:block;font-weight:500;font-size:22px;letter-spacing:.3em}
 #ch .plate .en{display:block;margin-top:4px;font-size:14px;color:var(--gold)}
-#ch .knock{position:absolute;left:50%;bottom:36px;transform:translateX(-50%);color:#cfc7b0;font-size:12px;text-align:center;opacity:calc(1 - var(--d,0)*4)}
+#ch .knock{position:absolute;left:50%;bottom:36px;transform:translateX(-50%);color:#e3d9bf;font-size:14px;text-align:center;opacity:calc(1 - var(--d,0)*4)}
 #ch .knock .en{display:block;font-size:15px}
 
 /* 基準：金の線が引かれて、ひとつずつ「基準」が決まっていく */
@@ -127,6 +136,14 @@ img{display:block;max-width:100%}
 #ch .plan ul{margin:0;padding:18px 0 0;list-style:none;border-top:1px solid rgba(180,154,94,.35);font-size:15px}
 #ch .plan li{padding:6px 0 6px 22px;position:relative}
 #ch .plan li::before{content:"";position:absolute;left:2px;top:1.05em;width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg)}
+#ch .incl{display:flex;gap:8px;margin:18px 0 0}
+#ch .incl span{width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(180,154,94,.45);border-radius:50%}
+#ch .incl span.add{background:var(--gold);border-color:var(--gold)}
+#ch .incl svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+#ch .plan.rec .incl span.add svg{stroke:var(--navy)}
+#ch .plan .yen{margin-top:16px}
+#ch .addnote{margin:16px 0 0;font-size:12px;color:#b5ad97;display:flex;align-items:center;gap:8px;font-family:'Zen Kaku Gothic New',sans-serif}
+#ch .addnote span{width:12px;height:12px;border-radius:50%;background:var(--gold)}
 #ch .pnote{margin:24px 0 0;text-align:center;font-size:13px;color:var(--sub)}
 
 /* お問い合わせ：ルームキーのカード */
@@ -161,8 +178,16 @@ img{display:block;max-width:100%}
  #ch .key .row{left:24px;right:24px;flex-direction:column;align-items:flex-start}
 }
 @media (prefers-reduced-motion:reduce){#ch .fx{opacity:1;transform:none}#ch .rules li::before{transform:none}}
+
+/* 2026-12-21 読みやすさ：暗い背景の本文を1段大きく、少し明るく */
+#ch .rules p,#ch .lead,#ch .pts p,#ch .plan li,#ch .hcopy p{font-size:16.5px}
+#ch .rules p,#ch .std .lead{color:#d8d1bc}
+#ch .pts p{color:#4f5262}
+#ch .key .info,#ch .addnote{font-size:13.5px;color:#cfc7b0}
+#ch .pnote{font-size:14px}
+@media (max-width:900px){#ch .rules p,#ch .lead,#ch .pts p,#ch .plan li,#ch .hcopy p{font-size:16px}}
 </style>
-<p class="note">提案用サンプル｜架空のサービスです。実在の会社とは関係ありません。</p>
+<p class="note"><span style="display:inline-block">提案用サンプル｜架空のサービスです。</span><span style="display:inline-block">金額・時間・住所なども例です。</span></p>
 <header><div class="hd"><a class="logo" href="#">ととのえ舎</a>
 <nav aria-label="メニュー"><a href="#ch-std">基準</a><a href="#ch-eye">最後の確認</a><a href="#ch-price">料金</a><a href="#ch-cta">お問い合わせ</a></nav></div></header>
 
@@ -173,7 +198,7 @@ img{display:block;max-width:100%}
 <div class="hcopy"><span class="en">Housekeeping for private stays</span>
 <h1><span>ホテルの品質を</span><span>あなたの宿に</span></h1>
 <p>ゲストが扉を開けた、その瞬間のために。</p></div>
-<div class="door" aria-hidden="true"><i></i><i></i></div>
+<div class="door" aria-hidden="true"><em></em><i></i><i></i><b></b><u></u><u></u></div>
 <div class="plate" aria-hidden="true"><b>ととのえ舎</b><span class="en">Housekeeping for private stays</span></div>
 <p class="knock" aria-hidden="true"><span class="en">Please, come in.</span>スクロールで、扉がひらきます</p>
 </div>
@@ -211,10 +236,10 @@ img{display:block;max-width:100%}
 <section class="price" id="ch-price"><div class="wrap">
 <div class="head"><p class="en fx">Pricing</p><h2 class="fx">料金</h2><div class="orn fx" aria-hidden="true"><i></i></div></div>
 <div class="plans">
-<div class="plan fx"><span class="en">Standard</span><h3>スタンダード</h3><p class="yen">[料金]<small>　／1回</small></p>
+<div class="plan fx"><span class="en">Standard</span><h3>スタンダード</h3><div class="incl" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M3 17V8m0 5h18v4M21 13v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="10.5" r="1.6"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8zM9 8a3 3 0 0 1 6 0"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M4 8h4l1.5-2h5L16 8h4v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg></span></div><p class="yen"><span style="white-space:nowrap">6,000円〜</span><small>　／1回</small></p>
 <ul><li>清掃・ベッドメイク</li><li>ごみの回収</li><li>写真つきの完了報告</li></ul></div>
-<div class="plan rec fx"><span class="badge">ホテルライク</span><span class="en">Hotel-like</span><h3>ホテルライク</h3><p class="yen">[料金]<small>　／1回</small></p>
-<ul><li>スタンダードの内容すべて</li><li>リネン・タオルの交換</li><li>アメニティの補充と並べ方</li><li>ゲスト目線の最終確認</li></ul></div>
+<div class="plan rec fx"><span class="badge">ホテルライク</span><span class="en">Hotel-like</span><h3>ホテルライク</h3><div class="incl" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M3 17V8m0 5h18v4M21 13v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="10.5" r="1.6"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8zM9 8a3 3 0 0 1 6 0"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M4 8h4l1.5-2h5L16 8h4v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg></span><span class="add"><svg viewBox="0 0 24 24"><path d="M5 5h14v4H5zM7 9v10h10V9M7 14h10"/></svg></span><span class="add"><svg viewBox="0 0 24 24"><path d="M9 4h4v3l2 2v11H7V9l2-2z"/><path d="M15 12h3v8h-3"/></svg></span><span class="add"><svg viewBox="0 0 24 24"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg></span></div><p class="yen"><span style="white-space:nowrap">9,000円〜</span><small>　／1回</small></p>
+<ul><li>スタンダードの内容すべて</li><li>リネン・タオルの交換</li><li>アメニティの補充と並べ方</li><li>ゲスト目線の最終確認</li></ul><p class="addnote"><span></span>スタンダードに足される内容</p></div>
 </div>
 <p class="pnote fx">※料金は部屋の広さと、物件までの距離で変わります。<br>くわしくはお見積りでお伝えします。</p>
 </div></section>
@@ -226,7 +251,7 @@ img{display:block;max-width:100%}
 <span class="chip" aria-hidden="true"></span>
 <p class="logo2" style="margin:0">ととのえ舎</p>
 <h2>あなたの宿の<br>鍵をおあずかりします</h2>
-<div class="row"><p class="info" style="margin:0">[対応エリア]<br>[受付時間]</p><a href="#">お問い合わせ</a></div>
+<div class="row"><p class="info" style="margin:0">対応エリア　〇〇市とその周辺<br><span style="white-space:nowrap">受付　9:00〜18:00</span></p><a href="#">お問い合わせ</a></div>
 </div>
 </div></section>
 <footer>※架空のサービスのサンプルです　写真：Unsplash（イメージ）　Design by Forma Studio</footer>
@@ -246,7 +271,9 @@ function upd(){tk=false;
  arr.style.setProperty('--p',Math.min(1,p*1.4).toFixed(3));arr.style.setProperty('--d',(1-Math.pow(1-d,3)).toFixed(3));arr.style.setProperty('--t',t.toFixed(3));
  const r2=eye.getBoundingClientRect(),H2=eye.offsetHeight-innerHeight,q=Math.min(.999,Math.max(0,-r2.top/H2)),i=Math.floor(q*F.length);
  if(i!==cur){cur=i;const [l,tp,w,h]=F[i];Object.assign(fin.style,{left:l+'%',top:tp+'%',width:w+'%',height:h+'%'});
-  img.style.setProperty('--ox',(l+w/2)+'%');img.style.setProperty('--oy',(tp+h/2)+'%');img.style.setProperty('--z',i?1.12:1);
+  img.style.setProperty('--ox',(l+w/2)+'%');img.style.setProperty('--oy',(tp+h/2)+'%');const z=i?Math.min(1.8,90/w,90/h):1;img.style.setProperty('--z',z);
+  const cx=l+w/2,cy=tp+h/2,W=w*z,Hh=h*z,L=Math.max(2,cx-W/2),T=Math.max(2,cy-Hh/2);
+  Object.assign(fin.style,{left:L+'%',top:T+'%',width:(Math.min(98,cx+W/2)-L)+'%',height:(Math.min(98,cy+Hh/2)-T)+'%'});
   pts.forEach((x,j)=>x.classList.toggle('on',j===i));dots.forEach((x,j)=>x.classList.toggle('on',j<=i))}}
 addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();
 }
@@ -254,6 +281,7 @@ addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{pas
 </section>
 
 
+<div id="pf-space" aria-hidden="true" style="height:84px"></div>
 <div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
 <div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
 <button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
@@ -262,12 +290,16 @@ addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{pas
 <ol><li><b>物語</b><span>→ 最初は閉じた紺の扉。スクロールで扉がひらき、暗い部屋に灯りがともって、整った客室が現れる</span><span>なぜ：ゲストがチェックインして扉を開ける瞬間を、オーナーに体験してもらうため</span></li><li><b>基準</b><span>→ I〜Vの基準が、金の線が引かれるのと一緒にひとつずつ現れる</span><span>なぜ：「ホテル品質」を気分ではなく、決まった手順として見せるため</span></li><li><b>ゲストの目線</b><span>→ 同じ部屋の写真の中を金の枠が動き、ベッド・灯り・サイドテーブル・窓と、最後に見る場所を示す</span><span>なぜ：清掃の最後に何を確かめているかを、写真ひとつで伝えるため</span></li><li><b>ルームキー</b><span>→ 問い合わせは、金の縁のルームキーの形</span><span>なぜ：「鍵をあずける」相手として信頼してもらう、という気持ちを形にするため</span></li><li><b>盛らない</b><span>→ 実績の数字やお客さまの声は入れず、料金とエリアは空欄</span><span>なぜ：架空のサンプルなので、作り話の実績を書かないため</span></li></ol>
 <div class="sw"><i style="background:#f3f1ec" title="#f3f1ec"></i><i style="background:#08122f" title="#08122f"></i><i style="background:#b49a5e" title="#b49a5e"></i></div>
 <a class="pf-line" href="https://line.me/R/oaMessage/%40784giwys/?%E3%80%90%E4%BD%9C%E5%93%81%E9%9B%86%E3%82%B5%E3%82%A4%E3%83%88%E3%80%91%E3%80%8C%E3%81%A8%E3%81%A8%E3%81%AE%E3%81%88%E8%88%8E%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
-<small>フォント：Shippori Mincho / Cormorant Garamond<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+<small>フォント：Shippori Mincho / Cormorant Garamond<br>※提案用のサンプルです。店名・金額・時間・住所は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
 </div>
 <script>
 {const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
 const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
 o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+// 右下のボタンが最後の文字にかぶらないよう、ページの下に余白を足す（色はいちばん下の背景に合わせる）
+{const s=document.getElementById('pf-space');let e=s.previousElementSibling,c='';
+while(e){const k=getComputedStyle(e).backgroundColor;if(k&&k!=='rgba(0, 0, 0, 0)'&&k!=='transparent')c=k;e=e.lastElementChild;while(e&&(e.tagName==='SCRIPT'||e.tagName==='STYLE'))e=e.previousElementSibling}
+if(c)s.style.background=c;}
 </script>
 </body></html>

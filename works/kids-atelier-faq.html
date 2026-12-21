@@ -206,8 +206,22 @@ img{display:block;max-width:100%}
 #sr details .a{margin:0;padding:0 26px 22px 70px;font-size:15px;color:var(--sub);line-height:2}
 @media (max-width:900px){#sr .fee2{grid-template-columns:1fr}#sr summary{font-size:15px;padding:16px 46px 16px 16px;gap:10px}#sr summary::after{right:16px;top:16px}#sr details .a{padding:0 18px 18px 18px}#sr .qhead{flex-wrap:wrap}}
 
+
+/* 2026-12-21 スマホでは料金表を1コース1まとまりに（横にはみ出さない） */
+@media (max-width:600px){
+ #sr .fee{overflow:visible;padding:6px 18px}
+ #sr .fee thead{display:none}
+ #sr .fee tr{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:16px 0;border-bottom:2px dashed var(--line)}
+ #sr .fee tr:last-child{border-bottom:0}
+ #sr .fee td{padding:0;border:0;white-space:normal}
+ #sr .fee td:nth-child(1){font-weight:700;font-size:16px}
+ #sr .fee td:nth-child(4){grid-column:2;grid-row:1;font-weight:700;font-size:16px;white-space:nowrap}
+ #sr .fee td:nth-child(2),#sr .fee td:nth-child(3){grid-column:1/3;font-size:14px;color:var(--sub);padding-left:20px}
+ #sr .fee td:nth-child(2)::before{content:"対象　"}
+ #sr .fee td:nth-child(3)::before{content:"曜日・時間　"}
+}
 </style>
-<p class="note">提案用サンプル｜架空の教室です。実在の施設とは関係ありません。</p>
+<p class="note"><span style="display:inline-block">提案用サンプル｜架空の教室です。</span><span style="display:inline-block">金額・時間・住所なども例です。</span></p>
 <div class="paints" aria-hidden="true"><i></i><i></i><i></i></div>
 <header><div class="hd">
 <a class="logo" href="kids-atelier.html"><svg viewBox="0 0 46 46" aria-hidden="true"><path d="M23 44V24" stroke="#2e2a33" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="18" r="10" fill="#f0644b"/><circle cx="30" cy="16" r="10" fill="#3d8fd9" style="mix-blend-mode:multiply"/><circle cx="23" cy="26" r="9" fill="#f7c63f" style="mix-blend-mode:multiply"/></svg><span><small>こどもアトリエ</small><b>そらの木</b></span></a>
@@ -269,6 +283,7 @@ ds.forEach((d,i)=>d.addEventListener('toggle',()=>{if(d.open){seen.add(i);st[i].
 </script>
 </section>
 
+<div id="pf-space" aria-hidden="true" style="height:84px"></div>
 <div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
 <div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
 <button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
@@ -277,12 +292,16 @@ ds.forEach((d,i)=>d.addEventListener('toggle',()=>{if(d.open){seen.add(i);st[i].
 <ol><li><b>物語</b><span>→ 背景に赤・黄・青の絵の具のしずく。読み進めるほど近づいて重なり、知らない色が生まれる</span><span>なぜ：「絵の具をまぜたら、知らない色ができた」という教室の考え方を、ページそのもので体験してもらうため</span></li><li><b>つくる楽しさ</b><span>→ ちぎった紙のふちの写真、マスキングテープ、手書きの丸やバツ、シール風のラベル</span><span>なぜ：アトリエの机の上のような、手でつくった空気を出すため</span></li><li><b>意味のある色</b><span>→ コースの色は、おえかき＝赤、こうさく＝黄、しぜんあそび＝緑（黄と青をまぜた色）</span><span>なぜ：「ちがうものがまざると新しい色になる」を、コースの色でも伝えるため</span></li><li><b>迷わず申し込み</b><span>→ 上に「体験会へ」のボタンを固定。最後はパレットの形で体験会に誘う</span><span>なぜ：保護者が知りたい「何をする・いくら・どう申し込む」にすぐ届くように</span></li><li><b>下層ページの仕掛け</b><span>→ コースは読むと「いまの色」が変わる。1日の流れは筆の線がのびる。Q&amp;Aはひらくと色のハンコ。申しこみは入力するたびにパレットに色が入る</span><span>なぜ：どのページでも「色が増えていく」体験をそろえて、最後の申しこみまで楽しく進めるため</span></li><li><b>子どもの写真の配慮</b><span>→ 子どもは後ろ姿、ほかは画材や作品の写真だけ</span><span>なぜ：顔が写らなくても雰囲気は伝わり、実際の教室でも使いやすい撮り方になるから</span></li></ol>
 <div class="sw"><i style="background:#fffaf1" title="#fffaf1"></i><i style="background:#f0644b" title="#f0644b"></i><i style="background:#3d8fd9" title="#3d8fd9"></i></div>
 <a class="pf-line" href="https://line.me/R/oaMessage/%40784giwys/?%E3%80%90%E4%BD%9C%E5%93%81%E9%9B%86%E3%82%B5%E3%82%A4%E3%83%88%E3%80%91%E3%80%8C%E3%81%9D%E3%82%89%E3%81%AE%E6%9C%A8%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
-<small>フォント：Zen Maru Gothic / Klee One<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+<small>フォント：Zen Maru Gothic / Klee One<br>※提案用のサンプルです。店名・金額・時間・住所は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
 </div>
 <script>
 {const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
 const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
 o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+// 右下のボタンが最後の文字にかぶらないよう、ページの下に余白を足す（色はいちばん下の背景に合わせる）
+{const s=document.getElementById('pf-space');let e=s.previousElementSibling,c='';
+while(e){const k=getComputedStyle(e).backgroundColor;if(k&&k!=='rgba(0, 0, 0, 0)'&&k!=='transparent')c=k;e=e.lastElementChild;while(e&&(e.tagName==='SCRIPT'||e.tagName==='STYLE'))e=e.previousElementSibling}
+if(c)s.style.background=c;}
 </script>
 </body></html>

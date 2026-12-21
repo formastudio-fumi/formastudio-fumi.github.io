@@ -173,7 +173,7 @@ img{display:block;max-width:100%}
 }
 @media (prefers-reduced-motion:reduce){#cc .fx{opacity:1;transform:none}}
 </style>
-<p class="note">提案用サンプル｜架空のサービスです。実在の会社とは関係ありません。</p>
+<p class="note"><span style="display:inline-block">提案用サンプル｜架空のサービスです。</span><span style="display:inline-block">金額・時間・住所なども例です。</span></p>
 <header><div class="hd">
 <a class="logo" href="#"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>ととのえ舎</a>
 <nav aria-label="メニュー"><a href="#cc-check">お仕事</a><a href="#cc-svc">サービス</a><a href="#cc-report">ご報告</a><a href="#cc-flow">ご依頼の流れ</a><a class="btn" href="#cc-cta">お問い合わせ</a></nav>
@@ -291,7 +291,7 @@ img{display:block;max-width:100%}
 <h2 class="fx">物件のこと<br>まずはお聞かせください</h2>
 <p class="lead fx">下見とお見積りは無料です。<br>料金のめやすは、1回 6,000円〜（1LDK・2名まで）。</p>
 <a class="btn fx" href="#">お問い合わせ →</a>
-<p class="info fx">対応エリア 福岡市・糸島市　受付 9:00〜18:00（土日も対応）<br>※架空のサービスのため、料金とエリアはサンプル用の仮のものです。</p>
+<p class="info fx">対応エリア 〇〇市とその周辺　受付 9:00〜18:00（土日も対応）<br>※架空のサービスのため、料金とエリアはサンプル用の仮のものです。</p>
 </div></section>
 <footer>※架空のサービスのサンプルです　写真：Unsplash（イメージ）　Design by Forma Studio</footer>
 
@@ -329,6 +329,7 @@ new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){sq.forEach((b,i)=>set
 </section>
 
 
+<div id="pf-space" aria-hidden="true" style="height:84px"></div>
 <div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
 <div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
 <button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
@@ -337,12 +338,16 @@ new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){sq.forEach((b,i)=>set
 <ol><li><b>物語</b><span>→ 最初は写真やタオル・ハンガーが散らかっている。読み進めるほど写真がまっすぐ3×2に並び、散らかりが消えて「ととのいました」になる</span><span>なぜ：清掃のビフォーアフターそのものを、スクロールで体験してもらうため</span></li><li><b>仕事が見える</b><span>→ チェックリストを読むと、横の部屋のイラストが1か所ずつきれいになり、チェックがつく</span><span>なぜ：目立たない仕事の中身を、「どこを・どの順で」見ているかで伝えるため</span></li><li><b>遠くのオーナー向け</b><span>→ スマホに届く清掃報告の見本（写真・時間・気づいたこと）</span><span>なぜ：民泊オーナーがいちばん不安な「本当にやってくれたか」に答えるため</span></li><li><b>ととのう色</b><span>→ 生成り・砂色・墨に、チェックの緑だけを差し色に</span><span>なぜ：緑＝終わった・大丈夫のしるしとして、意味のある所だけに使うため</span></li><li><b>盛らない</b><span>→ お客さまの声や実績の数字は入れず、料金や対応エリアは空欄</span><span>なぜ：架空のサンプルなので、作り話の実績を書かないため</span></li></ol>
 <div class="sw"><i style="background:#f1f0ec" title="#f1f0ec"></i><i style="background:#dccdb1" title="#dccdb1"></i><i style="background:#5f7d5b" title="#5f7d5b"></i></div>
 <a class="pf-line" href="https://line.me/R/oaMessage/%40784giwys/?%E3%80%90%E4%BD%9C%E5%93%81%E9%9B%86%E3%82%B5%E3%82%A4%E3%83%88%E3%80%91%E3%80%8C%E3%81%A8%E3%81%A8%E3%81%AE%E3%81%88%E8%88%8E%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
-<small>フォント：Zen Kaku Gothic New / Lora<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+<small>フォント：Zen Kaku Gothic New / Lora<br>※提案用のサンプルです。店名・金額・時間・住所は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
 </div>
 <script>
 {const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
 const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
 o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+// 右下のボタンが最後の文字にかぶらないよう、ページの下に余白を足す（色はいちばん下の背景に合わせる）
+{const s=document.getElementById('pf-space');let e=s.previousElementSibling,c='';
+while(e){const k=getComputedStyle(e).backgroundColor;if(k&&k!=='rgba(0, 0, 0, 0)'&&k!=='transparent')c=k;e=e.lastElementChild;while(e&&(e.tagName==='SCRIPT'||e.tagName==='STYLE'))e=e.previousElementSibling}
+if(c)s.style.background=c;}
 </script>
 </body></html>

@@ -120,8 +120,8 @@ img{display:block;max-width:100%}
 #dz .pager{display:flex;gap:6px;margin-top:26px}
 #dz .pager span{padding:6px 14px;border-radius:999px;font-family:'Lora',serif;font-size:14px;line-height:1.6;transition:background .3s}
 #dz .pager span.on{background:var(--card)}
-#dz .stack{margin:0;padding:0 0 30vh}
-#dz .stack > li{list-style:none;position:sticky;top:110px;margin-bottom:40vh;padding:36px 44px 40px;transform-origin:30% 100%;box-shadow:0 -6px 30px -20px rgba(43,38,34,.4)}
+#dz .stack{margin:0;padding:0 0 12vh}
+#dz .stack > li{list-style:none;position:sticky;top:110px;margin-bottom:22vh;padding:36px 44px 40px;transform-origin:30% 100%;box-shadow:0 -6px 30px -20px rgba(43,38,34,.4)}
 #dz .stack > li:last-child{margin-bottom:0}
 #dz .stack .tag{display:flex;justify-content:space-between;font-family:'Lora',serif;font-size:15px;color:var(--sun2)}
 #dz .stack .ill{width:200px;height:170px;margin:10px auto 6px}
@@ -227,7 +227,7 @@ img{display:block;max-width:100%}
  #dz .values{grid-template-columns:1fr;gap:20px}
  #dz .values .side{position:relative;top:0;padding-top:0}
  #dz .pager{display:none}
- #dz .stack > li{top:90px;padding:26px 22px 30px;margin-bottom:24vh}
+ #dz .stack > li{top:90px;padding:26px 22px 30px;margin-bottom:14vh}
  #dz .stack .body{grid-template-columns:1fr;gap:16px}
  #dz .stack ul{border-left:0;border-top:2px dotted var(--dim);padding:16px 0 0}
  #dz .stack .ill{width:160px;height:136px}
@@ -254,7 +254,7 @@ img{display:block;max-width:100%}
 }
 @media (prefers-reduced-motion:reduce){#dz .fx{opacity:1;transform:none}#dz .float{animation:none}#dz .rv span{color:var(--ink)}}
 </style>
-<p class="note">提案用サンプル｜架空の事業所です。実在の施設とは関係ありません。</p>
+<p class="note"><span style="display:inline-block">提案用サンプル｜架空の事業所です。</span><span style="display:inline-block">金額・時間・住所なども例です。</span></p>
 <header class="top"><div class="hd">
 <a class="logo maru" href="care-engawa.html"><svg viewBox="0 0 46 40" aria-hidden="true"><path d="M7 26a16 16 0 0 1 32 0Z" fill="#f5a34a"/><rect x="2" y="28" width="42" height="6" rx="3" fill="#2b2622"/></svg><span><small>デイサービス</small><b>えんがわ</b></span></a>
 <nav aria-label="メインメニュー"><ul><li><a href="care-engawa.html" aria-current=page>ホーム</a></li><li><a href="care-engawa-day.html">一日のすごし方</a></li><li><a href="care-engawa-flow.html">ご利用までの流れ</a></li><li><a href="care-engawa-visit.html">見学・アクセス</a></li></ul></nav>
@@ -319,9 +319,9 @@ img{display:block;max-width:100%}
 <h2 class="maru fx">はじめての方へ</h2>
 <div style="margin-top:34px">
 <details class="card fx"><summary>どんな方が利用できますか？</summary><p>要介護1〜5の認定を受けた方です。<br>要支援1・2の方は、お住まいの市区町村の「通所型サービス」についてご相談ください。</p></details>
-<details class="card fx"><summary>費用はどのくらいですか？</summary><p>介護保険が使えます。<br>要介護度や利用時間、負担の割合によって変わります。<br>送迎の費用は含まれていて、お昼ごはん代などは別にかかります。<br>くわしくは[料金表]をご覧ください。</p></details>
+<details class="card fx"><summary>費用はどのくらいですか？</summary><p>介護保険が使えます。<br>要介護度や利用時間、負担の割合によって変わります。<br>送迎の費用は含まれていて、お昼ごはん代などは別にかかります。<br>くわしくは料金表（サンプル）をご覧ください。</p></details>
 <details class="card fx"><summary>何から始めればいいですか？</summary><p>まずは担当のケアマネジャーにご相談ください。<br>ケアマネジャーがまだいない方は、<br>お住まいの地域包括支援センターが窓口です。</p></details>
-<details class="card fx"><summary>見学だけでもいいですか？</summary><p>はい、見学だけでも大歓迎です。<br>[見学できる曜日・時間]にご案内しています。</p></details>
+<details class="card fx"><summary>見学だけでもいいですか？</summary><p>はい、見学だけでも大歓迎です。<br><span style="white-space:nowrap">平日の10:00〜15:00</span>にご案内しています。</p></details>
 </div>
 </div></section>
 </main>
@@ -330,10 +330,10 @@ img{display:block;max-width:100%}
 <p class="kick">見学・ご相談</p>
 <h2 class="maru">まずは一度<br>縁側にすわりに来てください</h2>
 <p class="lead" style="margin:16px auto 0">ご本人と一緒でも、<br>ご家族だけの見学でも大丈夫です。</p>
-<div class="acts"><a class="btn" href="care-engawa-visit.html#form">見学を申しこむ</a><a class="btn ghost" href="#">☎ [電話番号]</a></div>
+<div class="acts"><a class="btn" href="care-engawa-visit.html#form">見学を申しこむ</a><a class="btn ghost" href="#">☎ <span style="white-space:nowrap">000-0000-0000</span></a></div>
 </div></div></section>
 <footer class="ft"><div class="wrap">
-<div><p class="maru" style="margin:0;font-size:20px;color:#f3ecdd">デイサービス えんがわ</p><p style="margin:6px 0 0">[住所]<br>介護保険事業所番号 [番号]</p></div>
+<div><p class="maru" style="margin:0;font-size:20px;color:#f3ecdd">デイサービス えんがわ</p><p style="margin:6px 0 0"><span style="white-space:nowrap">〇〇県〇〇市みどり町1-2-3</span><br>介護保険事業所番号 <span style="white-space:nowrap">0000000000</span></p></div>
 <div><p style="margin:0">※架空の事業所のサンプルです。<br>写真はUnsplashのフリー素材（イメージ）です。<br>Design by Forma Studio</p></div>
 </div></footer>
 <script>
@@ -357,6 +357,7 @@ addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{pas
 </script>
 </div>
 
+<div id="pf-space" aria-hidden="true" style="height:84px"></div>
 <div id="pf-ui"><a href="../works.html">← 作品一覧</a><button type="button" id="pf-open" aria-expanded="false" aria-controls="pf-panel">デザインの狙い</button></div>
 <div id="pf-panel" role="dialog" aria-label="デザインの狙い" hidden>
 <button type="button" class="x" id="pf-close" aria-label="閉じる">×</button>
@@ -365,12 +366,16 @@ addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{pas
 <ol><li><b>親しみ・やさしさ</b><span>→ ちびキャラの線画と、縁側の日なたの精「ひなたさん」。線はやわらかい茶色、服はパステル</span><span>なぜ：施設らしい固さを消して、ご家族が身構えずに読めるように。写真だけでは伝わらない、やさしい空気をイラストで足した</span></li><li><b>物語</b><span>→ 読み進めるほど、灰色の文字に一文字ずつ日が差していく。大事な一言だけ、ひなた色に光る</span><span>なぜ：「縁側の日なた」を、文章を読む体験そのものにするため。読むほど、えんがわのあたたかさが分かる</span></li><li><b>写真の形</b><span>→ 写真は四角ではなく、ぽよんとした丸で切り抜いて、散らして重ねる</span><span>なぜ：角をなくすと、やわらかく、家のような印象になるから</span></li><li><b>大切にしていること</b><span>→ 「日なた・ことば・いつもどおり」の3枚のカードが、傾きながら重なっていく</span><span>なぜ：一つずつ、手に取って読むように伝えたいから</span></li><li><b>読みやすさ</b><span>→ 本文は18px、UDフォント（BIZ UDPゴシック）、ボタンは押しやすい大きさ</span><span>なぜ：ご本人やご高齢のご家族も読む前提で、文字と押す場所を大きくした</span></li><li><b>サイト一式</b><span>→ トップ＋一日のすごし方・ご利用までの流れ・見学とアクセスの4ページ。一日のすごし方では、ひなたさんが朝から夕方まで時間の線を歩く</span><span>なぜ：知りたいことごとにページを分けて、必要なところだけ読めるように</span></li></ol>
 <div class="sw"><i style="background:#f4f1ec" title="#f4f1ec"></i><i style="background:#ef9a3a" title="#ef9a3a"></i><i style="background:#7a5646" title="#7a5646"></i></div>
 <a class="pf-line" href="https://line.me/R/oaMessage/%40784giwys/?%E3%80%90%E4%BD%9C%E5%93%81%E9%9B%86%E3%82%B5%E3%82%A4%E3%83%88%E3%80%91%E3%80%8C%E3%81%88%E3%82%93%E3%81%8C%E3%82%8F%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99" target="_blank" rel="noopener">この雰囲気で相談する（公式LINE）→</a>
-<small>フォント：Zen Maru Gothic / BIZ UDPGothic / Lora<br>※提案用のサンプルです。店名は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
+<small>フォント：Zen Maru Gothic / BIZ UDPGothic / Lora<br>※提案用のサンプルです。店名・金額・時間・住所は架空で、写真はUnsplashのフリー素材（イメージ）です。</small>
 </div>
 <script>
 {const o=document.getElementById('pf-open'),p=document.getElementById('pf-panel'),c=document.getElementById('pf-close');
 const set=v=>{p.hidden=!v;o.setAttribute('aria-expanded',v)};
 o.addEventListener('click',()=>set(p.hidden));c.addEventListener('click',()=>{set(false);o.focus()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focus()}});}
+// 右下のボタンが最後の文字にかぶらないよう、ページの下に余白を足す（色はいちばん下の背景に合わせる）
+{const s=document.getElementById('pf-space');let e=s.previousElementSibling,c='';
+while(e){const k=getComputedStyle(e).backgroundColor;if(k&&k!=='rgba(0, 0, 0, 0)'&&k!=='transparent')c=k;e=e.lastElementChild;while(e&&(e.tagName==='SCRIPT'||e.tagName==='STYLE'))e=e.previousElementSibling}
+if(c)s.style.background=c;}
 </script>
 </body></html>
