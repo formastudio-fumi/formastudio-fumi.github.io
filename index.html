@@ -201,11 +201,15 @@ header nav a{text-decoration:none}
 .howsec h2{margin:0 0 30px;font-family:'Archivo';font-weight:500;font-size:clamp(36px,5vw,64px);letter-spacing:-.03em;line-height:1}
 .howsec h2 small{display:block;margin-top:10px;font-family:'Zen Kaku Gothic New';font-size:15px;font-weight:700;color:var(--sub)}
 </style>
+<!-- cwmode --><script>(function(){var on=false;try{var q=new URLSearchParams(location.search).get('v');if(q==='cw'){sessionStorage.setItem('fs_v','cw');}on=sessionStorage.getItem('fs_v')==='cw';}catch(e){on=/[?&]v=cw(&|$)/.test(location.search);}
+if(on){document.documentElement.classList.add('cw');document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(!h||/^(https?:|mailto:|tel:|#)/.test(h))return;var p=h.split('#');p[0]+=(p[0].indexOf('?')<0?'?':'&')+'v=cw';a.setAttribute('href',p.join('#'));});});}})();</script>
+<style>.cw-only{display:none!important}html.cw .cw-hide{display:none!important}html.cw .cw-only{display:block!important}
+.cw-note{padding:56px 20px 64px;text-align:center;font-size:15px;line-height:1.9;color:#5d5a53;border-top:1px solid #d7d2c8}</style>
 </head>
 <body>
 <header><div class="w">
 <a class="logo" href="#top">FORMA STUDIO<b>.</b></a>
-<nav><a class="hide" href="#pick">Pick up</a><a class="hide" href="works.html">作品一覧</a><a class="hide" href="#about">私について</a><a class="hide" href="#price">料金</a><a class="btn" href="#contact">相談する</a></nav>
+<nav><a class="hide" href="#pick">Pick up</a><a class="hide" href="works.html">作品一覧</a><a class="hide" href="#about">私について</a><a class="cw-hide hide" href="#price">料金</a><a class="cw-hide btn" href="#contact">相談する</a></nav>
 </div></header>
 
 <section class="hero2" id="top">
@@ -215,7 +219,7 @@ header nav a{text-decoration:none}
 <h1>お店の数だけ<br><em>ちがう物語</em>を</h1>
 <p class="what">小さなお店の<b>LP・ホームページ</b>を作っています</p>
 <p class="sub">7つの業種、13のデザイン案。<br>同じものは、ひとつも作っていません。</p>
-<div class="num"><span><b>13</b><small>デザイン案</small></span><span><b>7</b><small>業種</small></span><span><b>5万円</b><small class="pl">LP1ページの<br>モニター価格（先着3件）</small></span></div>
+<div class="num"><span><b>13</b><small>デザイン案</small></span><span><b>7</b><small>業種</small></span><span class="cw-hide"><b>5万円</b><small class="pl">LP1ページの<br>モニター価格（先着3件）</small></span></div>
 <a class="go2" href="#pick">まず見てほしい3作 ↓</a>
 </div></div>
 </section>
@@ -263,7 +267,7 @@ header nav a{text-decoration:none}
 </div>
 </div></section>
 
-<section class="price" id="price"><div class="w">
+<section class="cw-hide price" id="price"><div class="w">
 <div class="pl">
 <h2 class="fx">Price<small>料金のめやす</small></h2>
 <div class="pc fx">
@@ -287,7 +291,8 @@ header nav a{text-decoration:none}
 </div>
 </div></section>
 
-<section class="cta" id="contact"><div class="w">
+<section class="cw-only cw-note">ご依頼・ご相談は、クラウドワークスのメッセージからお願いいたします。</section>
+<section class="cw-hide cta" id="contact"><div class="w">
 <h2>Let's make<br>yours<i>.</i></h2>
 <p>あなたのお店のLP・ホームページを作ります。<br>初回のご相談は無料です。</p>
 <div class="row">
