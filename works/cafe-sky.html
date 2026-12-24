@@ -36,7 +36,9 @@ img{display:block;max-width:100%}
 
 
 </style><!-- cwmode --><script>(function(){var on=false;try{var q=new URLSearchParams(location.search).get('v');if(q==='cw'){sessionStorage.setItem('fs_v','cw');}on=sessionStorage.getItem('fs_v')==='cw';}catch(e){on=/[?&]v=cw(&|$)/.test(location.search);}
-if(on){document.documentElement.classList.add('cw');document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(!h||/^(https?:|mailto:|tel:|#)/.test(h))return;var p=h.split('#');p[0]+=(p[0].indexOf('?')<0?'?':'&')+'v=cw';a.setAttribute('href',p.join('#'));});});}})();</script>
+if(on){document.documentElement.classList.add('cw');document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(!h||/^(https?:|mailto:|tel:|#)/.test(h))return;var p=h.split('#');p[0]+=(p[0].indexOf('?')<0?'?':'&')+'v=cw';a.setAttribute('href',p.join('#'));});});}})();
+/* LINEのメッセージ付きリンクはスマホ専用。PCではLINEの公式サイトに飛ぶので、友だち追加(QR)のURLに替える */
+if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href*="line.me/R/oaMessage"]').forEach(function(a){a.href='https://lin.ee/7d2gzaE';});});}</script>
 <style>.cw-only{display:none!important}html.cw .cw-hide{display:none!important}html.cw .cw-only{display:block!important}
 .cw-note{padding:56px 20px 64px;text-align:center;font-size:15px;line-height:1.9;color:#5d5a53;border-top:1px solid #d7d2c8}</style>
 </head><body>
