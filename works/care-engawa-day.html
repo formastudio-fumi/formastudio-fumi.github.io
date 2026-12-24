@@ -39,6 +39,22 @@ if(on){document.documentElement.classList.add('cw');document.addEventListener('D
 if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href*="line.me/R/oaMessage"]').forEach(function(a){a.href='https://lin.ee/7d2gzaE';});});}</script>
 <style>.cw-only{display:none!important}html.cw .cw-hide{display:none!important}html.cw .cw-only{display:block!important}
 .cw-note{padding:56px 20px 64px;text-align:center;font-size:15px;line-height:1.9;color:#5d5a53;border-top:1px solid #d7d2c8}</style>
+<!--navfix--><style>
+.pf-home{display:inline-flex;align-items:center;white-space:nowrap;font:700 12px/1 'Archivo','Zen Kaku Gothic New',sans-serif!important;letter-spacing:0!important;color:inherit!important;text-decoration:none!important}
+.pf-home:hover{text-decoration:underline!important}.pf-home:focus-visible{outline:2px solid #ff5a2c;outline-offset:-3px}
+.note:has(>.pf-home){position:relative!important}.note>.pf-home{position:absolute;left:0;top:0;bottom:0;padding:0 16px}
+@media (max-width:700px){.note:has(>.pf-home){text-align:left!important;padding-left:128px!important;padding-right:8px!important}.note>.pf-home{padding:0 12px}#sy header{top:46px!important}}
+.pf-pill{position:absolute;left:12px;top:12px;z-index:9990;min-height:40px;padding:0 16px;border-radius:999px;background:#141310;color:#f1eee8!important}
+#pf-m{position:fixed;right:16px;top:14px;z-index:9998;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:var(--mb,#141310);color:var(--mc,#f1eee8);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;box-shadow:0 6px 20px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .35s,transform .35s,visibility .35s}
+#pf-m.on{opacity:1;visibility:visible;transform:none}
+#pf-m i{display:block;width:18px;height:2px;background:currentColor;position:relative}#pf-m i::before,#pf-m i::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor;transition:transform .25s}#pf-m i::before{top:-6px}#pf-m i::after{top:6px}
+#pf-m[aria-expanded=true] i{background:none}#pf-m[aria-expanded=true] i::before{transform:translateY(6px) rotate(45deg)}#pf-m[aria-expanded=true] i::after{transform:translateY(-6px) rotate(-45deg)}
+#pf-m:focus-visible{outline:2px solid #ff5a2c;outline-offset:3px}
+#pf-mm{position:fixed;right:16px;top:72px;z-index:9998;min-width:220px;max-width:calc(100vw - 32px);max-height:calc(100vh - 160px);overflow:auto;background:var(--mb,#141310);color:var(--mc,#f1eee8);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:8px 20px;box-shadow:0 20px 50px rgba(0,0,0,.3);font:500 15px/1.4 'Zen Kaku Gothic New',sans-serif}
+#pf-mm[hidden]{display:none}
+#pf-mm a{display:flex;align-items:center;min-height:46px;color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.16)}#pf-mm a:last-child{border:0}#pf-mm a:hover{text-decoration:underline}
+#pf-mm a:focus-visible{outline:2px solid #ff5a2c;outline-offset:-2px}
+</style><!--/navfix-->
 </head><body>
 <div class="lp" id="dz">
 
@@ -258,7 +274,7 @@ if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){document.addEventList
 }
 @media (prefers-reduced-motion:reduce){#dz .fx{opacity:1;transform:none}#dz .float{animation:none}#dz .rv span{color:var(--ink)}}
 </style>
-<p class="note"><span style="display:inline-block">提案用サンプル｜架空の事業所です。</span><span style="display:inline-block">金額・時間・住所なども例です。</span></p>
+<p class="note"><!--navfix--><a class="pf-home" href="../index.html" aria-label="Forma Studio のトップへ戻る">← Forma Studio</a><!--/navfix--><span style="display:inline-block">提案用サンプル｜架空の事業所です。</span><span style="display:inline-block">金額・時間・住所なども例です。</span></p>
 <header class="top"><div class="hd">
 <a class="logo maru" href="care-engawa.html"><svg viewBox="0 0 46 40" aria-hidden="true"><path d="M7 26a16 16 0 0 1 32 0Z" fill="#f5a34a"/><rect x="2" y="28" width="42" height="6" rx="3" fill="#2b2622"/></svg><span><small>デイサービス</small><b>えんがわ</b></span></a>
 <nav aria-label="メインメニュー"><ul><li><a href="care-engawa.html">ホーム</a></li><li><a href="care-engawa-day.html" aria-current=page>一日のすごし方</a></li><li><a href="care-engawa-flow.html">ご利用までの流れ</a></li><li><a href="care-engawa-visit.html">見学・アクセス</a></li></ul></nav>
@@ -337,4 +353,19 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);o.focu
 while(e){const k=getComputedStyle(e).backgroundColor;if(k&&k!=='rgba(0, 0, 0, 0)'&&k!=='transparent')c=k;e=e.lastElementChild;while(e&&(e.tagName==='SCRIPT'||e.tagName==='STYLE'))e=e.previousElementSibling}
 if(c)s.style.background=c;}
 </script>
+<!--navfix--><button type="button" id="pf-m" aria-label="メニューを開く" aria-expanded="false" aria-controls="pf-mm"><i></i></button><nav id="pf-mm" aria-label="ページのメニュー" hidden></nav>
+<script>{const b=document.getElementById('pf-m'),m=document.getElementById('pf-mm'),h=document.querySelector('header'),n=document.querySelector('.note');
+const hp=h?getComputedStyle(h).position:'';
+if(h&&hp!=='sticky'&&hp!=='fixed'){
+if(n){const s=getComputedStyle(n);for(const e of[b,m]){e.style.setProperty('--mb',s.backgroundColor);e.style.setProperty('--mc',s.color)}}
+const seen=new Set(),add=(t,u)=>{t=t.replace(/\s+/g,' ').trim();if(!t||u==='#'||seen.has(u))return;seen.add(u);const a=document.createElement('a');a.href=u;a.textContent=t;m.append(a)};
+const L=[...h.querySelectorAll('a[href]:not(.logo):not(.brush)')].map(a=>[a.textContent,a.getAttribute('href')]);L.splice(Math.max(L.length-1,0),0,...[]);
+{const t=document.createElement('a');t.href='#';t.textContent='いちばん上へ';t.addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});m.append(t)}
+L.forEach(([t,u])=>add(t,u));
+const set=v=>{m.hidden=!v;b.setAttribute('aria-expanded',v);b.setAttribute('aria-label',v?'メニューを閉じる':'メニューを開く')};
+let on=false;const f=()=>{const v=h.getBoundingClientRect().bottom<0;if(v!==on){on=v;b.classList.toggle('on',v);if(!v)set(false)}};
+addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();
+b.addEventListener('click',()=>set(m.hidden));m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+document.addEventListener('click',e=>{if(!e.target.closest('#pf-m,#pf-mm'))set(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden){set(false);b.focus()}});}}</script><!--/navfix-->
 </body></html>

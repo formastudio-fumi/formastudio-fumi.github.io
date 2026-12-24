@@ -207,12 +207,23 @@ if(on){document.documentElement.classList.add('cw');document.addEventListener('D
 if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href*="line.me/R/oaMessage"]').forEach(function(a){a.href='https://lin.ee/7d2gzaE';});});}</script>
 <style>.cw-only{display:none!important}html.cw .cw-hide{display:none!important}html.cw .cw-only{display:block!important}
 .cw-note{padding:56px 20px 64px;text-align:center;font-size:15px;line-height:1.9;color:#5d5a53;border-top:1px solid #d7d2c8}</style>
+<!--navfix--><style>
+.mbtn{display:none;width:44px;height:44px;border:1px solid var(--ink);border-radius:50%;background:none;color:var(--ink);cursor:pointer;align-items:center;justify-content:center;padding:0;font:inherit;flex:none}
+.mbtn i{display:block;width:18px;height:2px;background:currentColor;position:relative}.mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor;transition:transform .25s}.mbtn i::before{top:-6px}.mbtn i::after{top:6px}
+.mbtn[aria-expanded=true] i{background:none}.mbtn[aria-expanded=true] i::before{transform:translateY(6px) rotate(45deg)}.mbtn[aria-expanded=true] i::after{transform:translateY(-6px) rotate(-45deg)}
+.mbtn:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+.mmenu{display:none}
+@media (max-width:700px){header nav{gap:12px}.mbtn{display:inline-flex}
+.mmenu:not([hidden]){display:block;position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--ink);padding:4px 20px 16px;box-shadow:0 20px 30px rgba(0,0,0,.12)}
+.mmenu a{display:flex;align-items:center;min-height:52px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700;font-size:16px}.mmenu a:last-child{border:0}}
+.safe{margin:0;padding:18px 20px;border:1px solid var(--line);border-radius:12px}.safe span{display:inline-block}
+</style><!--/navfix-->
 </head>
 <body>
 <header><div class="w">
 <a class="logo" href="index.html">FORMA STUDIO<b>.</b></a>
-<nav><a class="hide" href="index.html">トップ</a><a class="hide" href="#lp">LP</a><a class="hide" href="#web">ホームページ</a><a class="hide" href="#how">作り方</a><a class="cw-hide hide" href="index.html#price">料金</a><a class="cw-hide btn" href="#contact">相談する</a></nav>
-</div></header>
+<nav><a class="hide" href="index.html">トップ</a><a class="hide" href="#lp">LP</a><a class="hide" href="#web">ホームページ</a><a class="hide" href="#how">作り方</a><a class="cw-hide hide" href="index.html#price">料金</a><a class="cw-hide btn" href="#contact">相談する</a><!--navfix--><button type="button" class="mbtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mmenu"><i></i></button><!--/navfix--></nav>
+</div><!--navfix--><div class="mmenu" id="mmenu" hidden><a href="index.html">トップ</a><a href="#lp">LP</a><a href="#web">ホームページ</a><a href="#how">作り方</a><a href="index.html#about">私について</a><a href="index.html#price" class="cw-hide">料金</a><a href="#contact" class="cw-hide">相談する</a></div><!--/navfix--></header>
 
 
 
@@ -344,5 +355,8 @@ bs.forEach(b=>b.addEventListener('click',()=>{
 }));
 }
 </script>
+<!--navfix--><script>{const b=document.querySelector('.mbtn'),m=document.getElementById('mmenu');const set=v=>{m.hidden=!v;b.setAttribute('aria-expanded',v);b.setAttribute('aria-label',v?'メニューを閉じる':'メニューを開く')};
+b.addEventListener('click',()=>set(m.hidden));m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden){set(false);b.focus()}});document.addEventListener('click',e=>{if(!e.target.closest('header'))set(false)})}</script><!--/navfix-->
 </body>
 </html>
